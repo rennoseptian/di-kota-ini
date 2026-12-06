@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Hari",
+    "startMs": 100,
+    "endMs": 345
+  },
+  {
+    "text": "kedua",
+    "startMs": 345,
+    "endMs": 884
+  },
+  {
+    "text": "tiga",
+    "startMs": 1141,
+    "endMs": 1411
+  },
+  {
+    "text": "orang",
+    "startMs": 1411,
+    "endMs": 1644
+  },
+  {
+    "text": "tertangkap",
+    "startMs": 1644,
+    "endMs": 2306
+  },
+  {
+    "text": "Seseorang",
+    "startMs": 3126,
+    "endMs": 3641
+  },
+  {
+    "text": "mencoba",
+    "startMs": 3640,
+    "endMs": 4020
+  },
+  {
+    "text": "meredam",
+    "startMs": 4020,
+    "endMs": 4326
+  },
+  {
+    "text": "alarmnya",
+    "startMs": 4326,
+    "endMs": 4779
+  },
+  {
+    "text": "dengan",
+    "startMs": 4780,
+    "endMs": 5025
+  },
+  {
+    "text": "bantal",
+    "startMs": 5025,
+    "endMs": 5601
+  },
+  {
+    "text": "Alarmnya",
+    "startMs": 6423,
+    "endMs": 6950
+  },
+  {
+    "text": "teredam",
+    "startMs": 6950,
+    "endMs": 7600
+  },
+  {
+    "text": "Harga",
+    "startMs": 8420,
+    "endMs": 8824
+  },
+  {
+    "text": "dirinya",
+    "startMs": 8824,
+    "endMs": 9167
+  },
+  {
+    "text": "tidak",
+    "startMs": 9168,
+    "endMs": 9683
+  }
+]

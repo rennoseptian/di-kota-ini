@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Guru",
+    "startMs": 100,
+    "endMs": 357
+  },
+  {
+    "text": "bertanya",
+    "startMs": 357,
+    "endMs": 1031
+  },
+  {
+    "text": "kenapa",
+    "startMs": 1301,
+    "endMs": 1644
+  },
+  {
+    "text": "dia",
+    "startMs": 1644,
+    "endMs": 1803
+  },
+  {
+    "text": "membuka",
+    "startMs": 1803,
+    "endMs": 2122
+  },
+  {
+    "text": "browser",
+    "startMs": 2122,
+    "endMs": 2747
+  },
+  {
+    "text": "Rusdi",
+    "startMs": 3567,
+    "endMs": 3959
+  },
+  {
+    "text": "menjawab",
+    "startMs": 3959,
+    "endMs": 4559
+  },
+  {
+    "text": "Browsernya",
+    "startMs": 4842,
+    "endMs": 5430
+  },
+  {
+    "text": "buka",
+    "startMs": 5430,
+    "endMs": 5651
+  },
+  {
+    "text": "sendiri",
+    "startMs": 5650,
+    "endMs": 6226
+  },
+  {
+    "text": "Pak",
+    "startMs": 6423,
+    "endMs": 6766
+  }
+]

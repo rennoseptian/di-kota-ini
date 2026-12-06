@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Satu",
+    "startMs": 100,
+    "endMs": 406
+  },
+  {
+    "text": "kelas",
+    "startMs": 406,
+    "endMs": 627
+  },
+  {
+    "text": "yakin",
+    "startMs": 626,
+    "endMs": 1128
+  },
+  {
+    "text": "dia",
+    "startMs": 1399,
+    "endMs": 1607
+  },
+  {
+    "text": "punya",
+    "startMs": 1607,
+    "endMs": 1828
+  },
+  {
+    "text": "aplikasi",
+    "startMs": 1827,
+    "endMs": 2244
+  },
+  {
+    "text": "rahasia",
+    "startMs": 2244,
+    "endMs": 2881
+  },
+  {
+    "text": "Penangkal",
+    "startMs": 3702,
+    "endMs": 4217
+  },
+  {
+    "text": "Eksambro",
+    "startMs": 4217,
+    "endMs": 4916
+  }
+]

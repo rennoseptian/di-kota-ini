@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Aku",
+    "startMs": 100,
+    "endMs": 478
+  },
+  {
+    "text": "belajar",
+    "startMs": 478,
+    "endMs": 1207
+  },
+  {
+    "text": "Orang-orang",
+    "startMs": 2082,
+    "endMs": 2616
+  },
+  {
+    "text": "di",
+    "startMs": 2616,
+    "endMs": 2694
+  },
+  {
+    "text": "kota",
+    "startMs": 2694,
+    "endMs": 2889
+  },
+  {
+    "text": "ini",
+    "startMs": 2890,
+    "endMs": 3372
+  },
+  {
+    "text": "tidak",
+    "startMs": 3645,
+    "endMs": 3931
+  },
+  {
+    "text": "punya",
+    "startMs": 3931,
+    "endMs": 4152
+  },
+  {
+    "text": "bakat",
+    "startMs": 4153,
+    "endMs": 4687
+  }
+]

@@ -1,0 +1,245 @@
+name: Render Di Rongawi Video (Remotion)
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion composition ID"
+        required: true
+        default: "DiRongawiUjian"
+        type: choice
+        options:
+          - DiRongawiUjian
+          - Babak1
+      pathtrace_samples:
+        description: "Path-tracing samples per frame (0 = fast WebGL preview, 1-8 = Monte Carlo path tracing)"
+        required: true
+        default: "2"
+      pathtrace_scale:
+        description: "Path-tracer internal resolution scale (0.4 - 1.0)"
+        required: true
+        default: "0.55"
+      bounces:
+        description: "Max light bounces for path tracing"
+        required: true
+        default: "3"
+      vo_provider:
+        description: "Voiceover provider (auto uses ElevenLabs if ELEVENLABS_API_KEY secret exists)"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - elevenlabs
+          - edge
+      concurrency:
+        description: "Remotion browser tab concurrency per shard"
+        required: true
+        default: "2"
+  push:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "scripts/**"
+      - "public/audio/**"
+      - "package.json"
+      - ".github/workflows/render-video.yml"
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  prepare:
+    name: Prepare VO & Timeline
+    runs-on: ubuntu-latest
+    outputs:
+      composition: ${{ steps.meta.outputs.composition }}
+      total_frames: ${{ steps.meta.outputs.total_frames }}
+      props_json: ${{ steps.meta.outputs.props_json }}
+      vo_provider_used: ${{ steps.vo.outputs.provider }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Setup Python for VO & SFX scripts
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate VO (ElevenLabs Multilingual v2 when secret present)
+        id: vo
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_NARATOR_VOICE_ID: ${{ vars.ELEVENLABS_NARATOR_VOICE_ID || secrets.ELEVENLABS_NARATOR_VOICE_ID }}
+          ELEVENLABS_AMBATU_VOICE_ID: ${{ vars.ELEVENLABS_AMBATU_VOICE_ID || secrets.ELEVENLABS_AMBATU_VOICE_ID }}
+        run: |
+          REQ_PROVIDER="${{ inputs.vo_provider || 'auto' }}"
+          if [ "$REQ_PROVIDER" = "elevenlabs" ] || { [ "$REQ_PROVIDER" = "auto" ] && [ -n "$ELEVENLABS_API_KEY" ]; }; then
+            echo "provider=elevenlabs" >> "$GITHUB_OUTPUT"
+            pip install -q numpy
+            node scripts/generate-vo.mjs --force --provider=elevenlabs
+          elif [ "$REQ_PROVIDER" = "edge" ] && [ ! -f public/audio/ujian/vo_ujian_full.mp3 ]; then
+            echo "provider=edge" >> "$GITHUB_OUTPUT"
+            pip install -q numpy edge-tts
+            node scripts/generate-vo.mjs --force --provider=edge
+          else
+            echo "provider=committed-draft" >> "$GITHUB_OUTPUT"
+            echo "Using committed Indonesian VO & timelineData.generated.json"
+          fi
+
+      - name: Lint & Typecheck
+        run: npm run lint
+
+      - name: Compute composition metadata
+        id: meta
+        run: |
+          COMP="${{ inputs.composition || 'DiRongawiUjian' }}"
+          SAMPLES="${{ inputs.pathtrace_samples || '2' }}"
+          SCALE="${{ inputs.pathtrace_scale || '0.55' }}"
+          BOUNCES="${{ inputs.bounces || '3' }}"
+          TOTAL_FRAMES=$(node -e '
+            const comp = process.argv[1];
+            if (comp === "Babak1") {
+              console.log(540);
+            } else {
+              const t = require("./src/DiRongawiUjian/timelineData.generated.json");
+              console.log(t.totalDurationFrames);
+            }
+          ' "$COMP")
+          PROPS_JSON=$(node -e '
+            console.log(JSON.stringify({
+              pathtraceSamples: Number(process.argv[1]),
+              pathtraceScale: Number(process.argv[2]),
+              bounces: Number(process.argv[3]),
+            }));
+          ' "$SAMPLES" "$SCALE" "$BOUNCES")
+          echo "composition=$COMP" >> "$GITHUB_OUTPUT"
+          echo "total_frames=$TOTAL_FRAMES" >> "$GITHUB_OUTPUT"
+          echo "props_json=$PROPS_JSON" >> "$GITHUB_OUTPUT"
+
+      - name: Upload generated VO & timeline bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: prepared-assets
+          path: |
+            public/audio/ujian/
+            src/DiRongawiUjian/timelineData.generated.json
+          retention-days: 3
+
+  render-shards:
+    name: Render Shard ${{ matrix.shard }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download prepared VO & timeline assets
+        uses: actions/download-artifact@v4
+        with:
+          name: prepared-assets
+          path: .
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Install Chrome Headless Shell & Linux libs
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64
+          npx remotion browser ensure
+
+      - name: Render shard MP4
+        run: |
+          TOTAL=${{ needs.prepare.outputs.total_frames }}
+          SHARDS=8
+          IDX=${{ matrix.shard }}
+          RANGE=$(node -e '
+            const total = Number(process.argv[1]);
+            const shards = Number(process.argv[2]);
+            const idx = Number(process.argv[3]);
+            const start = Math.floor((idx * total) / shards);
+            const end = Math.floor(((idx + 1) * total) / shards) - 1;
+            if (start <= end) console.log(`${start}-${end}`);
+          ' "$TOTAL" "$SHARDS" "$IDX")
+          mkdir -p out
+          if [ -z "$RANGE" ]; then
+            echo "Empty shard range, skipping"
+            exit 0
+          fi
+          echo "Rendering frames $RANGE for shard $IDX"
+          npx remotion render "${{ needs.prepare.outputs.composition }}" "out/shard-${IDX}.mp4" \
+            --frames="$RANGE" \
+            --props='${{ needs.prepare.outputs.props_json }}' \
+            --concurrency=${{ inputs.concurrency || '2' }} \
+            --gl=swangle \
+            --timeout=180000
+
+      - name: Upload shard MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: out/shard-*.mp4
+          retention-days: 3
+
+  merge:
+    name: Merge Final MP4
+    needs: [prepare, render-shards]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all rendered shards
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+          merge-multiple: true
+
+      - name: Concatenate shards with FFmpeg
+        run: |
+          mkdir -p out
+          for f in $(ls shards/shard-*.mp4 | sort -V); do
+            echo "file '$PWD/$f'" >> concat.txt
+          done
+          cat concat.txt
+          COMP="${{ needs.prepare.outputs.composition }}"
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c:v copy -c:a aac -b:a 192k -movflags +faststart "out/${COMP}.mp4"
+          ls -lh "out/${COMP}.mp4"
+
+      - name: Upload final rendered video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ needs.prepare.outputs.composition }}-mp4
+          path: out/*.mp4
+          retention-days: 30
+
+      - name: Write job summary
+        run: |
+          COMP="${{ needs.prepare.outputs.composition }}"
+          {
+            echo "## Rendered: $COMP"
+            echo "- Resolution: 1080x1920 @ 30 FPS"
+            echo "- Total frames: ${{ needs.prepare.outputs.total_frames }}"
+            echo "- Path tracer props: \`${{ needs.prepare.outputs.props_json }}\`"
+            echo "- VO provider: \`${{ needs.prepare.outputs.vo_provider_used }}\`"
+          } >> "$GITHUB_STEP_SUMMARY"

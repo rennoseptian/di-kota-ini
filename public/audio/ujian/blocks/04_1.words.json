@@ -1,0 +1,52 @@
+[
+  {
+    "text": "Hari",
+    "startMs": 100,
+    "endMs": 345
+  },
+  {
+    "text": "pertama",
+    "startMs": 345,
+    "endMs": 1007
+  },
+  {
+    "text": "Rusdi",
+    "startMs": 1264,
+    "endMs": 1632
+  },
+  {
+    "text": "membuka",
+    "startMs": 1631,
+    "endMs": 1962
+  },
+  {
+    "text": "browser",
+    "startMs": 1962,
+    "endMs": 2599
+  },
+  {
+    "text": "Katanya",
+    "startMs": 3420,
+    "endMs": 4094
+  },
+  {
+    "text": "cuma",
+    "startMs": 4351,
+    "endMs": 4621
+  },
+  {
+    "text": "mau",
+    "startMs": 4621,
+    "endMs": 4793
+  },
+  {
+    "text": "melihat",
+    "startMs": 4792,
+    "endMs": 5123
+  },
+  {
+    "text": "jam",
+    "startMs": 5123,
+    "endMs": 5564
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "text": "Dan",
+    "startMs": 100,
+    "endMs": 382
+  },
+  {
+    "text": "ada",
+    "startMs": 382,
+    "endMs": 603
+  },
+  {
+    "text": "tombol",
+    "startMs": 602,
+    "endMs": 908
+  },
+  {
+    "text": "foto",
+    "startMs": 909,
+    "endMs": 1436
+  },
+  {
+    "text": "Satu",
+    "startMs": 2255,
+    "endMs": 2586
+  },
+  {
+    "text": "halaman",
+    "startMs": 2586,
+    "endMs": 2905
+  },
+  {
+    "text": "soal",
+    "startMs": 2905,
+    "endMs": 3444
+  },
+  {
+    "text": "difoto",
+    "startMs": 3665,
+    "endMs": 4351
+  },
+  {
+    "text": "langsung",
+    "startMs": 4608,
+    "endMs": 4988
+  },
+  {
+    "text": "jadi",
+    "startMs": 4988,
+    "endMs": 5209
+  },
+  {
+    "text": "latihan",
+    "startMs": 5209,
+    "endMs": 5822
+  }
+]

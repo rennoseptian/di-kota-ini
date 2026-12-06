@@ -1,0 +1,102 @@
+[
+  {
+    "text": "Lalu",
+    "startMs": 100,
+    "endMs": 406
+  },
+  {
+    "text": "sekolah",
+    "startMs": 406,
+    "endMs": 810
+  },
+  {
+    "text": "memasang",
+    "startMs": 811,
+    "endMs": 1215
+  },
+  {
+    "text": "Eksambro",
+    "startMs": 1215,
+    "endMs": 1901
+  },
+  {
+    "text": "Ujian",
+    "startMs": 2721,
+    "endMs": 3113
+  },
+  {
+    "text": "dikerjakan",
+    "startMs": 3113,
+    "endMs": 3689
+  },
+  {
+    "text": "lewat",
+    "startMs": 3689,
+    "endMs": 3934
+  },
+  {
+    "text": "ponsel",
+    "startMs": 3934,
+    "endMs": 4559
+  },
+  {
+    "text": "Layar",
+    "startMs": 5381,
+    "endMs": 5810
+  },
+  {
+    "text": "dikunci",
+    "startMs": 5810,
+    "endMs": 6533
+  },
+  {
+    "text": "Kalau",
+    "startMs": 7353,
+    "endMs": 7586
+  },
+  {
+    "text": "keluar",
+    "startMs": 7586,
+    "endMs": 7868
+  },
+  {
+    "text": "dari",
+    "startMs": 7868,
+    "endMs": 8040
+  },
+  {
+    "text": "aplikasi",
+    "startMs": 8040,
+    "endMs": 8775
+  },
+  {
+    "text": "alarm",
+    "startMs": 9069,
+    "endMs": 9400
+  },
+  {
+    "text": "akan",
+    "startMs": 9400,
+    "endMs": 9608
+  },
+  {
+    "text": "berbunyi",
+    "startMs": 9608,
+    "endMs": 10196
+  },
+  {
+    "text": "Keras",
+    "startMs": 11018,
+    "endMs": 11717
+  },
+  {
+    "text": "Sangat",
+    "startMs": 12538,
+    "endMs": 12979
+  },
+  {
+    "text": "keras",
+    "startMs": 12979,
+    "endMs": 13518
+  }
+]

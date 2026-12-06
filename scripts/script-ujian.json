@@ -1,0 +1,429 @@
+{
+  "title": "Di Rongawi: Ujian",
+  "fps": 30,
+  "leadInSec": 0.6,
+  "tailSec": 1.2,
+  "voiceSettings": {
+    "NARATOR": {
+      "model_id": "eleven_multilingual_v2",
+      "description": "Pria, tenang, datar (deadpan)",
+      "speed": 0.97,
+      "stability": 0.75,
+      "similarity_boost": 0.70,
+      "style": 0.02,
+      "use_speaker_boost": false,
+      "edgeVoice": "id-ID-ArdiNeural",
+      "edgeRate": "+2%",
+      "edgePitch": "-6Hz"
+    },
+    "AMBATU": {
+      "model_id": "eleven_multilingual_v2",
+      "description": "Beda dari narator, sedikit lebih muda dan sombong",
+      "speed": 0.93,
+      "stability": 0.80,
+      "similarity_boost": 0.70,
+      "style": 0.0,
+      "use_speaker_boost": false,
+      "edgeVoice": "id-ID-ArdiNeural",
+      "edgeRate": "-4%",
+      "edgePitch": "+5Hz"
+    }
+  },
+  "blocks": [
+    {
+      "id": "01_1",
+      "blockLabel": "1 - Pembuka",
+      "speaker": "NARATOR",
+      "sceneId": "street_intro",
+      "ttsText": "Di Rongawi, dulu ujian masih pakai kertas.",
+      "subtitleText": "Di Rongawi, dulu ujian masih pakai kertas.",
+      "pauseAfterSec": 0.9
+    },
+    {
+      "id": "01_2",
+      "blockLabel": "1 - Pembuka",
+      "speaker": "NARATOR",
+      "sceneId": "classroom_paper_cheat",
+      "ttsText": "Dan kertas itu, tidak cuma berisi soal. Ada juga kertas kecil. Terlipat rapi. Di dalam kaus kaki.",
+      "subtitleText": "Dan kertas itu, tidak cuma berisi soal. Ada juga kertas kecil. Terlipat rapi. Di dalam kaus kaki.",
+      "pauseAfterSec": 0.9
+    },
+    {
+      "id": "01_3",
+      "blockLabel": "1 - Pembuka",
+      "speaker": "NARATOR",
+      "sceneId": "classroom_body_cheat",
+      "ttsText": "Ada yang menulis rumus di lengan. Ada yang di paha. Ada yang di punggung teman. Yang terakhir itu, kerja sama tim.",
+      "subtitleText": "Ada yang menulis rumus di lengan. Ada yang di paha. Ada yang di punggung teman. Yang terakhir itu, kerja sama tim.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "02_1",
+      "blockLabel": "2 - Nilai tinggi",
+      "speaker": "NARATOR",
+      "sceneId": "classroom_grades_90",
+      "ttsText": "Hasilnya, nilai satu kelas bagus semua. Rata-rata sembilan puluh. Anehnya, tidak ada yang pernah terlihat belajar.",
+      "subtitleText": "Hasilnya, nilai satu kelas bagus semua. Rata-rata sembilan puluh. Anehnya, tidak ada yang pernah terlihat belajar.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "03_1",
+      "blockLabel": "3 - Eksambro",
+      "speaker": "NARATOR",
+      "sceneId": "exambro_lock",
+      "sfx": "alarm_intro",
+      "ttsText": "Lalu sekolah memasang Eksambro. Ujian dikerjakan lewat ponsel. Layar dikunci. Kalau keluar dari aplikasi, alarm akan berbunyi. Keras. Sangat keras.",
+      "subtitleText": "Lalu sekolah memasang Exambro. Ujian dikerjakan lewat HP. Layar dikunci. Kalau keluar dari aplikasi, alarm akan berbunyi. Keras. Sangat keras.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "04_1",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_browser",
+      "ttsText": "Hari pertama, Rusdi membuka browser. Katanya, cuma mau melihat jam.",
+      "subtitleText": "Hari pertama, Rusdi membuka browser. Katanya, cuma mau melihat jam.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "04_2",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_alarm_chicken",
+      "sfx": "alarm_loud",
+      "ttsText": "Alarm berbunyi. Satu kelas menoleh. Guru menoleh. Ayam di halaman sekolah, ikut menoleh.",
+      "subtitleText": "Alarm berbunyi. Satu kelas menoleh. Guru menoleh. Ayam di halaman sekolah, ikut menoleh.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "04_3",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_excuse",
+      "ttsText": "Guru bertanya, kenapa dia membuka browser. Rusdi menjawab, \"Browsernya buka sendiri, Pak.\"",
+      "subtitleText": "Guru bertanya, kenapa dia membuka browser. Rusdi menjawab, \"Browsernya buka sendiri, Pak.\"",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "04_4",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_alarm2",
+      "sfx": "alarm_short",
+      "ttsText": "Alarm kedua, berbunyi.",
+      "subtitleText": "Alarm kedua, berbunyi.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "05_1",
+      "blockLabel": "5 - Nilai anjlok",
+      "speaker": "NARATOR",
+      "sceneId": "pillow_alarm",
+      "sfx": "muffled_alarm",
+      "ttsText": "Hari kedua, tiga orang tertangkap. Seseorang mencoba meredam alarmnya dengan bantal. Alarmnya teredam. Harga dirinya tidak.",
+      "subtitleText": "Hari kedua, tiga orang tertangkap. Seseorang mencoba meredam alarmnya dengan bantal. Alarmnya teredam. Harga dirinya tidak.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "05_2",
+      "blockLabel": "5 - Nilai anjlok",
+      "speaker": "NARATOR",
+      "sceneId": "grades_drop_41",
+      "ttsText": "Hari ketiga, aku berhenti menghitung. Rata-rata nilai kelas turun, dari sembilan puluh, menjadi empat puluh satu.",
+      "subtitleText": "Hari ketiga, aku berhenti menghitung. Rata-rata nilai kelas turun, dari sembilan puluh, menjadi empat puluh satu.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "06_1",
+      "blockLabel": "6 - Ambatu",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_intro",
+      "ttsText": "Hanya satu orang yang nilainya tetap bagus. Namanya Ambatu.",
+      "subtitleText": "Hanya satu orang yang nilainya tetap bagus. Namanya Ambatu.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "06_2",
+      "blockLabel": "6 - Ambatu",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_95",
+      "ttsText": "Namanya aneh. Tapi tidak ada yang berani menertawakan. Soalnya, nilainya sembilan puluh lima.",
+      "subtitleText": "Namanya aneh. Tapi tidak ada yang berani menertawakan. Soalnya, nilainya sembilan puluh lima.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "06_3",
+      "blockLabel": "6 - Ambatu",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_back_row",
+      "ttsText": "Dia duduk paling belakang. Ponselnya tidak pernah berbunyi. Konsisten. Terlalu konsisten.",
+      "subtitleText": "Dia duduk paling belakang. HP-nya tidak pernah berbunyi. Konsisten. Terlalu konsisten.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "07_1",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "theories_intro",
+      "ttsText": "Satu kelas yakin, dia punya aplikasi rahasia. Penangkal Eksambro.",
+      "subtitleText": "Satu kelas yakin, dia punya aplikasi rahasia. Penangkal Exambro.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "07_2",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "theories_trio",
+      "ttsText": "Teori Rusdi, Ambatu dibisiki jin. Teori Fuad, Ambatu punya kembaran di sekolah lain. Teori Pak Suki, penjaga sekolah, Ambatu cuma rajin.",
+      "subtitleText": "Teori Rusdi, Ambatu dibisiki jin. Teori Fuad, Ambatu punya kembaran di sekolah lain. Teori Pak Suki, penjaga sekolah, Ambatu cuma rajin.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "07_3",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "theories_rejected",
+      "ttsText": "Teori terakhir, ditolak oleh mayoritas.",
+      "subtitleText": "Teori terakhir, ditolak oleh mayoritas.",
+      "pauseAfterSec": 0.8
+    },
+    {
+      "id": "07_4",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "teacher_watching",
+      "ttsText": "Guru berdiri di sampingnya, tiga kali ujian. Layarnya selalu di soal. Tidak pernah keluar. Dan itu, justru membuat kami makin curiga.",
+      "subtitleText": "Guru berdiri di sampingnya, tiga kali ujian. Layarnya selalu di soal. Tidak pernah keluar. Dan itu, justru membuat kami makin curiga.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "08_1",
+      "blockLabel": "8 - Mengintip",
+      "speaker": "NARATOR",
+      "sceneId": "peek_desk",
+      "ttsText": "Saat istirahat, ponsel Ambatu tergeletak di mejanya. Tidak dikunci. Tentu saja. Dia tidak punya apa pun untuk disembunyikan.",
+      "subtitleText": "Saat istirahat, HP Ambatu tergeletak di mejanya. Tidak dikunci. Tentu saja. Dia tidak punya apa pun untuk disembunyikan.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "08_2",
+      "blockLabel": "8 - Mengintip",
+      "speaker": "NARATOR",
+      "sceneId": "peek_icon",
+      "ttsText": "Ada satu ikon aplikasi, yang tidak kukenal. Namanya Eksambre.",
+      "subtitleText": "Ada satu ikon aplikasi, yang tidak kukenal. Namanya Exambre.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "08_3",
+      "blockLabel": "8 - Mengintip",
+      "speaker": "NARATOR",
+      "sceneId": "peek_open",
+      "sfx": "tap_screen",
+      "ttsText": "Aku menahan napas. Lalu membukanya.",
+      "subtitleText": "Aku menahan napas. Lalu membukanya.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "09_1",
+      "blockLabel": "9 - Isi aplikasi",
+      "speaker": "NARATOR",
+      "sceneId": "exambre_tutor",
+      "ttsText": "Isinya soal latihan. Catatan. Ada tutor A I, yang menjelaskan jawaban yang salah, tanpa menghela napas. Tidak seperti manusia.",
+      "subtitleText": "Isinya soal latihan. Catatan. Ada tutor AI, yang menjelaskan jawaban yang salah, tanpa menghela napas. Tidak seperti manusia.",
+      "pauseAfterSec": 0.9
+    },
+    {
+      "id": "09_2",
+      "blockLabel": "9 - Isi aplikasi",
+      "speaker": "NARATOR",
+      "sceneId": "exambre_sim",
+      "ttsText": "Ada soal yang diulang otomatis, kalau dia sering salah. Ada simulasi ujian, lengkap dengan waktunya. Jadi dia sudah gugup duluan, sebelum ujian betulan. Hemat gugup.",
+      "subtitleText": "Ada soal yang diulang otomatis, kalau dia sering salah. Ada simulasi ujian, lengkap dengan waktunya. Jadi dia sudah gugup duluan, sebelum ujian betulan. Hemat gugup.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "09_3",
+      "blockLabel": "9 - Isi aplikasi",
+      "speaker": "NARATOR",
+      "sceneId": "exambre_camera",
+      "sfx": "camera_shutter",
+      "ttsText": "Dan ada tombol foto. Satu halaman soal, difoto, langsung jadi latihan.",
+      "subtitleText": "Dan ada tombol foto. Satu halaman soal, difoto, langsung jadi latihan.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "10_1",
+      "blockLabel": "10 - Kejutan",
+      "speaker": "NARATOR",
+      "sceneId": "surprise_no_cheat",
+      "ttsText": "Tidak ada tombol untuk keluar dari Eksambro. Tidak ada tombol untuk membungkam alarm.",
+      "subtitleText": "Tidak ada tombol untuk keluar dari Exambro. Tidak ada tombol untuk membungkam alarm.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "10_2",
+      "blockLabel": "10 - Kejutan",
+      "speaker": "NARATOR",
+      "sceneId": "surprise_realization",
+      "ttsText": "Tidak ada apa pun, yang bisa dipakai untuk menyontek.",
+      "subtitleText": "Tidak ada apa pun, yang bisa dipakai untuk menyontek.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "11a",
+      "blockLabel": "11a - Dipergoki",
+      "speaker": "AMBATU",
+      "sceneId": "ambatu_caught",
+      "ttsText": "Sudah puas mengintip?",
+      "subtitleText": "Sudah puas mengintip?",
+      "pauseAfterSec": 0.9
+    },
+    {
+      "id": "11b_1",
+      "blockLabel": "11b - Narasi",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_basketball",
+      "sfx": "basketball_bounce",
+      "ttsText": "Aku menoleh. Ambatu berdiri di belakangku. Memantulkan bola basket. Entah dari mana datangnya bola itu.",
+      "subtitleText": "Aku menoleh. Ambatu berdiri di belakangku. Memantulkan bola basket. Entah dari mana datangnya bola itu.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "11b_2",
+      "blockLabel": "11b - Narasi",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_ask",
+      "ttsText": "Aku bertanya, kenapa dia tidak pernah bilang.",
+      "subtitleText": "Aku bertanya, kenapa dia tidak pernah bilang.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "11b_3",
+      "blockLabel": "11b - Narasi",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_slow",
+      "ttsText": "Ambatu menjawab, pelan.",
+      "subtitleText": "Ambatu menjawab, pelan.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "11c",
+      "blockLabel": "11c - Monolog meme",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_1",
+      "ttsText": "Di Rongawi, semua orang menyontek. Kecuali aku.",
+      "subtitleText": "Di Rongawi, semua orang menyontek. Kecuali aku.",
+      "pauseAfterSec": 0.5
+    },
+    {
+      "id": "11d_1",
+      "blockLabel": "11d - Napas",
+      "speaker": "SFX_BREATH",
+      "sceneId": "monolog_breath_1",
+      "ttsText": "Hass. Hass. Hass.",
+      "subtitleText": "",
+      "pauseAfterSec": 0.5
+    },
+    {
+      "id": "11e_1",
+      "blockLabel": "11e - Lanjutan monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_2_cheat",
+      "ttsText": "Dulu di lengan. Di paha. Di punggung teman. Sekarang, di browser.",
+      "subtitleText": "Dulu di lengan. Di paha. Di punggung teman. Sekarang, di browser.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "11e_2",
+      "blockLabel": "11e - Lanjutan monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_2_paksuki",
+      "ttsText": "Pak Suki, menyontek jawaban teka-teki silang.",
+      "subtitleText": "Pak Suki, menyontek jawaban teka-teki silang.",
+      "pauseAfterSec": 0.85
+    },
+    {
+      "id": "11e_3",
+      "blockLabel": "11e - Lanjutan monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_2_except",
+      "ttsText": "Kecuali aku.",
+      "subtitleText": "Kecuali aku.",
+      "pauseAfterSec": 0.5
+    },
+    {
+      "id": "11d_2",
+      "blockLabel": "11d - Napas",
+      "speaker": "SFX_BREATH",
+      "sceneId": "monolog_breath_2",
+      "ttsText": "Hass. Hass. Hass.",
+      "subtitleText": "",
+      "pauseAfterSec": 0.5
+    },
+    {
+      "id": "11f",
+      "blockLabel": "11f - Penutup monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_3_end",
+      "ttsText": "Aku belajar. Orang-orang di kota ini, tidak punya bakat.",
+      "subtitleText": "Aku belajar. Orang-orang di kota ini, tidak punya bakat.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "11g",
+      "blockLabel": "11g - Reaksi",
+      "speaker": "NARATOR",
+      "sceneId": "reaction_silent",
+      "ttsText": "Aku ingin membantah. Tapi dia benar. Selama ini, tidak ada yang bertanya. Kami cuma menuduh.",
+      "subtitleText": "Aku ingin membantah. Tapi dia benar. Selama ini, tidak ada yang bertanya. Kami cuma menuduh.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "12_1",
+      "blockLabel": "12 - Punchline",
+      "speaker": "NARATOR",
+      "sceneId": "punchline_1",
+      "ttsText": "Ternyata, penangkal Eksambro, memang ada. Hanya saja, namanya bukan menyontek.",
+      "subtitleText": "Ternyata, penangkal Exambro, memang ada. Hanya saja, namanya bukan menyontek.",
+      "pauseAfterSec": 0.9
+    },
+    {
+      "id": "12_2",
+      "blockLabel": "12 - Punchline",
+      "speaker": "NARATOR",
+      "sceneId": "punchline_belajar",
+      "ttsText": "Namanya, belajar.",
+      "subtitleText": "Namanya, belajar.",
+      "pauseAfterSec": 1.5
+    },
+    {
+      "id": "12_3",
+      "blockLabel": "12 - Punchline",
+      "speaker": "NARATOR",
+      "sceneId": "punchline_disappointed",
+      "ttsText": "Aku sedikit kecewa. Jawabannya terlalu masuk akal.",
+      "subtitleText": "Aku sedikit kecewa. Jawabannya terlalu masuk akal.",
+      "pauseAfterSec": 1.0
+    },
+    {
+      "id": "13_1",
+      "blockLabel": "13 - Penutup",
+      "speaker": "NARATOR",
+      "sceneId": "outro_street",
+      "ttsText": "Sejak itu, alarm ujian di Rongawi jarang berbunyi. Satu per satu, kami memasang Eksambre.",
+      "subtitleText": "Sejak itu, alarm ujian di Rongawi jarang berbunyi. Satu per satu, kami memasang Exambre.",
+      "pauseAfterSec": 1.2
+    },
+    {
+      "id": "13_2",
+      "blockLabel": "13 - Penutup",
+      "speaker": "NARATOR",
+      "sceneId": "outro_rusdi_callback",
+      "sfx": "alarm_outro",
+      "ttsText": "Kecuali Rusdi. Alarm Rusdi, masih berbunyi. Katanya, cuma mau melihat jam.",
+      "subtitleText": "Kecuali Rusdi. Alarm Rusdi, masih berbunyi. Katanya, cuma mau melihat jam.",
+      "pauseAfterSec": 1.2
+    }
+  ]
+}

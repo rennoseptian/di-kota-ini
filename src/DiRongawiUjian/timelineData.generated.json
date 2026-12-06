@@ -1,0 +1,3920 @@
+{
+  "title": "Di Rongawi: Ujian",
+  "provider": "edge",
+  "fps": 30,
+  "totalDurationSec": 330.423,
+  "totalDurationFrames": 9913,
+  "audioSrc": "audio/ujian/vo_ujian_full.mp3",
+  "ambientBedSrc": "audio/ujian/sfx/ambient_bed.wav",
+  "blocks": [
+    {
+      "id": "01_1",
+      "blockLabel": "1 - Pembuka",
+      "speaker": "NARATOR",
+      "sceneId": "street_intro",
+      "subtitleText": "Di Rongawi, dulu ujian masih pakai kertas.",
+      "startMs": 600,
+      "endMs": 4200,
+      "slotEndMs": 5100,
+      "startFrame": 18,
+      "endFrame": 126,
+      "slotEndFrame": 153
+    },
+    {
+      "id": "01_2",
+      "blockLabel": "1 - Pembuka",
+      "speaker": "NARATOR",
+      "sceneId": "classroom_paper_cheat",
+      "subtitleText": "Dan kertas itu, tidak cuma berisi soal. Ada juga kertas kecil. Terlipat rapi. Di dalam kaus kaki.",
+      "startMs": 5100,
+      "endMs": 14748,
+      "slotEndMs": 15648,
+      "startFrame": 153,
+      "endFrame": 442,
+      "slotEndFrame": 469
+    },
+    {
+      "id": "01_3",
+      "blockLabel": "1 - Pembuka",
+      "speaker": "NARATOR",
+      "sceneId": "classroom_body_cheat",
+      "subtitleText": "Ada yang menulis rumus di lengan. Ada yang di paha. Ada yang di punggung teman. Yang terakhir itu, kerja sama tim.",
+      "startMs": 15648,
+      "endMs": 25464,
+      "slotEndMs": 26464,
+      "startFrame": 469,
+      "endFrame": 764,
+      "slotEndFrame": 794
+    },
+    {
+      "id": "02_1",
+      "blockLabel": "2 - Nilai tinggi",
+      "speaker": "NARATOR",
+      "sceneId": "classroom_grades_90",
+      "subtitleText": "Hasilnya, nilai satu kelas bagus semua. Rata-rata sembilan puluh. Anehnya, tidak ada yang pernah terlihat belajar.",
+      "startMs": 26464,
+      "endMs": 35608,
+      "slotEndMs": 36608,
+      "startFrame": 794,
+      "endFrame": 1068,
+      "slotEndFrame": 1098
+    },
+    {
+      "id": "03_1",
+      "blockLabel": "3 - Eksambro",
+      "speaker": "NARATOR",
+      "sceneId": "exambro_lock",
+      "subtitleText": "Lalu sekolah memasang Exambro. Ujian dikerjakan lewat HP. Layar dikunci. Kalau keluar dari aplikasi, alarm akan berbunyi. Keras. Sangat keras.",
+      "startMs": 36608,
+      "endMs": 50960,
+      "slotEndMs": 51960,
+      "startFrame": 1098,
+      "endFrame": 1529,
+      "slotEndFrame": 1559
+    },
+    {
+      "id": "04_1",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_browser",
+      "subtitleText": "Hari pertama, Rusdi membuka browser. Katanya, cuma mau melihat jam.",
+      "startMs": 51960,
+      "endMs": 58344,
+      "slotEndMs": 59194,
+      "startFrame": 1559,
+      "endFrame": 1750,
+      "slotEndFrame": 1776
+    },
+    {
+      "id": "04_2",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_alarm_chicken",
+      "subtitleText": "Alarm berbunyi. Satu kelas menoleh. Guru menoleh. Ayam di halaman sekolah, ikut menoleh.",
+      "startMs": 59194,
+      "endMs": 68170,
+      "slotEndMs": 69020,
+      "startFrame": 1776,
+      "endFrame": 2045,
+      "slotEndFrame": 2071
+    },
+    {
+      "id": "04_3",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_excuse",
+      "subtitleText": "Guru bertanya, kenapa dia membuka browser. Rusdi menjawab, \"Browsernya buka sendiri, Pak.\"",
+      "startMs": 69020,
+      "endMs": 76748,
+      "slotEndMs": 77598,
+      "startFrame": 2071,
+      "endFrame": 2302,
+      "slotEndFrame": 2328
+    },
+    {
+      "id": "04_4",
+      "blockLabel": "4 - Rusdi",
+      "speaker": "NARATOR",
+      "sceneId": "rusdi_alarm2",
+      "subtitleText": "Alarm kedua, berbunyi.",
+      "startMs": 77598,
+      "endMs": 80358,
+      "slotEndMs": 81358,
+      "startFrame": 2328,
+      "endFrame": 2411,
+      "slotEndFrame": 2441
+    },
+    {
+      "id": "05_1",
+      "blockLabel": "5 - Nilai anjlok",
+      "speaker": "NARATOR",
+      "sceneId": "pillow_alarm",
+      "subtitleText": "Hari kedua, tiga orang tertangkap. Seseorang mencoba meredam alarmnya dengan bantal. Alarmnya teredam. Harga dirinya tidak.",
+      "startMs": 81358,
+      "endMs": 91870,
+      "slotEndMs": 92870,
+      "startFrame": 2441,
+      "endFrame": 2756,
+      "slotEndFrame": 2786
+    },
+    {
+      "id": "05_2",
+      "blockLabel": "5 - Nilai anjlok",
+      "speaker": "NARATOR",
+      "sceneId": "grades_drop_41",
+      "subtitleText": "Hari ketiga, aku berhenti menghitung. Rata-rata nilai kelas turun, dari sembilan puluh, menjadi empat puluh satu.",
+      "startMs": 92870,
+      "endMs": 101150,
+      "slotEndMs": 102150,
+      "startFrame": 2786,
+      "endFrame": 3035,
+      "slotEndFrame": 3065
+    },
+    {
+      "id": "06_1",
+      "blockLabel": "6 - Ambatu",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_intro",
+      "subtitleText": "Hanya satu orang yang nilainya tetap bagus. Namanya Ambatu.",
+      "startMs": 102150,
+      "endMs": 107214,
+      "slotEndMs": 108064,
+      "startFrame": 3065,
+      "endFrame": 3216,
+      "slotEndFrame": 3242
+    },
+    {
+      "id": "06_2",
+      "blockLabel": "6 - Ambatu",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_95",
+      "subtitleText": "Namanya aneh. Tapi tidak ada yang berani menertawakan. Soalnya, nilainya sembilan puluh lima.",
+      "startMs": 108064,
+      "endMs": 116104,
+      "slotEndMs": 116954,
+      "startFrame": 3242,
+      "endFrame": 3483,
+      "slotEndFrame": 3509
+    },
+    {
+      "id": "06_3",
+      "blockLabel": "6 - Ambatu",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_back_row",
+      "subtitleText": "Dia duduk paling belakang. HP-nya tidak pernah berbunyi. Konsisten. Terlalu konsisten.",
+      "startMs": 116954,
+      "endMs": 125618,
+      "slotEndMs": 126618,
+      "startFrame": 3509,
+      "endFrame": 3769,
+      "slotEndFrame": 3799
+    },
+    {
+      "id": "07_1",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "theories_intro",
+      "subtitleText": "Satu kelas yakin, dia punya aplikasi rahasia. Penangkal Exambro.",
+      "startMs": 126618,
+      "endMs": 132354,
+      "slotEndMs": 133204,
+      "startFrame": 3799,
+      "endFrame": 3971,
+      "slotEndFrame": 3996
+    },
+    {
+      "id": "07_2",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "theories_trio",
+      "subtitleText": "Teori Rusdi, Ambatu dibisiki jin. Teori Fuad, Ambatu punya kembaran di sekolah lain. Teori Pak Suki, penjaga sekolah, Ambatu cuma rajin.",
+      "startMs": 133204,
+      "endMs": 144436,
+      "slotEndMs": 145286,
+      "startFrame": 3996,
+      "endFrame": 4333,
+      "slotEndFrame": 4359
+    },
+    {
+      "id": "07_3",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "theories_rejected",
+      "subtitleText": "Teori terakhir, ditolak oleh mayoritas.",
+      "startMs": 145286,
+      "endMs": 148670,
+      "slotEndMs": 149470,
+      "startFrame": 4359,
+      "endFrame": 4460,
+      "slotEndFrame": 4484
+    },
+    {
+      "id": "07_4",
+      "blockLabel": "7 - Teori",
+      "speaker": "NARATOR",
+      "sceneId": "teacher_watching",
+      "subtitleText": "Guru berdiri di sampingnya, tiga kali ujian. Layarnya selalu di soal. Tidak pernah keluar. Dan itu, justru membuat kami makin curiga.",
+      "startMs": 149470,
+      "endMs": 160990,
+      "slotEndMs": 161990,
+      "startFrame": 4484,
+      "endFrame": 4830,
+      "slotEndFrame": 4860
+    },
+    {
+      "id": "08_1",
+      "blockLabel": "8 - Mengintip",
+      "speaker": "NARATOR",
+      "sceneId": "peek_desk",
+      "subtitleText": "Saat istirahat, HP Ambatu tergeletak di mejanya. Tidak dikunci. Tentu saja. Dia tidak punya apa pun untuk disembunyikan.",
+      "startMs": 161990,
+      "endMs": 172694,
+      "slotEndMs": 173544,
+      "startFrame": 4860,
+      "endFrame": 5181,
+      "slotEndFrame": 5206
+    },
+    {
+      "id": "08_2",
+      "blockLabel": "8 - Mengintip",
+      "speaker": "NARATOR",
+      "sceneId": "peek_icon",
+      "subtitleText": "Ada satu ikon aplikasi, yang tidak kukenal. Namanya Exambre.",
+      "startMs": 173544,
+      "endMs": 179184,
+      "slotEndMs": 180034,
+      "startFrame": 5206,
+      "endFrame": 5376,
+      "slotEndFrame": 5401
+    },
+    {
+      "id": "08_3",
+      "blockLabel": "8 - Mengintip",
+      "speaker": "NARATOR",
+      "sceneId": "peek_open",
+      "subtitleText": "Aku menahan napas. Lalu membukanya.",
+      "startMs": 180034,
+      "endMs": 184090,
+      "slotEndMs": 185090,
+      "startFrame": 5401,
+      "endFrame": 5523,
+      "slotEndFrame": 5553
+    },
+    {
+      "id": "09_1",
+      "blockLabel": "9 - Isi aplikasi",
+      "speaker": "NARATOR",
+      "sceneId": "exambre_tutor",
+      "subtitleText": "Isinya soal latihan. Catatan. Ada tutor AI, yang menjelaskan jawaban yang salah, tanpa menghela napas. Tidak seperti manusia.",
+      "startMs": 185090,
+      "endMs": 196274,
+      "slotEndMs": 197174,
+      "startFrame": 5553,
+      "endFrame": 5888,
+      "slotEndFrame": 5915
+    },
+    {
+      "id": "09_2",
+      "blockLabel": "9 - Isi aplikasi",
+      "speaker": "NARATOR",
+      "sceneId": "exambre_sim",
+      "subtitleText": "Ada soal yang diulang otomatis, kalau dia sering salah. Ada simulasi ujian, lengkap dengan waktunya. Jadi dia sudah gugup duluan, sebelum ujian betulan. Hemat gugup.",
+      "startMs": 197174,
+      "endMs": 210398,
+      "slotEndMs": 211398,
+      "startFrame": 5915,
+      "endFrame": 6312,
+      "slotEndFrame": 6342
+    },
+    {
+      "id": "09_3",
+      "blockLabel": "9 - Isi aplikasi",
+      "speaker": "NARATOR",
+      "sceneId": "exambre_camera",
+      "subtitleText": "Dan ada tombol foto. Satu halaman soal, difoto, langsung jadi latihan.",
+      "startMs": 211398,
+      "endMs": 218046,
+      "slotEndMs": 219046,
+      "startFrame": 6342,
+      "endFrame": 6541,
+      "slotEndFrame": 6571
+    },
+    {
+      "id": "10_1",
+      "blockLabel": "10 - Kejutan",
+      "speaker": "NARATOR",
+      "sceneId": "surprise_no_cheat",
+      "subtitleText": "Tidak ada tombol untuk keluar dari Exambro. Tidak ada tombol untuk membungkam alarm.",
+      "startMs": 219046,
+      "endMs": 224902,
+      "slotEndMs": 225752,
+      "startFrame": 6571,
+      "endFrame": 6747,
+      "slotEndFrame": 6773
+    },
+    {
+      "id": "10_2",
+      "blockLabel": "10 - Kejutan",
+      "speaker": "NARATOR",
+      "sceneId": "surprise_realization",
+      "subtitleText": "Tidak ada apa pun, yang bisa dipakai untuk menyontek.",
+      "startMs": 225752,
+      "endMs": 229496,
+      "slotEndMs": 230496,
+      "startFrame": 6773,
+      "endFrame": 6885,
+      "slotEndFrame": 6915
+    },
+    {
+      "id": "11a",
+      "blockLabel": "11a - Dipergoki",
+      "speaker": "AMBATU",
+      "sceneId": "ambatu_caught",
+      "subtitleText": "Sudah puas mengintip?",
+      "startMs": 230496,
+      "endMs": 232776,
+      "slotEndMs": 233676,
+      "startFrame": 6915,
+      "endFrame": 6983,
+      "slotEndFrame": 7010
+    },
+    {
+      "id": "11b_1",
+      "blockLabel": "11b - Narasi",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_basketball",
+      "subtitleText": "Aku menoleh. Ambatu berdiri di belakangku. Memantulkan bola basket. Entah dari mana datangnya bola itu.",
+      "startMs": 233676,
+      "endMs": 242892,
+      "slotEndMs": 243742,
+      "startFrame": 7010,
+      "endFrame": 7287,
+      "slotEndFrame": 7312
+    },
+    {
+      "id": "11b_2",
+      "blockLabel": "11b - Narasi",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_ask",
+      "subtitleText": "Aku bertanya, kenapa dia tidak pernah bilang.",
+      "startMs": 243742,
+      "endMs": 247270,
+      "slotEndMs": 248120,
+      "startFrame": 7312,
+      "endFrame": 7418,
+      "slotEndFrame": 7444
+    },
+    {
+      "id": "11b_3",
+      "blockLabel": "11b - Narasi",
+      "speaker": "NARATOR",
+      "sceneId": "ambatu_slow",
+      "subtitleText": "Ambatu menjawab, pelan.",
+      "startMs": 248120,
+      "endMs": 250784,
+      "slotEndMs": 251784,
+      "startFrame": 7444,
+      "endFrame": 7524,
+      "slotEndFrame": 7554
+    },
+    {
+      "id": "11c",
+      "blockLabel": "11c - Monolog meme",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_1",
+      "subtitleText": "Di Rongawi, semua orang menyontek. Kecuali aku.",
+      "startMs": 251784,
+      "endMs": 256968,
+      "slotEndMs": 257468,
+      "startFrame": 7554,
+      "endFrame": 7709,
+      "slotEndFrame": 7724
+    },
+    {
+      "id": "11d_1",
+      "blockLabel": "11d - Napas",
+      "speaker": "SFX_BREATH",
+      "sceneId": "monolog_breath_1",
+      "subtitleText": "",
+      "startMs": 257468,
+      "endMs": 258918,
+      "slotEndMs": 259418,
+      "startFrame": 7724,
+      "endFrame": 7768,
+      "slotEndFrame": 7783
+    },
+    {
+      "id": "11e_1",
+      "blockLabel": "11e - Lanjutan monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_2_cheat",
+      "subtitleText": "Dulu di lengan. Di paha. Di punggung teman. Sekarang, di browser.",
+      "startMs": 259418,
+      "endMs": 268034,
+      "slotEndMs": 268884,
+      "startFrame": 7783,
+      "endFrame": 8041,
+      "slotEndFrame": 8067
+    },
+    {
+      "id": "11e_2",
+      "blockLabel": "11e - Lanjutan monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_2_paksuki",
+      "subtitleText": "Pak Suki, menyontek jawaban teka-teki silang.",
+      "startMs": 268884,
+      "endMs": 272772,
+      "slotEndMs": 273622,
+      "startFrame": 8067,
+      "endFrame": 8183,
+      "slotEndFrame": 8209
+    },
+    {
+      "id": "11e_3",
+      "blockLabel": "11e - Lanjutan monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_2_except",
+      "subtitleText": "Kecuali aku.",
+      "startMs": 273622,
+      "endMs": 275614,
+      "slotEndMs": 276114,
+      "startFrame": 8209,
+      "endFrame": 8268,
+      "slotEndFrame": 8283
+    },
+    {
+      "id": "11d_2",
+      "blockLabel": "11d - Napas",
+      "speaker": "SFX_BREATH",
+      "sceneId": "monolog_breath_2",
+      "subtitleText": "",
+      "startMs": 276114,
+      "endMs": 277564,
+      "slotEndMs": 278064,
+      "startFrame": 8283,
+      "endFrame": 8327,
+      "slotEndFrame": 8342
+    },
+    {
+      "id": "11f",
+      "blockLabel": "11f - Penutup monolog",
+      "speaker": "AMBATU",
+      "sceneId": "monolog_3_end",
+      "subtitleText": "Aku belajar. Orang-orang di kota ini, tidak punya bakat.",
+      "startMs": 278064,
+      "endMs": 283632,
+      "slotEndMs": 284632,
+      "startFrame": 8342,
+      "endFrame": 8509,
+      "slotEndFrame": 8539
+    },
+    {
+      "id": "11g",
+      "blockLabel": "11g - Reaksi",
+      "speaker": "NARATOR",
+      "sceneId": "reaction_silent",
+      "subtitleText": "Aku ingin membantah. Tapi dia benar. Selama ini, tidak ada yang bertanya. Kami cuma menuduh.",
+      "startMs": 284632,
+      "endMs": 293632,
+      "slotEndMs": 294632,
+      "startFrame": 8539,
+      "endFrame": 8809,
+      "slotEndFrame": 8839
+    },
+    {
+      "id": "12_1",
+      "blockLabel": "12 - Punchline",
+      "speaker": "NARATOR",
+      "sceneId": "punchline_1",
+      "subtitleText": "Ternyata, penangkal Exambro, memang ada. Hanya saja, namanya bukan menyontek.",
+      "startMs": 294632,
+      "endMs": 301832,
+      "slotEndMs": 302732,
+      "startFrame": 8839,
+      "endFrame": 9055,
+      "slotEndFrame": 9082
+    },
+    {
+      "id": "12_2",
+      "blockLabel": "12 - Punchline",
+      "speaker": "NARATOR",
+      "sceneId": "punchline_belajar",
+      "subtitleText": "Namanya, belajar.",
+      "startMs": 302732,
+      "endMs": 305396,
+      "slotEndMs": 306896,
+      "startFrame": 9082,
+      "endFrame": 9162,
+      "slotEndFrame": 9207
+    },
+    {
+      "id": "12_3",
+      "blockLabel": "12 - Punchline",
+      "speaker": "NARATOR",
+      "sceneId": "punchline_disappointed",
+      "subtitleText": "Aku sedikit kecewa. Jawabannya terlalu masuk akal.",
+      "startMs": 306896,
+      "endMs": 311744,
+      "slotEndMs": 312744,
+      "startFrame": 9207,
+      "endFrame": 9352,
+      "slotEndFrame": 9382
+    },
+    {
+      "id": "13_1",
+      "blockLabel": "13 - Penutup",
+      "speaker": "NARATOR",
+      "sceneId": "outro_street",
+      "subtitleText": "Sejak itu, alarm ujian di Rongawi jarang berbunyi. Satu per satu, kami memasang Exambre.",
+      "startMs": 312744,
+      "endMs": 320088,
+      "slotEndMs": 321288,
+      "startFrame": 9382,
+      "endFrame": 9603,
+      "slotEndFrame": 9639
+    },
+    {
+      "id": "13_2",
+      "blockLabel": "13 - Penutup",
+      "speaker": "NARATOR",
+      "sceneId": "outro_rusdi_callback",
+      "subtitleText": "Kecuali Rusdi. Alarm Rusdi, masih berbunyi. Katanya, cuma mau melihat jam.",
+      "startMs": 321288,
+      "endMs": 329184,
+      "slotEndMs": 330384,
+      "startFrame": 9639,
+      "endFrame": 9876,
+      "slotEndFrame": 9912
+    }
+  ],
+  "sfxEvents": [
+    {
+      "id": "03_1_alarm_intro",
+      "file": "audio/ujian/sfx/alarm_loud.wav",
+      "volume": 0.42,
+      "startMs": 38408,
+      "startFrame": 1152
+    },
+    {
+      "id": "04_2_alarm_loud",
+      "file": "audio/ujian/sfx/alarm_loud.wav",
+      "volume": 0.52,
+      "startMs": 59194,
+      "startFrame": 1776
+    },
+    {
+      "id": "04_4_alarm_short",
+      "file": "audio/ujian/sfx/alarm_short.wav",
+      "volume": 0.55,
+      "startMs": 77598,
+      "startFrame": 2328
+    },
+    {
+      "id": "05_1_muffled_alarm",
+      "file": "audio/ujian/sfx/muffled_alarm.wav",
+      "volume": 0.65,
+      "startMs": 82758,
+      "startFrame": 2483
+    },
+    {
+      "id": "08_3_tap_screen",
+      "file": "audio/ujian/sfx/tap.wav",
+      "volume": 0.7,
+      "startMs": 180834,
+      "startFrame": 5425
+    },
+    {
+      "id": "09_3_camera_shutter",
+      "file": "audio/ujian/sfx/shutter.wav",
+      "volume": 0.7,
+      "startMs": 211798,
+      "startFrame": 6354
+    },
+    {
+      "id": "11b_1_basketball_bounce",
+      "file": "audio/ujian/sfx/basketball.wav",
+      "volume": 0.65,
+      "startMs": 234776,
+      "startFrame": 7043
+    },
+    {
+      "id": "13_2_alarm_outro",
+      "file": "audio/ujian/sfx/alarm_short.wav",
+      "volume": 0.45,
+      "startMs": 322188,
+      "startFrame": 9666
+    }
+  ],
+  "captions": [
+    {
+      "text": "Di",
+      "startMs": 700,
+      "endMs": 872,
+      "timestampMs": 786,
+      "confidence": null
+    },
+    {
+      "text": " Rongawi,",
+      "startMs": 871,
+      "endMs": 1508,
+      "timestampMs": 1190,
+      "confidence": null
+    },
+    {
+      "text": " dulu",
+      "startMs": 1766,
+      "endMs": 2011,
+      "timestampMs": 1889,
+      "confidence": null
+    },
+    {
+      "text": " ujian",
+      "startMs": 2011,
+      "endMs": 2317,
+      "timestampMs": 2164,
+      "confidence": null
+    },
+    {
+      "text": " masih",
+      "startMs": 2317,
+      "endMs": 2562,
+      "timestampMs": 2440,
+      "confidence": null
+    },
+    {
+      "text": " pakai",
+      "startMs": 2562,
+      "endMs": 2783,
+      "timestampMs": 2673,
+      "confidence": null
+    },
+    {
+      "text": " kertas.",
+      "startMs": 2783,
+      "endMs": 3371,
+      "timestampMs": 3077,
+      "confidence": null
+    },
+    {
+      "text": "Dan",
+      "startMs": 5200,
+      "endMs": 5457,
+      "timestampMs": 5329,
+      "confidence": null
+    },
+    {
+      "text": " kertas",
+      "startMs": 5457,
+      "endMs": 5739,
+      "timestampMs": 5598,
+      "confidence": null
+    },
+    {
+      "text": " itu,",
+      "startMs": 5739,
+      "endMs": 6217,
+      "timestampMs": 5978,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 6499,
+      "endMs": 6756,
+      "timestampMs": 6628,
+      "confidence": null
+    },
+    {
+      "text": " cuma",
+      "startMs": 6756,
+      "endMs": 6964,
+      "timestampMs": 6860,
+      "confidence": null
+    },
+    {
+      "text": " berisi",
+      "startMs": 6964,
+      "endMs": 7246,
+      "timestampMs": 7105,
+      "confidence": null
+    },
+    {
+      "text": " soal.",
+      "startMs": 7246,
+      "endMs": 7761,
+      "timestampMs": 7504,
+      "confidence": null
+    },
+    {
+      "text": " Ada",
+      "startMs": 8581,
+      "endMs": 8863,
+      "timestampMs": 8722,
+      "confidence": null
+    },
+    {
+      "text": " juga",
+      "startMs": 8863,
+      "endMs": 9145,
+      "timestampMs": 9004,
+      "confidence": null
+    },
+    {
+      "text": " kertas",
+      "startMs": 9145,
+      "endMs": 9464,
+      "timestampMs": 9305,
+      "confidence": null
+    },
+    {
+      "text": " kecil.",
+      "startMs": 9463,
+      "endMs": 9990,
+      "timestampMs": 9727,
+      "confidence": null
+    },
+    {
+      "text": " Terlipat",
+      "startMs": 10812,
+      "endMs": 11302,
+      "timestampMs": 11057,
+      "confidence": null
+    },
+    {
+      "text": " rapi.",
+      "startMs": 11302,
+      "endMs": 11829,
+      "timestampMs": 11566,
+      "confidence": null
+    },
+    {
+      "text": " Di",
+      "startMs": 12650,
+      "endMs": 12871,
+      "timestampMs": 12761,
+      "confidence": null
+    },
+    {
+      "text": " dalam",
+      "startMs": 12871,
+      "endMs": 13128,
+      "timestampMs": 13000,
+      "confidence": null
+    },
+    {
+      "text": " kaus",
+      "startMs": 13128,
+      "endMs": 13398,
+      "timestampMs": 13263,
+      "confidence": null
+    },
+    {
+      "text": " kaki.",
+      "startMs": 13398,
+      "endMs": 13913,
+      "timestampMs": 13656,
+      "confidence": null
+    },
+    {
+      "text": "Ada",
+      "startMs": 15748,
+      "endMs": 16042,
+      "timestampMs": 15895,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 16042,
+      "endMs": 16177,
+      "timestampMs": 16110,
+      "confidence": null
+    },
+    {
+      "text": " menulis",
+      "startMs": 16177,
+      "endMs": 16520,
+      "timestampMs": 16349,
+      "confidence": null
+    },
+    {
+      "text": " rumus",
+      "startMs": 16520,
+      "endMs": 16863,
+      "timestampMs": 16692,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 16863,
+      "endMs": 16961,
+      "timestampMs": 16912,
+      "confidence": null
+    },
+    {
+      "text": " lengan.",
+      "startMs": 16961,
+      "endMs": 17439,
+      "timestampMs": 17200,
+      "confidence": null
+    },
+    {
+      "text": " Ada",
+      "startMs": 18259,
+      "endMs": 18602,
+      "timestampMs": 18431,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 18602,
+      "endMs": 18774,
+      "timestampMs": 18688,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 18774,
+      "endMs": 18860,
+      "timestampMs": 18817,
+      "confidence": null
+    },
+    {
+      "text": " paha.",
+      "startMs": 18860,
+      "endMs": 19362,
+      "timestampMs": 19111,
+      "confidence": null
+    },
+    {
+      "text": " Ada",
+      "startMs": 20183,
+      "endMs": 20502,
+      "timestampMs": 20343,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 20502,
+      "endMs": 20661,
+      "timestampMs": 20582,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 20661,
+      "endMs": 20747,
+      "timestampMs": 20704,
+      "confidence": null
+    },
+    {
+      "text": " punggung",
+      "startMs": 20747,
+      "endMs": 21066,
+      "timestampMs": 20907,
+      "confidence": null
+    },
+    {
+      "text": " teman.",
+      "startMs": 21065,
+      "endMs": 21543,
+      "timestampMs": 21304,
+      "confidence": null
+    },
+    {
+      "text": " Yang",
+      "startMs": 22364,
+      "endMs": 22585,
+      "timestampMs": 22475,
+      "confidence": null
+    },
+    {
+      "text": " terakhir",
+      "startMs": 22585,
+      "endMs": 22867,
+      "timestampMs": 22726,
+      "confidence": null
+    },
+    {
+      "text": " itu,",
+      "startMs": 22867,
+      "endMs": 23345,
+      "timestampMs": 23106,
+      "confidence": null
+    },
+    {
+      "text": " kerja",
+      "startMs": 23614,
+      "endMs": 23969,
+      "timestampMs": 23792,
+      "confidence": null
+    },
+    {
+      "text": " sama",
+      "startMs": 23970,
+      "endMs": 24227,
+      "timestampMs": 24099,
+      "confidence": null
+    },
+    {
+      "text": " tim.",
+      "startMs": 24227,
+      "endMs": 24631,
+      "timestampMs": 24429,
+      "confidence": null
+    },
+    {
+      "text": "Hasilnya,",
+      "startMs": 26564,
+      "endMs": 27324,
+      "timestampMs": 26944,
+      "confidence": null
+    },
+    {
+      "text": " nilai",
+      "startMs": 27593,
+      "endMs": 27850,
+      "timestampMs": 27722,
+      "confidence": null
+    },
+    {
+      "text": " satu",
+      "startMs": 27850,
+      "endMs": 28083,
+      "timestampMs": 27967,
+      "confidence": null
+    },
+    {
+      "text": " kelas",
+      "startMs": 28083,
+      "endMs": 28328,
+      "timestampMs": 28206,
+      "confidence": null
+    },
+    {
+      "text": " bagus",
+      "startMs": 28328,
+      "endMs": 28585,
+      "timestampMs": 28457,
+      "confidence": null
+    },
+    {
+      "text": " semua.",
+      "startMs": 28586,
+      "endMs": 29052,
+      "timestampMs": 28819,
+      "confidence": null
+    },
+    {
+      "text": " Rata-rata",
+      "startMs": 29872,
+      "endMs": 30460,
+      "timestampMs": 30166,
+      "confidence": null
+    },
+    {
+      "text": " sembilan",
+      "startMs": 30460,
+      "endMs": 30815,
+      "timestampMs": 30638,
+      "confidence": null
+    },
+    {
+      "text": " puluh.",
+      "startMs": 30815,
+      "endMs": 31281,
+      "timestampMs": 31048,
+      "confidence": null
+    },
+    {
+      "text": " Anehnya,",
+      "startMs": 32102,
+      "endMs": 32776,
+      "timestampMs": 32439,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 33058,
+      "endMs": 33266,
+      "timestampMs": 33162,
+      "confidence": null
+    },
+    {
+      "text": " ada",
+      "startMs": 33266,
+      "endMs": 33450,
+      "timestampMs": 33358,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 33450,
+      "endMs": 33585,
+      "timestampMs": 33518,
+      "confidence": null
+    },
+    {
+      "text": " pernah",
+      "startMs": 33585,
+      "endMs": 33830,
+      "timestampMs": 33708,
+      "confidence": null
+    },
+    {
+      "text": " terlihat",
+      "startMs": 33830,
+      "endMs": 34185,
+      "timestampMs": 34008,
+      "confidence": null
+    },
+    {
+      "text": " belajar.",
+      "startMs": 34185,
+      "endMs": 34785,
+      "timestampMs": 34485,
+      "confidence": null
+    },
+    {
+      "text": "Lalu",
+      "startMs": 36708,
+      "endMs": 37014,
+      "timestampMs": 36861,
+      "confidence": null
+    },
+    {
+      "text": " sekolah",
+      "startMs": 37014,
+      "endMs": 37418,
+      "timestampMs": 37216,
+      "confidence": null
+    },
+    {
+      "text": " memasang",
+      "startMs": 37419,
+      "endMs": 37823,
+      "timestampMs": 37621,
+      "confidence": null
+    },
+    {
+      "text": " Exambro.",
+      "startMs": 37823,
+      "endMs": 38509,
+      "timestampMs": 38166,
+      "confidence": null
+    },
+    {
+      "text": " Ujian",
+      "startMs": 39329,
+      "endMs": 39721,
+      "timestampMs": 39525,
+      "confidence": null
+    },
+    {
+      "text": " dikerjakan",
+      "startMs": 39721,
+      "endMs": 40297,
+      "timestampMs": 40009,
+      "confidence": null
+    },
+    {
+      "text": " lewat",
+      "startMs": 40297,
+      "endMs": 40542,
+      "timestampMs": 40420,
+      "confidence": null
+    },
+    {
+      "text": " HP.",
+      "startMs": 40542,
+      "endMs": 41167,
+      "timestampMs": 40855,
+      "confidence": null
+    },
+    {
+      "text": " Layar",
+      "startMs": 41989,
+      "endMs": 42418,
+      "timestampMs": 42204,
+      "confidence": null
+    },
+    {
+      "text": " dikunci.",
+      "startMs": 42418,
+      "endMs": 43141,
+      "timestampMs": 42780,
+      "confidence": null
+    },
+    {
+      "text": " Kalau",
+      "startMs": 43961,
+      "endMs": 44194,
+      "timestampMs": 44078,
+      "confidence": null
+    },
+    {
+      "text": " keluar",
+      "startMs": 44194,
+      "endMs": 44476,
+      "timestampMs": 44335,
+      "confidence": null
+    },
+    {
+      "text": " dari",
+      "startMs": 44476,
+      "endMs": 44648,
+      "timestampMs": 44562,
+      "confidence": null
+    },
+    {
+      "text": " aplikasi,",
+      "startMs": 44648,
+      "endMs": 45383,
+      "timestampMs": 45016,
+      "confidence": null
+    },
+    {
+      "text": " alarm",
+      "startMs": 45677,
+      "endMs": 46008,
+      "timestampMs": 45843,
+      "confidence": null
+    },
+    {
+      "text": " akan",
+      "startMs": 46008,
+      "endMs": 46216,
+      "timestampMs": 46112,
+      "confidence": null
+    },
+    {
+      "text": " berbunyi.",
+      "startMs": 46216,
+      "endMs": 46804,
+      "timestampMs": 46510,
+      "confidence": null
+    },
+    {
+      "text": " Keras.",
+      "startMs": 47626,
+      "endMs": 48325,
+      "timestampMs": 47976,
+      "confidence": null
+    },
+    {
+      "text": " Sangat",
+      "startMs": 49146,
+      "endMs": 49587,
+      "timestampMs": 49367,
+      "confidence": null
+    },
+    {
+      "text": " keras.",
+      "startMs": 49587,
+      "endMs": 50126,
+      "timestampMs": 49857,
+      "confidence": null
+    },
+    {
+      "text": "Hari",
+      "startMs": 52060,
+      "endMs": 52305,
+      "timestampMs": 52183,
+      "confidence": null
+    },
+    {
+      "text": " pertama,",
+      "startMs": 52305,
+      "endMs": 52967,
+      "timestampMs": 52636,
+      "confidence": null
+    },
+    {
+      "text": " Rusdi",
+      "startMs": 53224,
+      "endMs": 53592,
+      "timestampMs": 53408,
+      "confidence": null
+    },
+    {
+      "text": " membuka",
+      "startMs": 53591,
+      "endMs": 53922,
+      "timestampMs": 53757,
+      "confidence": null
+    },
+    {
+      "text": " browser.",
+      "startMs": 53922,
+      "endMs": 54559,
+      "timestampMs": 54241,
+      "confidence": null
+    },
+    {
+      "text": " Katanya,",
+      "startMs": 55380,
+      "endMs": 56054,
+      "timestampMs": 55717,
+      "confidence": null
+    },
+    {
+      "text": " cuma",
+      "startMs": 56311,
+      "endMs": 56581,
+      "timestampMs": 56446,
+      "confidence": null
+    },
+    {
+      "text": " mau",
+      "startMs": 56581,
+      "endMs": 56753,
+      "timestampMs": 56667,
+      "confidence": null
+    },
+    {
+      "text": " melihat",
+      "startMs": 56752,
+      "endMs": 57083,
+      "timestampMs": 56918,
+      "confidence": null
+    },
+    {
+      "text": " jam.",
+      "startMs": 57083,
+      "endMs": 57524,
+      "timestampMs": 57304,
+      "confidence": null
+    },
+    {
+      "text": "Alarm",
+      "startMs": 59294,
+      "endMs": 59686,
+      "timestampMs": 59490,
+      "confidence": null
+    },
+    {
+      "text": " berbunyi.",
+      "startMs": 59686,
+      "endMs": 60348,
+      "timestampMs": 60017,
+      "confidence": null
+    },
+    {
+      "text": " Satu",
+      "startMs": 61168,
+      "endMs": 61523,
+      "timestampMs": 61346,
+      "confidence": null
+    },
+    {
+      "text": " kelas",
+      "startMs": 61523,
+      "endMs": 61793,
+      "timestampMs": 61658,
+      "confidence": null
+    },
+    {
+      "text": " menoleh.",
+      "startMs": 61793,
+      "endMs": 62369,
+      "timestampMs": 62081,
+      "confidence": null
+    },
+    {
+      "text": " Guru",
+      "startMs": 63190,
+      "endMs": 63545,
+      "timestampMs": 63368,
+      "confidence": null
+    },
+    {
+      "text": " menoleh.",
+      "startMs": 63545,
+      "endMs": 64158,
+      "timestampMs": 63852,
+      "confidence": null
+    },
+    {
+      "text": " Ayam",
+      "startMs": 64979,
+      "endMs": 65310,
+      "timestampMs": 65145,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 65310,
+      "endMs": 65390,
+      "timestampMs": 65350,
+      "confidence": null
+    },
+    {
+      "text": " halaman",
+      "startMs": 65383,
+      "endMs": 65677,
+      "timestampMs": 65530,
+      "confidence": null
+    },
+    {
+      "text": " sekolah,",
+      "startMs": 65677,
+      "endMs": 66265,
+      "timestampMs": 65971,
+      "confidence": null
+    },
+    {
+      "text": " ikut",
+      "startMs": 66486,
+      "endMs": 66768,
+      "timestampMs": 66627,
+      "confidence": null
+    },
+    {
+      "text": " menoleh.",
+      "startMs": 66768,
+      "endMs": 67344,
+      "timestampMs": 67056,
+      "confidence": null
+    },
+    {
+      "text": "Guru",
+      "startMs": 69120,
+      "endMs": 69377,
+      "timestampMs": 69249,
+      "confidence": null
+    },
+    {
+      "text": " bertanya,",
+      "startMs": 69377,
+      "endMs": 70051,
+      "timestampMs": 69714,
+      "confidence": null
+    },
+    {
+      "text": " kenapa",
+      "startMs": 70321,
+      "endMs": 70664,
+      "timestampMs": 70493,
+      "confidence": null
+    },
+    {
+      "text": " dia",
+      "startMs": 70664,
+      "endMs": 70823,
+      "timestampMs": 70744,
+      "confidence": null
+    },
+    {
+      "text": " membuka",
+      "startMs": 70823,
+      "endMs": 71142,
+      "timestampMs": 70983,
+      "confidence": null
+    },
+    {
+      "text": " browser.",
+      "startMs": 71142,
+      "endMs": 71767,
+      "timestampMs": 71455,
+      "confidence": null
+    },
+    {
+      "text": " Rusdi",
+      "startMs": 72587,
+      "endMs": 72979,
+      "timestampMs": 72783,
+      "confidence": null
+    },
+    {
+      "text": " menjawab,",
+      "startMs": 72979,
+      "endMs": 73579,
+      "timestampMs": 73279,
+      "confidence": null
+    },
+    {
+      "text": " \"Browsernya",
+      "startMs": 73862,
+      "endMs": 74450,
+      "timestampMs": 74156,
+      "confidence": null
+    },
+    {
+      "text": " buka",
+      "startMs": 74450,
+      "endMs": 74671,
+      "timestampMs": 74561,
+      "confidence": null
+    },
+    {
+      "text": " sendiri,",
+      "startMs": 74670,
+      "endMs": 75246,
+      "timestampMs": 74958,
+      "confidence": null
+    },
+    {
+      "text": " Pak.\"",
+      "startMs": 75443,
+      "endMs": 75786,
+      "timestampMs": 75615,
+      "confidence": null
+    },
+    {
+      "text": "Alarm",
+      "startMs": 77698,
+      "endMs": 78029,
+      "timestampMs": 77864,
+      "confidence": null
+    },
+    {
+      "text": " kedua,",
+      "startMs": 78028,
+      "endMs": 78604,
+      "timestampMs": 78316,
+      "confidence": null
+    },
+    {
+      "text": " berbunyi.",
+      "startMs": 78825,
+      "endMs": 79536,
+      "timestampMs": 79181,
+      "confidence": null
+    },
+    {
+      "text": "Hari",
+      "startMs": 81458,
+      "endMs": 81703,
+      "timestampMs": 81581,
+      "confidence": null
+    },
+    {
+      "text": " kedua,",
+      "startMs": 81703,
+      "endMs": 82242,
+      "timestampMs": 81973,
+      "confidence": null
+    },
+    {
+      "text": " tiga",
+      "startMs": 82499,
+      "endMs": 82769,
+      "timestampMs": 82634,
+      "confidence": null
+    },
+    {
+      "text": " orang",
+      "startMs": 82769,
+      "endMs": 83002,
+      "timestampMs": 82886,
+      "confidence": null
+    },
+    {
+      "text": " tertangkap.",
+      "startMs": 83002,
+      "endMs": 83664,
+      "timestampMs": 83333,
+      "confidence": null
+    },
+    {
+      "text": " Seseorang",
+      "startMs": 84484,
+      "endMs": 84999,
+      "timestampMs": 84742,
+      "confidence": null
+    },
+    {
+      "text": " mencoba",
+      "startMs": 84998,
+      "endMs": 85378,
+      "timestampMs": 85188,
+      "confidence": null
+    },
+    {
+      "text": " meredam",
+      "startMs": 85378,
+      "endMs": 85684,
+      "timestampMs": 85531,
+      "confidence": null
+    },
+    {
+      "text": " alarmnya",
+      "startMs": 85684,
+      "endMs": 86137,
+      "timestampMs": 85911,
+      "confidence": null
+    },
+    {
+      "text": " dengan",
+      "startMs": 86138,
+      "endMs": 86383,
+      "timestampMs": 86261,
+      "confidence": null
+    },
+    {
+      "text": " bantal.",
+      "startMs": 86383,
+      "endMs": 86959,
+      "timestampMs": 86671,
+      "confidence": null
+    },
+    {
+      "text": " Alarmnya",
+      "startMs": 87781,
+      "endMs": 88308,
+      "timestampMs": 88045,
+      "confidence": null
+    },
+    {
+      "text": " teredam.",
+      "startMs": 88308,
+      "endMs": 88958,
+      "timestampMs": 88633,
+      "confidence": null
+    },
+    {
+      "text": " Harga",
+      "startMs": 89778,
+      "endMs": 90182,
+      "timestampMs": 89980,
+      "confidence": null
+    },
+    {
+      "text": " dirinya",
+      "startMs": 90182,
+      "endMs": 90525,
+      "timestampMs": 90354,
+      "confidence": null
+    },
+    {
+      "text": " tidak.",
+      "startMs": 90526,
+      "endMs": 91041,
+      "timestampMs": 90784,
+      "confidence": null
+    },
+    {
+      "text": "Hari",
+      "startMs": 92970,
+      "endMs": 93215,
+      "timestampMs": 93093,
+      "confidence": null
+    },
+    {
+      "text": " ketiga,",
+      "startMs": 93215,
+      "endMs": 93828,
+      "timestampMs": 93522,
+      "confidence": null
+    },
+    {
+      "text": " aku",
+      "startMs": 94097,
+      "endMs": 94330,
+      "timestampMs": 94214,
+      "confidence": null
+    },
+    {
+      "text": " berhenti",
+      "startMs": 94330,
+      "endMs": 94698,
+      "timestampMs": 94514,
+      "confidence": null
+    },
+    {
+      "text": " menghitung.",
+      "startMs": 94697,
+      "endMs": 95322,
+      "timestampMs": 95010,
+      "confidence": null
+    },
+    {
+      "text": " Rata-rata",
+      "startMs": 96143,
+      "endMs": 96609,
+      "timestampMs": 96376,
+      "confidence": null
+    },
+    {
+      "text": " nilai",
+      "startMs": 96608,
+      "endMs": 96841,
+      "timestampMs": 96725,
+      "confidence": null
+    },
+    {
+      "text": " kelas",
+      "startMs": 96841,
+      "endMs": 97062,
+      "timestampMs": 96952,
+      "confidence": null
+    },
+    {
+      "text": " turun,",
+      "startMs": 97062,
+      "endMs": 97528,
+      "timestampMs": 97295,
+      "confidence": null
+    },
+    {
+      "text": " dari",
+      "startMs": 97797,
+      "endMs": 98030,
+      "timestampMs": 97914,
+      "confidence": null
+    },
+    {
+      "text": " sembilan",
+      "startMs": 98030,
+      "endMs": 98349,
+      "timestampMs": 98190,
+      "confidence": null
+    },
+    {
+      "text": " puluh,",
+      "startMs": 98348,
+      "endMs": 98789,
+      "timestampMs": 98569,
+      "confidence": null
+    },
+    {
+      "text": " menjadi",
+      "startMs": 99022,
+      "endMs": 99414,
+      "timestampMs": 99218,
+      "confidence": null
+    },
+    {
+      "text": " empat",
+      "startMs": 99415,
+      "endMs": 99648,
+      "timestampMs": 99532,
+      "confidence": null
+    },
+    {
+      "text": " puluh",
+      "startMs": 99647,
+      "endMs": 99806,
+      "timestampMs": 99727,
+      "confidence": null
+    },
+    {
+      "text": " satu.",
+      "startMs": 99807,
+      "endMs": 100322,
+      "timestampMs": 100065,
+      "confidence": null
+    },
+    {
+      "text": "Hanya",
+      "startMs": 102250,
+      "endMs": 102569,
+      "timestampMs": 102410,
+      "confidence": null
+    },
+    {
+      "text": " satu",
+      "startMs": 102569,
+      "endMs": 102777,
+      "timestampMs": 102673,
+      "confidence": null
+    },
+    {
+      "text": " orang",
+      "startMs": 102777,
+      "endMs": 103034,
+      "timestampMs": 102906,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 103034,
+      "endMs": 103157,
+      "timestampMs": 103096,
+      "confidence": null
+    },
+    {
+      "text": " nilainya",
+      "startMs": 103157,
+      "endMs": 103598,
+      "timestampMs": 103378,
+      "confidence": null
+    },
+    {
+      "text": " tetap",
+      "startMs": 103598,
+      "endMs": 103843,
+      "timestampMs": 103721,
+      "confidence": null
+    },
+    {
+      "text": " bagus.",
+      "startMs": 103843,
+      "endMs": 104419,
+      "timestampMs": 104131,
+      "confidence": null
+    },
+    {
+      "text": " Namanya",
+      "startMs": 105239,
+      "endMs": 105729,
+      "timestampMs": 105484,
+      "confidence": null
+    },
+    {
+      "text": " Ambatu.",
+      "startMs": 105729,
+      "endMs": 106379,
+      "timestampMs": 106054,
+      "confidence": null
+    },
+    {
+      "text": "Namanya",
+      "startMs": 108164,
+      "endMs": 108617,
+      "timestampMs": 108391,
+      "confidence": null
+    },
+    {
+      "text": " aneh.",
+      "startMs": 108617,
+      "endMs": 109144,
+      "timestampMs": 108881,
+      "confidence": null
+    },
+    {
+      "text": " Tapi",
+      "startMs": 109964,
+      "endMs": 110258,
+      "timestampMs": 110111,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 110258,
+      "endMs": 110466,
+      "timestampMs": 110362,
+      "confidence": null
+    },
+    {
+      "text": " ada",
+      "startMs": 110466,
+      "endMs": 110674,
+      "timestampMs": 110570,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 110675,
+      "endMs": 110822,
+      "timestampMs": 110749,
+      "confidence": null
+    },
+    {
+      "text": " berani",
+      "startMs": 110822,
+      "endMs": 111092,
+      "timestampMs": 110957,
+      "confidence": null
+    },
+    {
+      "text": " menertawakan.",
+      "startMs": 111091,
+      "endMs": 111961,
+      "timestampMs": 111526,
+      "confidence": null
+    },
+    {
+      "text": " Soalnya,",
+      "startMs": 112783,
+      "endMs": 113531,
+      "timestampMs": 113157,
+      "confidence": null
+    },
+    {
+      "text": " nilainya",
+      "startMs": 113812,
+      "endMs": 114278,
+      "timestampMs": 114045,
+      "confidence": null
+    },
+    {
+      "text": " sembilan",
+      "startMs": 114278,
+      "endMs": 114646,
+      "timestampMs": 114462,
+      "confidence": null
+    },
+    {
+      "text": " puluh",
+      "startMs": 114645,
+      "endMs": 114829,
+      "timestampMs": 114737,
+      "confidence": null
+    },
+    {
+      "text": " lima.",
+      "startMs": 114829,
+      "endMs": 115270,
+      "timestampMs": 115050,
+      "confidence": null
+    },
+    {
+      "text": "Dia",
+      "startMs": 117054,
+      "endMs": 117336,
+      "timestampMs": 117195,
+      "confidence": null
+    },
+    {
+      "text": " duduk",
+      "startMs": 117336,
+      "endMs": 117642,
+      "timestampMs": 117489,
+      "confidence": null
+    },
+    {
+      "text": " paling",
+      "startMs": 117642,
+      "endMs": 117863,
+      "timestampMs": 117753,
+      "confidence": null
+    },
+    {
+      "text": " belakang.",
+      "startMs": 117863,
+      "endMs": 118451,
+      "timestampMs": 118157,
+      "confidence": null
+    },
+    {
+      "text": " HP-nya",
+      "startMs": 119271,
+      "endMs": 119847,
+      "timestampMs": 119559,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 119847,
+      "endMs": 120092,
+      "timestampMs": 119970,
+      "confidence": null
+    },
+    {
+      "text": " pernah",
+      "startMs": 120092,
+      "endMs": 120337,
+      "timestampMs": 120215,
+      "confidence": null
+    },
+    {
+      "text": " berbunyi.",
+      "startMs": 120337,
+      "endMs": 120962,
+      "timestampMs": 120650,
+      "confidence": null
+    },
+    {
+      "text": " Konsisten.",
+      "startMs": 121783,
+      "endMs": 122714,
+      "timestampMs": 122249,
+      "confidence": null
+    },
+    {
+      "text": " Terlalu",
+      "startMs": 123536,
+      "endMs": 124002,
+      "timestampMs": 123769,
+      "confidence": null
+    },
+    {
+      "text": " konsisten.",
+      "startMs": 124001,
+      "endMs": 124798,
+      "timestampMs": 124400,
+      "confidence": null
+    },
+    {
+      "text": "Satu",
+      "startMs": 126718,
+      "endMs": 127024,
+      "timestampMs": 126871,
+      "confidence": null
+    },
+    {
+      "text": " kelas",
+      "startMs": 127024,
+      "endMs": 127245,
+      "timestampMs": 127135,
+      "confidence": null
+    },
+    {
+      "text": " yakin,",
+      "startMs": 127244,
+      "endMs": 127746,
+      "timestampMs": 127495,
+      "confidence": null
+    },
+    {
+      "text": " dia",
+      "startMs": 128017,
+      "endMs": 128225,
+      "timestampMs": 128121,
+      "confidence": null
+    },
+    {
+      "text": " punya",
+      "startMs": 128225,
+      "endMs": 128446,
+      "timestampMs": 128336,
+      "confidence": null
+    },
+    {
+      "text": " aplikasi",
+      "startMs": 128445,
+      "endMs": 128862,
+      "timestampMs": 128654,
+      "confidence": null
+    },
+    {
+      "text": " rahasia.",
+      "startMs": 128862,
+      "endMs": 129499,
+      "timestampMs": 129181,
+      "confidence": null
+    },
+    {
+      "text": " Penangkal",
+      "startMs": 130320,
+      "endMs": 130835,
+      "timestampMs": 130578,
+      "confidence": null
+    },
+    {
+      "text": " Exambro.",
+      "startMs": 130835,
+      "endMs": 131534,
+      "timestampMs": 131185,
+      "confidence": null
+    },
+    {
+      "text": "Teori",
+      "startMs": 133304,
+      "endMs": 133623,
+      "timestampMs": 133464,
+      "confidence": null
+    },
+    {
+      "text": " Rusdi,",
+      "startMs": 133622,
+      "endMs": 134173,
+      "timestampMs": 133898,
+      "confidence": null
+    },
+    {
+      "text": " Ambatu",
+      "startMs": 134443,
+      "endMs": 134847,
+      "timestampMs": 134645,
+      "confidence": null
+    },
+    {
+      "text": " dibisiki",
+      "startMs": 134848,
+      "endMs": 135301,
+      "timestampMs": 135075,
+      "confidence": null
+    },
+    {
+      "text": " jin.",
+      "startMs": 135301,
+      "endMs": 135742,
+      "timestampMs": 135522,
+      "confidence": null
+    },
+    {
+      "text": " Teori",
+      "startMs": 136562,
+      "endMs": 136856,
+      "timestampMs": 136709,
+      "confidence": null
+    },
+    {
+      "text": " Fuad,",
+      "startMs": 136856,
+      "endMs": 137334,
+      "timestampMs": 137095,
+      "confidence": null
+    },
+    {
+      "text": " Ambatu",
+      "startMs": 137592,
+      "endMs": 137947,
+      "timestampMs": 137770,
+      "confidence": null
+    },
+    {
+      "text": " punya",
+      "startMs": 137947,
+      "endMs": 138168,
+      "timestampMs": 138058,
+      "confidence": null
+    },
+    {
+      "text": " kembaran",
+      "startMs": 138168,
+      "endMs": 138523,
+      "timestampMs": 138346,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 138523,
+      "endMs": 138603,
+      "timestampMs": 138563,
+      "confidence": null
+    },
+    {
+      "text": " sekolah",
+      "startMs": 138584,
+      "endMs": 138903,
+      "timestampMs": 138744,
+      "confidence": null
+    },
+    {
+      "text": " lain.",
+      "startMs": 138903,
+      "endMs": 139356,
+      "timestampMs": 139130,
+      "confidence": null
+    },
+    {
+      "text": " Teori",
+      "startMs": 140178,
+      "endMs": 140448,
+      "timestampMs": 140313,
+      "confidence": null
+    },
+    {
+      "text": " Pak",
+      "startMs": 140447,
+      "endMs": 140594,
+      "timestampMs": 140521,
+      "confidence": null
+    },
+    {
+      "text": " Suki,",
+      "startMs": 140594,
+      "endMs": 141096,
+      "timestampMs": 140845,
+      "confidence": null
+    },
+    {
+      "text": " penjaga",
+      "startMs": 141354,
+      "endMs": 141709,
+      "timestampMs": 141532,
+      "confidence": null
+    },
+    {
+      "text": " sekolah,",
+      "startMs": 141709,
+      "endMs": 142285,
+      "timestampMs": 141997,
+      "confidence": null
+    },
+    {
+      "text": " Ambatu",
+      "startMs": 142506,
+      "endMs": 142849,
+      "timestampMs": 142678,
+      "confidence": null
+    },
+    {
+      "text": " cuma",
+      "startMs": 142849,
+      "endMs": 143057,
+      "timestampMs": 142953,
+      "confidence": null
+    },
+    {
+      "text": " rajin.",
+      "startMs": 143057,
+      "endMs": 143596,
+      "timestampMs": 143327,
+      "confidence": null
+    },
+    {
+      "text": "Teori",
+      "startMs": 145386,
+      "endMs": 145668,
+      "timestampMs": 145527,
+      "confidence": null
+    },
+    {
+      "text": " terakhir,",
+      "startMs": 145667,
+      "endMs": 146255,
+      "timestampMs": 145961,
+      "confidence": null
+    },
+    {
+      "text": " ditolak",
+      "startMs": 146501,
+      "endMs": 146893,
+      "timestampMs": 146697,
+      "confidence": null
+    },
+    {
+      "text": " oleh",
+      "startMs": 146893,
+      "endMs": 147077,
+      "timestampMs": 146985,
+      "confidence": null
+    },
+    {
+      "text": " mayoritas.",
+      "startMs": 147077,
+      "endMs": 147849,
+      "timestampMs": 147463,
+      "confidence": null
+    },
+    {
+      "text": "Guru",
+      "startMs": 149570,
+      "endMs": 149840,
+      "timestampMs": 149705,
+      "confidence": null
+    },
+    {
+      "text": " berdiri",
+      "startMs": 149839,
+      "endMs": 150231,
+      "timestampMs": 150035,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 150231,
+      "endMs": 150317,
+      "timestampMs": 150274,
+      "confidence": null
+    },
+    {
+      "text": " sampingnya,",
+      "startMs": 150317,
+      "endMs": 151016,
+      "timestampMs": 150667,
+      "confidence": null
+    },
+    {
+      "text": " tiga",
+      "startMs": 151285,
+      "endMs": 151579,
+      "timestampMs": 151432,
+      "confidence": null
+    },
+    {
+      "text": " kali",
+      "startMs": 151579,
+      "endMs": 151763,
+      "timestampMs": 151671,
+      "confidence": null
+    },
+    {
+      "text": " ujian.",
+      "startMs": 151763,
+      "endMs": 152363,
+      "timestampMs": 152063,
+      "confidence": null
+    },
+    {
+      "text": " Layarnya",
+      "startMs": 153184,
+      "endMs": 153699,
+      "timestampMs": 153442,
+      "confidence": null
+    },
+    {
+      "text": " selalu",
+      "startMs": 153699,
+      "endMs": 154042,
+      "timestampMs": 153871,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 154042,
+      "endMs": 154128,
+      "timestampMs": 154085,
+      "confidence": null
+    },
+    {
+      "text": " soal.",
+      "startMs": 154128,
+      "endMs": 154655,
+      "timestampMs": 154392,
+      "confidence": null
+    },
+    {
+      "text": " Tidak",
+      "startMs": 155476,
+      "endMs": 155807,
+      "timestampMs": 155642,
+      "confidence": null
+    },
+    {
+      "text": " pernah",
+      "startMs": 155806,
+      "endMs": 156088,
+      "timestampMs": 155947,
+      "confidence": null
+    },
+    {
+      "text": " keluar.",
+      "startMs": 156088,
+      "endMs": 156652,
+      "timestampMs": 156370,
+      "confidence": null
+    },
+    {
+      "text": " Dan",
+      "startMs": 157473,
+      "endMs": 157694,
+      "timestampMs": 157584,
+      "confidence": null
+    },
+    {
+      "text": " itu,",
+      "startMs": 157694,
+      "endMs": 158172,
+      "timestampMs": 157933,
+      "confidence": null
+    },
+    {
+      "text": " justru",
+      "startMs": 158429,
+      "endMs": 158821,
+      "timestampMs": 158625,
+      "confidence": null
+    },
+    {
+      "text": " membuat",
+      "startMs": 158821,
+      "endMs": 159103,
+      "timestampMs": 158962,
+      "confidence": null
+    },
+    {
+      "text": " kami",
+      "startMs": 159103,
+      "endMs": 159324,
+      "timestampMs": 159214,
+      "confidence": null
+    },
+    {
+      "text": " makin",
+      "startMs": 159323,
+      "endMs": 159556,
+      "timestampMs": 159440,
+      "confidence": null
+    },
+    {
+      "text": " curiga.",
+      "startMs": 159556,
+      "endMs": 160156,
+      "timestampMs": 159856,
+      "confidence": null
+    },
+    {
+      "text": "Saat",
+      "startMs": 162090,
+      "endMs": 162396,
+      "timestampMs": 162243,
+      "confidence": null
+    },
+    {
+      "text": " istirahat,",
+      "startMs": 162396,
+      "endMs": 163107,
+      "timestampMs": 162752,
+      "confidence": null
+    },
+    {
+      "text": " HP",
+      "startMs": 163376,
+      "endMs": 163731,
+      "timestampMs": 163554,
+      "confidence": null
+    },
+    {
+      "text": " Ambatu",
+      "startMs": 163732,
+      "endMs": 164063,
+      "timestampMs": 163898,
+      "confidence": null
+    },
+    {
+      "text": " tergeletak",
+      "startMs": 164063,
+      "endMs": 164565,
+      "timestampMs": 164314,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 164565,
+      "endMs": 164651,
+      "timestampMs": 164608,
+      "confidence": null
+    },
+    {
+      "text": " mejanya.",
+      "startMs": 164651,
+      "endMs": 165301,
+      "timestampMs": 164976,
+      "confidence": null
+    },
+    {
+      "text": " Tidak",
+      "startMs": 166121,
+      "endMs": 166501,
+      "timestampMs": 166311,
+      "confidence": null
+    },
+    {
+      "text": " dikunci.",
+      "startMs": 166501,
+      "endMs": 167200,
+      "timestampMs": 166851,
+      "confidence": null
+    },
+    {
+      "text": " Tentu",
+      "startMs": 168020,
+      "endMs": 168339,
+      "timestampMs": 168180,
+      "confidence": null
+    },
+    {
+      "text": " saja.",
+      "startMs": 168339,
+      "endMs": 168927,
+      "timestampMs": 168633,
+      "confidence": null
+    },
+    {
+      "text": " Dia",
+      "startMs": 169748,
+      "endMs": 169981,
+      "timestampMs": 169865,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 169981,
+      "endMs": 170214,
+      "timestampMs": 170098,
+      "confidence": null
+    },
+    {
+      "text": " punya",
+      "startMs": 170214,
+      "endMs": 170398,
+      "timestampMs": 170306,
+      "confidence": null
+    },
+    {
+      "text": " apa",
+      "startMs": 170397,
+      "endMs": 170581,
+      "timestampMs": 170489,
+      "confidence": null
+    },
+    {
+      "text": " pun",
+      "startMs": 170581,
+      "endMs": 170802,
+      "timestampMs": 170692,
+      "confidence": null
+    },
+    {
+      "text": " untuk",
+      "startMs": 170802,
+      "endMs": 171023,
+      "timestampMs": 170913,
+      "confidence": null
+    },
+    {
+      "text": " disembunyikan.",
+      "startMs": 171022,
+      "endMs": 171868,
+      "timestampMs": 171445,
+      "confidence": null
+    },
+    {
+      "text": "Ada",
+      "startMs": 173655,
+      "endMs": 173888,
+      "timestampMs": 173772,
+      "confidence": null
+    },
+    {
+      "text": " satu",
+      "startMs": 173888,
+      "endMs": 174109,
+      "timestampMs": 173999,
+      "confidence": null
+    },
+    {
+      "text": " ikon",
+      "startMs": 174109,
+      "endMs": 174317,
+      "timestampMs": 174213,
+      "confidence": null
+    },
+    {
+      "text": " aplikasi,",
+      "startMs": 174317,
+      "endMs": 175052,
+      "timestampMs": 174685,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 175310,
+      "endMs": 175518,
+      "timestampMs": 175414,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 175518,
+      "endMs": 175775,
+      "timestampMs": 175647,
+      "confidence": null
+    },
+    {
+      "text": " kukenal.",
+      "startMs": 175775,
+      "endMs": 176339,
+      "timestampMs": 176057,
+      "confidence": null
+    },
+    {
+      "text": " Namanya",
+      "startMs": 177160,
+      "endMs": 177675,
+      "timestampMs": 177418,
+      "confidence": null
+    },
+    {
+      "text": " Exambre.",
+      "startMs": 177675,
+      "endMs": 178361,
+      "timestampMs": 178018,
+      "confidence": null
+    },
+    {
+      "text": "Aku",
+      "startMs": 180134,
+      "endMs": 180453,
+      "timestampMs": 180294,
+      "confidence": null
+    },
+    {
+      "text": " menahan",
+      "startMs": 180453,
+      "endMs": 180796,
+      "timestampMs": 180625,
+      "confidence": null
+    },
+    {
+      "text": " napas.",
+      "startMs": 180796,
+      "endMs": 181360,
+      "timestampMs": 181078,
+      "confidence": null
+    },
+    {
+      "text": " Lalu",
+      "startMs": 182180,
+      "endMs": 182523,
+      "timestampMs": 182352,
+      "confidence": null
+    },
+    {
+      "text": " membukanya.",
+      "startMs": 182523,
+      "endMs": 183271,
+      "timestampMs": 182897,
+      "confidence": null
+    },
+    {
+      "text": "Isinya",
+      "startMs": 185190,
+      "endMs": 185793,
+      "timestampMs": 185492,
+      "confidence": null
+    },
+    {
+      "text": " soal",
+      "startMs": 185793,
+      "endMs": 186195,
+      "timestampMs": 185994,
+      "confidence": null
+    },
+    {
+      "text": " latihan.",
+      "startMs": 186195,
+      "endMs": 186899,
+      "timestampMs": 186547,
+      "confidence": null
+    },
+    {
+      "text": " Catatan.",
+      "startMs": 186899,
+      "endMs": 187603,
+      "timestampMs": 187251,
+      "confidence": null
+    },
+    {
+      "text": " Ada",
+      "startMs": 187603,
+      "endMs": 187905,
+      "timestampMs": 187754,
+      "confidence": null
+    },
+    {
+      "text": " tutor",
+      "startMs": 187905,
+      "endMs": 188408,
+      "timestampMs": 188157,
+      "confidence": null
+    },
+    {
+      "text": " AI,",
+      "startMs": 188408,
+      "endMs": 188609,
+      "timestampMs": 188509,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 188609,
+      "endMs": 189011,
+      "timestampMs": 188810,
+      "confidence": null
+    },
+    {
+      "text": " menjelaskan",
+      "startMs": 189011,
+      "endMs": 190117,
+      "timestampMs": 189564,
+      "confidence": null
+    },
+    {
+      "text": " jawaban",
+      "startMs": 190117,
+      "endMs": 190821,
+      "timestampMs": 190469,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 190821,
+      "endMs": 191223,
+      "timestampMs": 191022,
+      "confidence": null
+    },
+    {
+      "text": " salah,",
+      "startMs": 191223,
+      "endMs": 191726,
+      "timestampMs": 191475,
+      "confidence": null
+    },
+    {
+      "text": " tanpa",
+      "startMs": 191726,
+      "endMs": 192228,
+      "timestampMs": 191977,
+      "confidence": null
+    },
+    {
+      "text": " menghela",
+      "startMs": 192228,
+      "endMs": 193033,
+      "timestampMs": 192631,
+      "confidence": null
+    },
+    {
+      "text": " napas.",
+      "startMs": 193033,
+      "endMs": 193536,
+      "timestampMs": 193285,
+      "confidence": null
+    },
+    {
+      "text": " Tidak",
+      "startMs": 193536,
+      "endMs": 194038,
+      "timestampMs": 193787,
+      "confidence": null
+    },
+    {
+      "text": " seperti",
+      "startMs": 194038,
+      "endMs": 194742,
+      "timestampMs": 194390,
+      "confidence": null
+    },
+    {
+      "text": " manusia.",
+      "startMs": 194742,
+      "endMs": 195446,
+      "timestampMs": 195094,
+      "confidence": null
+    },
+    {
+      "text": "Ada",
+      "startMs": 197274,
+      "endMs": 197507,
+      "timestampMs": 197391,
+      "confidence": null
+    },
+    {
+      "text": " soal",
+      "startMs": 197506,
+      "endMs": 197763,
+      "timestampMs": 197635,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 197764,
+      "endMs": 197899,
+      "timestampMs": 197832,
+      "confidence": null
+    },
+    {
+      "text": " diulang",
+      "startMs": 197898,
+      "endMs": 198155,
+      "timestampMs": 198027,
+      "confidence": null
+    },
+    {
+      "text": " otomatis,",
+      "startMs": 198156,
+      "endMs": 198855,
+      "timestampMs": 198506,
+      "confidence": null
+    },
+    {
+      "text": " kalau",
+      "startMs": 199100,
+      "endMs": 199333,
+      "timestampMs": 199217,
+      "confidence": null
+    },
+    {
+      "text": " dia",
+      "startMs": 199332,
+      "endMs": 199491,
+      "timestampMs": 199412,
+      "confidence": null
+    },
+    {
+      "text": " sering",
+      "startMs": 199492,
+      "endMs": 199725,
+      "timestampMs": 199609,
+      "confidence": null
+    },
+    {
+      "text": " salah.",
+      "startMs": 199724,
+      "endMs": 200239,
+      "timestampMs": 199982,
+      "confidence": null
+    },
+    {
+      "text": " Ada",
+      "startMs": 201059,
+      "endMs": 201316,
+      "timestampMs": 201188,
+      "confidence": null
+    },
+    {
+      "text": " simulasi",
+      "startMs": 201317,
+      "endMs": 201746,
+      "timestampMs": 201532,
+      "confidence": null
+    },
+    {
+      "text": " ujian,",
+      "startMs": 201746,
+      "endMs": 202322,
+      "timestampMs": 202034,
+      "confidence": null
+    },
+    {
+      "text": " lengkap",
+      "startMs": 202591,
+      "endMs": 202934,
+      "timestampMs": 202763,
+      "confidence": null
+    },
+    {
+      "text": " dengan",
+      "startMs": 202934,
+      "endMs": 203142,
+      "timestampMs": 203038,
+      "confidence": null
+    },
+    {
+      "text": " waktunya.",
+      "startMs": 203143,
+      "endMs": 203793,
+      "timestampMs": 203468,
+      "confidence": null
+    },
+    {
+      "text": " Jadi",
+      "startMs": 204613,
+      "endMs": 204981,
+      "timestampMs": 204797,
+      "confidence": null
+    },
+    {
+      "text": " dia",
+      "startMs": 204981,
+      "endMs": 205140,
+      "timestampMs": 205061,
+      "confidence": null
+    },
+    {
+      "text": " sudah",
+      "startMs": 205140,
+      "endMs": 205373,
+      "timestampMs": 205257,
+      "confidence": null
+    },
+    {
+      "text": " gugup",
+      "startMs": 205373,
+      "endMs": 205643,
+      "timestampMs": 205508,
+      "confidence": null
+    },
+    {
+      "text": " duluan,",
+      "startMs": 205643,
+      "endMs": 206219,
+      "timestampMs": 205931,
+      "confidence": null
+    },
+    {
+      "text": " sebelum",
+      "startMs": 206464,
+      "endMs": 206819,
+      "timestampMs": 206642,
+      "confidence": null
+    },
+    {
+      "text": " ujian",
+      "startMs": 206819,
+      "endMs": 207150,
+      "timestampMs": 206985,
+      "confidence": null
+    },
+    {
+      "text": " betulan.",
+      "startMs": 207150,
+      "endMs": 207738,
+      "timestampMs": 207444,
+      "confidence": null
+    },
+    {
+      "text": " Hemat",
+      "startMs": 208560,
+      "endMs": 208977,
+      "timestampMs": 208769,
+      "confidence": null
+    },
+    {
+      "text": " gugup.",
+      "startMs": 208976,
+      "endMs": 209576,
+      "timestampMs": 209276,
+      "confidence": null
+    },
+    {
+      "text": "Dan",
+      "startMs": 211498,
+      "endMs": 211780,
+      "timestampMs": 211639,
+      "confidence": null
+    },
+    {
+      "text": " ada",
+      "startMs": 211780,
+      "endMs": 212001,
+      "timestampMs": 211891,
+      "confidence": null
+    },
+    {
+      "text": " tombol",
+      "startMs": 212000,
+      "endMs": 212306,
+      "timestampMs": 212153,
+      "confidence": null
+    },
+    {
+      "text": " foto.",
+      "startMs": 212307,
+      "endMs": 212834,
+      "timestampMs": 212571,
+      "confidence": null
+    },
+    {
+      "text": " Satu",
+      "startMs": 213653,
+      "endMs": 213984,
+      "timestampMs": 213819,
+      "confidence": null
+    },
+    {
+      "text": " halaman",
+      "startMs": 213984,
+      "endMs": 214303,
+      "timestampMs": 214144,
+      "confidence": null
+    },
+    {
+      "text": " soal,",
+      "startMs": 214303,
+      "endMs": 214842,
+      "timestampMs": 214573,
+      "confidence": null
+    },
+    {
+      "text": " difoto,",
+      "startMs": 215063,
+      "endMs": 215749,
+      "timestampMs": 215406,
+      "confidence": null
+    },
+    {
+      "text": " langsung",
+      "startMs": 216006,
+      "endMs": 216386,
+      "timestampMs": 216196,
+      "confidence": null
+    },
+    {
+      "text": " jadi",
+      "startMs": 216386,
+      "endMs": 216607,
+      "timestampMs": 216497,
+      "confidence": null
+    },
+    {
+      "text": " latihan.",
+      "startMs": 216607,
+      "endMs": 217220,
+      "timestampMs": 216914,
+      "confidence": null
+    },
+    {
+      "text": "Tidak",
+      "startMs": 219146,
+      "endMs": 219391,
+      "timestampMs": 219269,
+      "confidence": null
+    },
+    {
+      "text": " ada",
+      "startMs": 219391,
+      "endMs": 219550,
+      "timestampMs": 219471,
+      "confidence": null
+    },
+    {
+      "text": " tombol",
+      "startMs": 219550,
+      "endMs": 219930,
+      "timestampMs": 219740,
+      "confidence": null
+    },
+    {
+      "text": " untuk",
+      "startMs": 219930,
+      "endMs": 220126,
+      "timestampMs": 220028,
+      "confidence": null
+    },
+    {
+      "text": " keluar",
+      "startMs": 220126,
+      "endMs": 220432,
+      "timestampMs": 220279,
+      "confidence": null
+    },
+    {
+      "text": " dari",
+      "startMs": 220432,
+      "endMs": 220616,
+      "timestampMs": 220524,
+      "confidence": null
+    },
+    {
+      "text": " Exambro.",
+      "startMs": 220616,
+      "endMs": 221278,
+      "timestampMs": 220947,
+      "confidence": null
+    },
+    {
+      "text": " Tidak",
+      "startMs": 222098,
+      "endMs": 222343,
+      "timestampMs": 222221,
+      "confidence": null
+    },
+    {
+      "text": " ada",
+      "startMs": 222343,
+      "endMs": 222502,
+      "timestampMs": 222423,
+      "confidence": null
+    },
+    {
+      "text": " tombol",
+      "startMs": 222502,
+      "endMs": 222894,
+      "timestampMs": 222698,
+      "confidence": null
+    },
+    {
+      "text": " untuk",
+      "startMs": 222895,
+      "endMs": 223140,
+      "timestampMs": 223018,
+      "confidence": null
+    },
+    {
+      "text": " membungkam",
+      "startMs": 223140,
+      "endMs": 223544,
+      "timestampMs": 223342,
+      "confidence": null
+    },
+    {
+      "text": " alarm.",
+      "startMs": 223544,
+      "endMs": 224071,
+      "timestampMs": 223808,
+      "confidence": null
+    },
+    {
+      "text": "Tidak",
+      "startMs": 225852,
+      "endMs": 226097,
+      "timestampMs": 225975,
+      "confidence": null
+    },
+    {
+      "text": " ada",
+      "startMs": 226097,
+      "endMs": 226244,
+      "timestampMs": 226171,
+      "confidence": null
+    },
+    {
+      "text": " apa",
+      "startMs": 226244,
+      "endMs": 226440,
+      "timestampMs": 226342,
+      "confidence": null
+    },
+    {
+      "text": " pun,",
+      "startMs": 226440,
+      "endMs": 226783,
+      "timestampMs": 226612,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 227089,
+      "endMs": 227273,
+      "timestampMs": 227181,
+      "confidence": null
+    },
+    {
+      "text": " bisa",
+      "startMs": 227273,
+      "endMs": 227469,
+      "timestampMs": 227371,
+      "confidence": null
+    },
+    {
+      "text": " dipakai",
+      "startMs": 227469,
+      "endMs": 227886,
+      "timestampMs": 227678,
+      "confidence": null
+    },
+    {
+      "text": " untuk",
+      "startMs": 227886,
+      "endMs": 228119,
+      "timestampMs": 228003,
+      "confidence": null
+    },
+    {
+      "text": " menyontek.",
+      "startMs": 228119,
+      "endMs": 228670,
+      "timestampMs": 228395,
+      "confidence": null
+    },
+    {
+      "text": "Sudah",
+      "startMs": 230596,
+      "endMs": 230961,
+      "timestampMs": 230779,
+      "confidence": null
+    },
+    {
+      "text": " puas",
+      "startMs": 230961,
+      "endMs": 231195,
+      "timestampMs": 231078,
+      "confidence": null
+    },
+    {
+      "text": " mengintip?",
+      "startMs": 231195,
+      "endMs": 231885,
+      "timestampMs": 231540,
+      "confidence": null
+    },
+    {
+      "text": "Aku",
+      "startMs": 233776,
+      "endMs": 234095,
+      "timestampMs": 233936,
+      "confidence": null
+    },
+    {
+      "text": " menoleh.",
+      "startMs": 234095,
+      "endMs": 234695,
+      "timestampMs": 234395,
+      "confidence": null
+    },
+    {
+      "text": " Ambatu",
+      "startMs": 235515,
+      "endMs": 235944,
+      "timestampMs": 235730,
+      "confidence": null
+    },
+    {
+      "text": " berdiri",
+      "startMs": 235944,
+      "endMs": 236373,
+      "timestampMs": 236159,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 236373,
+      "endMs": 236471,
+      "timestampMs": 236422,
+      "confidence": null
+    },
+    {
+      "text": " belakangku.",
+      "startMs": 236471,
+      "endMs": 237194,
+      "timestampMs": 236833,
+      "confidence": null
+    },
+    {
+      "text": " Memantulkan",
+      "startMs": 238015,
+      "endMs": 238677,
+      "timestampMs": 238346,
+      "confidence": null
+    },
+    {
+      "text": " bola",
+      "startMs": 238677,
+      "endMs": 238885,
+      "timestampMs": 238781,
+      "confidence": null
+    },
+    {
+      "text": " basket.",
+      "startMs": 238885,
+      "endMs": 239485,
+      "timestampMs": 239185,
+      "confidence": null
+    },
+    {
+      "text": " Entah",
+      "startMs": 240307,
+      "endMs": 240601,
+      "timestampMs": 240454,
+      "confidence": null
+    },
+    {
+      "text": " dari",
+      "startMs": 240601,
+      "endMs": 240785,
+      "timestampMs": 240693,
+      "confidence": null
+    },
+    {
+      "text": " mana",
+      "startMs": 240785,
+      "endMs": 241018,
+      "timestampMs": 240902,
+      "confidence": null
+    },
+    {
+      "text": " datangnya",
+      "startMs": 241017,
+      "endMs": 241421,
+      "timestampMs": 241219,
+      "confidence": null
+    },
+    {
+      "text": " bola",
+      "startMs": 241422,
+      "endMs": 241606,
+      "timestampMs": 241514,
+      "confidence": null
+    },
+    {
+      "text": " itu.",
+      "startMs": 241606,
+      "endMs": 242072,
+      "timestampMs": 241839,
+      "confidence": null
+    },
+    {
+      "text": "Aku",
+      "startMs": 243842,
+      "endMs": 244075,
+      "timestampMs": 243959,
+      "confidence": null
+    },
+    {
+      "text": " bertanya,",
+      "startMs": 244074,
+      "endMs": 244736,
+      "timestampMs": 244405,
+      "confidence": null
+    },
+    {
+      "text": " kenapa",
+      "startMs": 245006,
+      "endMs": 245337,
+      "timestampMs": 245172,
+      "confidence": null
+    },
+    {
+      "text": " dia",
+      "startMs": 245337,
+      "endMs": 245496,
+      "timestampMs": 245417,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 245496,
+      "endMs": 245729,
+      "timestampMs": 245613,
+      "confidence": null
+    },
+    {
+      "text": " pernah",
+      "startMs": 245729,
+      "endMs": 245950,
+      "timestampMs": 245840,
+      "confidence": null
+    },
+    {
+      "text": " bilang.",
+      "startMs": 245949,
+      "endMs": 246451,
+      "timestampMs": 246200,
+      "confidence": null
+    },
+    {
+      "text": "Ambatu",
+      "startMs": 248220,
+      "endMs": 248612,
+      "timestampMs": 248416,
+      "confidence": null
+    },
+    {
+      "text": " menjawab,",
+      "startMs": 248612,
+      "endMs": 249249,
+      "timestampMs": 248931,
+      "confidence": null
+    },
+    {
+      "text": " pelan.",
+      "startMs": 249445,
+      "endMs": 249947,
+      "timestampMs": 249696,
+      "confidence": null
+    },
+    {
+      "text": "Di",
+      "startMs": 251885,
+      "endMs": 252080,
+      "timestampMs": 251983,
+      "confidence": null
+    },
+    {
+      "text": " Rongawi,",
+      "startMs": 252080,
+      "endMs": 252770,
+      "timestampMs": 252425,
+      "confidence": null
+    },
+    {
+      "text": " semua",
+      "startMs": 253031,
+      "endMs": 253370,
+      "timestampMs": 253201,
+      "confidence": null
+    },
+    {
+      "text": " orang",
+      "startMs": 253369,
+      "endMs": 253577,
+      "timestampMs": 253473,
+      "confidence": null
+    },
+    {
+      "text": " menyontek.",
+      "startMs": 253578,
+      "endMs": 254203,
+      "timestampMs": 253891,
+      "confidence": null
+    },
+    {
+      "text": " Kecuali",
+      "startMs": 255076,
+      "endMs": 255558,
+      "timestampMs": 255317,
+      "confidence": null
+    },
+    {
+      "text": " aku.",
+      "startMs": 255558,
+      "endMs": 256092,
+      "timestampMs": 255825,
+      "confidence": null
+    },
+    {
+      "text": "Dulu",
+      "startMs": 259518,
+      "endMs": 259935,
+      "timestampMs": 259727,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 259935,
+      "endMs": 260052,
+      "timestampMs": 259994,
+      "confidence": null
+    },
+    {
+      "text": " lengan.",
+      "startMs": 260052,
+      "endMs": 260586,
+      "timestampMs": 260319,
+      "confidence": null
+    },
+    {
+      "text": " Di",
+      "startMs": 261460,
+      "endMs": 261759,
+      "timestampMs": 261610,
+      "confidence": null
+    },
+    {
+      "text": " paha.",
+      "startMs": 261760,
+      "endMs": 262333,
+      "timestampMs": 262047,
+      "confidence": null
+    },
+    {
+      "text": " Di",
+      "startMs": 263205,
+      "endMs": 263452,
+      "timestampMs": 263329,
+      "confidence": null
+    },
+    {
+      "text": " punggung",
+      "startMs": 263452,
+      "endMs": 263804,
+      "timestampMs": 263628,
+      "confidence": null
+    },
+    {
+      "text": " teman.",
+      "startMs": 263804,
+      "endMs": 264351,
+      "timestampMs": 264078,
+      "confidence": null
+    },
+    {
+      "text": " Sekarang,",
+      "startMs": 265224,
+      "endMs": 265940,
+      "timestampMs": 265582,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 266201,
+      "endMs": 266422,
+      "timestampMs": 266312,
+      "confidence": null
+    },
+    {
+      "text": " browser.",
+      "startMs": 266422,
+      "endMs": 267151,
+      "timestampMs": 266787,
+      "confidence": null
+    },
+    {
+      "text": "Pak",
+      "startMs": 268999,
+      "endMs": 269155,
+      "timestampMs": 269077,
+      "confidence": null
+    },
+    {
+      "text": " Suki,",
+      "startMs": 269155,
+      "endMs": 269715,
+      "timestampMs": 269435,
+      "confidence": null
+    },
+    {
+      "text": " menyontek",
+      "startMs": 270015,
+      "endMs": 270471,
+      "timestampMs": 270243,
+      "confidence": null
+    },
+    {
+      "text": " jawaban",
+      "startMs": 270470,
+      "endMs": 270952,
+      "timestampMs": 270711,
+      "confidence": null
+    },
+    {
+      "text": " teka-teki",
+      "startMs": 270952,
+      "endMs": 271330,
+      "timestampMs": 271141,
+      "confidence": null
+    },
+    {
+      "text": " silang.",
+      "startMs": 271330,
+      "endMs": 271890,
+      "timestampMs": 271610,
+      "confidence": null
+    },
+    {
+      "text": "Kecuali",
+      "startMs": 273722,
+      "endMs": 274204,
+      "timestampMs": 273963,
+      "confidence": null
+    },
+    {
+      "text": " aku.",
+      "startMs": 274204,
+      "endMs": 274738,
+      "timestampMs": 274471,
+      "confidence": null
+    },
+    {
+      "text": "Aku",
+      "startMs": 278164,
+      "endMs": 278542,
+      "timestampMs": 278353,
+      "confidence": null
+    },
+    {
+      "text": " belajar.",
+      "startMs": 278542,
+      "endMs": 279271,
+      "timestampMs": 278907,
+      "confidence": null
+    },
+    {
+      "text": " Orang-orang",
+      "startMs": 280146,
+      "endMs": 280680,
+      "timestampMs": 280413,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 280680,
+      "endMs": 280760,
+      "timestampMs": 280720,
+      "confidence": null
+    },
+    {
+      "text": " kota",
+      "startMs": 280758,
+      "endMs": 280953,
+      "timestampMs": 280856,
+      "confidence": null
+    },
+    {
+      "text": " ini,",
+      "startMs": 280954,
+      "endMs": 281436,
+      "timestampMs": 281195,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 281709,
+      "endMs": 281995,
+      "timestampMs": 281852,
+      "confidence": null
+    },
+    {
+      "text": " punya",
+      "startMs": 281995,
+      "endMs": 282216,
+      "timestampMs": 282106,
+      "confidence": null
+    },
+    {
+      "text": " bakat.",
+      "startMs": 282217,
+      "endMs": 282751,
+      "timestampMs": 282484,
+      "confidence": null
+    },
+    {
+      "text": "Aku",
+      "startMs": 284732,
+      "endMs": 285051,
+      "timestampMs": 284892,
+      "confidence": null
+    },
+    {
+      "text": " ingin",
+      "startMs": 285051,
+      "endMs": 285284,
+      "timestampMs": 285168,
+      "confidence": null
+    },
+    {
+      "text": " membantah.",
+      "startMs": 285283,
+      "endMs": 285969,
+      "timestampMs": 285626,
+      "confidence": null
+    },
+    {
+      "text": " Tapi",
+      "startMs": 286790,
+      "endMs": 287133,
+      "timestampMs": 286962,
+      "confidence": null
+    },
+    {
+      "text": " dia",
+      "startMs": 287133,
+      "endMs": 287317,
+      "timestampMs": 287225,
+      "confidence": null
+    },
+    {
+      "text": " benar.",
+      "startMs": 287317,
+      "endMs": 287807,
+      "timestampMs": 287562,
+      "confidence": null
+    },
+    {
+      "text": " Selama",
+      "startMs": 288628,
+      "endMs": 288959,
+      "timestampMs": 288794,
+      "confidence": null
+    },
+    {
+      "text": " ini,",
+      "startMs": 288958,
+      "endMs": 289411,
+      "timestampMs": 289185,
+      "confidence": null
+    },
+    {
+      "text": " tidak",
+      "startMs": 289682,
+      "endMs": 289915,
+      "timestampMs": 289799,
+      "confidence": null
+    },
+    {
+      "text": " ada",
+      "startMs": 289914,
+      "endMs": 290086,
+      "timestampMs": 290000,
+      "confidence": null
+    },
+    {
+      "text": " yang",
+      "startMs": 290086,
+      "endMs": 290221,
+      "timestampMs": 290154,
+      "confidence": null
+    },
+    {
+      "text": " bertanya.",
+      "startMs": 290221,
+      "endMs": 290809,
+      "timestampMs": 290515,
+      "confidence": null
+    },
+    {
+      "text": " Kami",
+      "startMs": 291630,
+      "endMs": 291961,
+      "timestampMs": 291796,
+      "confidence": null
+    },
+    {
+      "text": " cuma",
+      "startMs": 291961,
+      "endMs": 292206,
+      "timestampMs": 292084,
+      "confidence": null
+    },
+    {
+      "text": " menuduh.",
+      "startMs": 292206,
+      "endMs": 292794,
+      "timestampMs": 292500,
+      "confidence": null
+    },
+    {
+      "text": "Ternyata,",
+      "startMs": 294732,
+      "endMs": 295431,
+      "timestampMs": 295082,
+      "confidence": null
+    },
+    {
+      "text": " penangkal",
+      "startMs": 295712,
+      "endMs": 296080,
+      "timestampMs": 295896,
+      "confidence": null
+    },
+    {
+      "text": " Exambro,",
+      "startMs": 296080,
+      "endMs": 296754,
+      "timestampMs": 296417,
+      "confidence": null
+    },
+    {
+      "text": " memang",
+      "startMs": 296974,
+      "endMs": 297317,
+      "timestampMs": 297146,
+      "confidence": null
+    },
+    {
+      "text": " ada.",
+      "startMs": 297317,
+      "endMs": 297807,
+      "timestampMs": 297562,
+      "confidence": null
+    },
+    {
+      "text": " Hanya",
+      "startMs": 298628,
+      "endMs": 298910,
+      "timestampMs": 298769,
+      "confidence": null
+    },
+    {
+      "text": " saja,",
+      "startMs": 298909,
+      "endMs": 299485,
+      "timestampMs": 299197,
+      "confidence": null
+    },
+    {
+      "text": " namanya",
+      "startMs": 299755,
+      "endMs": 300172,
+      "timestampMs": 299964,
+      "confidence": null
+    },
+    {
+      "text": " bukan",
+      "startMs": 300172,
+      "endMs": 300393,
+      "timestampMs": 300283,
+      "confidence": null
+    },
+    {
+      "text": " menyontek.",
+      "startMs": 300392,
+      "endMs": 301005,
+      "timestampMs": 300699,
+      "confidence": null
+    },
+    {
+      "text": "Namanya,",
+      "startMs": 302832,
+      "endMs": 303592,
+      "timestampMs": 303212,
+      "confidence": null
+    },
+    {
+      "text": " belajar.",
+      "startMs": 303837,
+      "endMs": 304572,
+      "timestampMs": 304205,
+      "confidence": null
+    },
+    {
+      "text": "Aku",
+      "startMs": 306996,
+      "endMs": 307315,
+      "timestampMs": 307156,
+      "confidence": null
+    },
+    {
+      "text": " sedikit",
+      "startMs": 307315,
+      "endMs": 307683,
+      "timestampMs": 307499,
+      "confidence": null
+    },
+    {
+      "text": " kecewa.",
+      "startMs": 307682,
+      "endMs": 308270,
+      "timestampMs": 307976,
+      "confidence": null
+    },
+    {
+      "text": " Jawabannya",
+      "startMs": 309090,
+      "endMs": 309764,
+      "timestampMs": 309427,
+      "confidence": null
+    },
+    {
+      "text": " terlalu",
+      "startMs": 309764,
+      "endMs": 310119,
+      "timestampMs": 309942,
+      "confidence": null
+    },
+    {
+      "text": " masuk",
+      "startMs": 310120,
+      "endMs": 310390,
+      "timestampMs": 310255,
+      "confidence": null
+    },
+    {
+      "text": " akal.",
+      "startMs": 310389,
+      "endMs": 310904,
+      "timestampMs": 310647,
+      "confidence": null
+    },
+    {
+      "text": "Sejak",
+      "startMs": 312844,
+      "endMs": 313187,
+      "timestampMs": 313016,
+      "confidence": null
+    },
+    {
+      "text": " itu,",
+      "startMs": 313187,
+      "endMs": 313653,
+      "timestampMs": 313420,
+      "confidence": null
+    },
+    {
+      "text": " alarm",
+      "startMs": 313946,
+      "endMs": 314203,
+      "timestampMs": 314075,
+      "confidence": null
+    },
+    {
+      "text": " ujian",
+      "startMs": 314204,
+      "endMs": 314559,
+      "timestampMs": 314382,
+      "confidence": null
+    },
+    {
+      "text": " di",
+      "startMs": 314559,
+      "endMs": 314645,
+      "timestampMs": 314602,
+      "confidence": null
+    },
+    {
+      "text": " Rongawi",
+      "startMs": 314645,
+      "endMs": 315013,
+      "timestampMs": 314829,
+      "confidence": null
+    },
+    {
+      "text": " jarang",
+      "startMs": 315013,
+      "endMs": 315295,
+      "timestampMs": 315154,
+      "confidence": null
+    },
+    {
+      "text": " berbunyi.",
+      "startMs": 315294,
+      "endMs": 315882,
+      "timestampMs": 315588,
+      "confidence": null
+    },
+    {
+      "text": " Satu",
+      "startMs": 316703,
+      "endMs": 316997,
+      "timestampMs": 316850,
+      "confidence": null
+    },
+    {
+      "text": " per",
+      "startMs": 316997,
+      "endMs": 317107,
+      "timestampMs": 317052,
+      "confidence": null
+    },
+    {
+      "text": " satu,",
+      "startMs": 317107,
+      "endMs": 317658,
+      "timestampMs": 317383,
+      "confidence": null
+    },
+    {
+      "text": " kami",
+      "startMs": 317941,
+      "endMs": 318198,
+      "timestampMs": 318070,
+      "confidence": null
+    },
+    {
+      "text": " memasang",
+      "startMs": 318198,
+      "endMs": 318578,
+      "timestampMs": 318388,
+      "confidence": null
+    },
+    {
+      "text": " Exambre.",
+      "startMs": 318578,
+      "endMs": 319252,
+      "timestampMs": 318915,
+      "confidence": null
+    },
+    {
+      "text": "Kecuali",
+      "startMs": 321388,
+      "endMs": 321890,
+      "timestampMs": 321639,
+      "confidence": null
+    },
+    {
+      "text": " Rusdi.",
+      "startMs": 321890,
+      "endMs": 322466,
+      "timestampMs": 322178,
+      "confidence": null
+    },
+    {
+      "text": " Alarm",
+      "startMs": 323286,
+      "endMs": 323617,
+      "timestampMs": 323452,
+      "confidence": null
+    },
+    {
+      "text": " Rusdi,",
+      "startMs": 323617,
+      "endMs": 324168,
+      "timestampMs": 323893,
+      "confidence": null
+    },
+    {
+      "text": " masih",
+      "startMs": 324414,
+      "endMs": 324757,
+      "timestampMs": 324586,
+      "confidence": null
+    },
+    {
+      "text": " berbunyi.",
+      "startMs": 324757,
+      "endMs": 325382,
+      "timestampMs": 325070,
+      "confidence": null
+    },
+    {
+      "text": " Katanya,",
+      "startMs": 326203,
+      "endMs": 326877,
+      "timestampMs": 326540,
+      "confidence": null
+    },
+    {
+      "text": " cuma",
+      "startMs": 327134,
+      "endMs": 327404,
+      "timestampMs": 327269,
+      "confidence": null
+    },
+    {
+      "text": " mau",
+      "startMs": 327404,
+      "endMs": 327588,
+      "timestampMs": 327496,
+      "confidence": null
+    },
+    {
+      "text": " melihat",
+      "startMs": 327588,
+      "endMs": 327919,
+      "timestampMs": 327754,
+      "confidence": null
+    },
+    {
+      "text": " jam.",
+      "startMs": 327918,
+      "endMs": 328359,
+      "timestampMs": 328139,
+      "confidence": null
+    }
+  ]
+}

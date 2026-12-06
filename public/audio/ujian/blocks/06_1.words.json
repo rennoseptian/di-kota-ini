@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Hanya",
+    "startMs": 100,
+    "endMs": 419
+  },
+  {
+    "text": "satu",
+    "startMs": 419,
+    "endMs": 627
+  },
+  {
+    "text": "orang",
+    "startMs": 627,
+    "endMs": 884
+  },
+  {
+    "text": "yang",
+    "startMs": 884,
+    "endMs": 1007
+  },
+  {
+    "text": "nilainya",
+    "startMs": 1007,
+    "endMs": 1448
+  },
+  {
+    "text": "tetap",
+    "startMs": 1448,
+    "endMs": 1693
+  },
+  {
+    "text": "bagus",
+    "startMs": 1693,
+    "endMs": 2269
+  },
+  {
+    "text": "Namanya",
+    "startMs": 3089,
+    "endMs": 3579
+  },
+  {
+    "text": "Ambatu",
+    "startMs": 3579,
+    "endMs": 4229
+  }
+]

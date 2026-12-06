@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Tidak",
+    "startMs": 100,
+    "endMs": 345
+  },
+  {
+    "text": "ada",
+    "startMs": 345,
+    "endMs": 504
+  },
+  {
+    "text": "tombol",
+    "startMs": 504,
+    "endMs": 884
+  },
+  {
+    "text": "untuk",
+    "startMs": 884,
+    "endMs": 1080
+  },
+  {
+    "text": "keluar",
+    "startMs": 1080,
+    "endMs": 1386
+  },
+  {
+    "text": "dari",
+    "startMs": 1386,
+    "endMs": 1570
+  },
+  {
+    "text": "Eksambro",
+    "startMs": 1570,
+    "endMs": 2232
+  },
+  {
+    "text": "Tidak",
+    "startMs": 3052,
+    "endMs": 3297
+  },
+  {
+    "text": "ada",
+    "startMs": 3297,
+    "endMs": 3456
+  },
+  {
+    "text": "tombol",
+    "startMs": 3456,
+    "endMs": 3848
+  },
+  {
+    "text": "untuk",
+    "startMs": 3849,
+    "endMs": 4094
+  },
+  {
+    "text": "membungkam",
+    "startMs": 4094,
+    "endMs": 4498
+  },
+  {
+    "text": "alarm",
+    "startMs": 4498,
+    "endMs": 5025
+  }
+]

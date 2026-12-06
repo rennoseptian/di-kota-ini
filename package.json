@@ -9,10 +9,19 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/captions": "4.0.548",
     "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@types/three": "^0.187.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.548"
+    "remotion": "4.0.548",
+    "three": "^0.187.0",
+    "three-gpu-pathtracer": "0.0.24",
+    "three-mesh-bvh": "^0.10.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.548",

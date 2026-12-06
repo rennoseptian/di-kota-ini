@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Aku",
+    "startMs": 100,
+    "endMs": 333
+  },
+  {
+    "text": "bertanya",
+    "startMs": 332,
+    "endMs": 994
+  },
+  {
+    "text": "kenapa",
+    "startMs": 1264,
+    "endMs": 1595
+  },
+  {
+    "text": "dia",
+    "startMs": 1595,
+    "endMs": 1754
+  },
+  {
+    "text": "tidak",
+    "startMs": 1754,
+    "endMs": 1987
+  },
+  {
+    "text": "pernah",
+    "startMs": 1987,
+    "endMs": 2208
+  },
+  {
+    "text": "bilang",
+    "startMs": 2207,
+    "endMs": 2709
+  }
+]

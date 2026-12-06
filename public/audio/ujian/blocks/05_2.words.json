@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Hari",
+    "startMs": 100,
+    "endMs": 345
+  },
+  {
+    "text": "ketiga",
+    "startMs": 345,
+    "endMs": 958
+  },
+  {
+    "text": "aku",
+    "startMs": 1227,
+    "endMs": 1460
+  },
+  {
+    "text": "berhenti",
+    "startMs": 1460,
+    "endMs": 1828
+  },
+  {
+    "text": "menghitung",
+    "startMs": 1827,
+    "endMs": 2452
+  },
+  {
+    "text": "Rata-rata",
+    "startMs": 3273,
+    "endMs": 3739
+  },
+  {
+    "text": "nilai",
+    "startMs": 3738,
+    "endMs": 3971
+  },
+  {
+    "text": "kelas",
+    "startMs": 3971,
+    "endMs": 4192
+  },
+  {
+    "text": "turun",
+    "startMs": 4192,
+    "endMs": 4658
+  },
+  {
+    "text": "dari",
+    "startMs": 4927,
+    "endMs": 5160
+  },
+  {
+    "text": "sembilan",
+    "startMs": 5160,
+    "endMs": 5479
+  },
+  {
+    "text": "puluh",
+    "startMs": 5478,
+    "endMs": 5919
+  },
+  {
+    "text": "menjadi",
+    "startMs": 6152,
+    "endMs": 6544
+  },
+  {
+    "text": "empat",
+    "startMs": 6545,
+    "endMs": 6778
+  },
+  {
+    "text": "puluh",
+    "startMs": 6777,
+    "endMs": 6936
+  },
+  {
+    "text": "satu",
+    "startMs": 6937,
+    "endMs": 7452
+  }
+]

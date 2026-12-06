@@ -1,0 +1,57 @@
+[
+  {
+    "text": "Kecuali",
+    "startMs": 100,
+    "endMs": 602
+  },
+  {
+    "text": "Rusdi",
+    "startMs": 602,
+    "endMs": 1178
+  },
+  {
+    "text": "Alarm",
+    "startMs": 1998,
+    "endMs": 2329
+  },
+  {
+    "text": "Rusdi",
+    "startMs": 2329,
+    "endMs": 2880
+  },
+  {
+    "text": "masih",
+    "startMs": 3126,
+    "endMs": 3469
+  },
+  {
+    "text": "berbunyi",
+    "startMs": 3469,
+    "endMs": 4094
+  },
+  {
+    "text": "Katanya",
+    "startMs": 4915,
+    "endMs": 5589
+  },
+  {
+    "text": "cuma",
+    "startMs": 5846,
+    "endMs": 6116
+  },
+  {
+    "text": "mau",
+    "startMs": 6116,
+    "endMs": 6300
+  },
+  {
+    "text": "melihat",
+    "startMs": 6300,
+    "endMs": 6631
+  },
+  {
+    "text": "jam",
+    "startMs": 6630,
+    "endMs": 7071
+  }
+]

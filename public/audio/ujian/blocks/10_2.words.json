@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Tidak",
+    "startMs": 100,
+    "endMs": 345
+  },
+  {
+    "text": "ada",
+    "startMs": 345,
+    "endMs": 492
+  },
+  {
+    "text": "apa",
+    "startMs": 492,
+    "endMs": 688
+  },
+  {
+    "text": "pun",
+    "startMs": 688,
+    "endMs": 1031
+  },
+  {
+    "text": "yang",
+    "startMs": 1337,
+    "endMs": 1521
+  },
+  {
+    "text": "bisa",
+    "startMs": 1521,
+    "endMs": 1717
+  },
+  {
+    "text": "dipakai",
+    "startMs": 1717,
+    "endMs": 2134
+  },
+  {
+    "text": "untuk",
+    "startMs": 2134,
+    "endMs": 2367
+  },
+  {
+    "text": "menyontek",
+    "startMs": 2367,
+    "endMs": 2918
+  }
+]

@@ -5,16 +5,28 @@ import {
   BABAK1_DURATION_FRAMES,
   BABAK1_FPS,
 } from "./DiKotaIni/Babak1";
+import {
+  DiRongawiUjian,
+  UJIAN_DURATION_FRAMES,
+  UJIAN_FPS,
+} from "./DiRongawiUjian/DiRongawiUjian";
 
-/**
- * Portrait standar (9:16) untuk Shorts / Reels / TikTok.
- * Durasi diturunkan dari aset audio (18 detik x 30 FPS = 540 frame),
- * dihitung di satu tempat (Babak1.tsx) supaya Root dan komponen
- * tidak pernah berbeda angka.
- */
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="DiRongawiUjian"
+        component={DiRongawiUjian}
+        durationInFrames={UJIAN_DURATION_FRAMES}
+        fps={UJIAN_FPS}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          pathtraceSamples: 2,
+          pathtraceScale: 0.55,
+          bounces: 3,
+        }}
+      />
       <Composition
         id="Babak1"
         component={Babak1}

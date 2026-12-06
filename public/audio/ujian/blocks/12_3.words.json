@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Aku",
+    "startMs": 100,
+    "endMs": 419
+  },
+  {
+    "text": "sedikit",
+    "startMs": 419,
+    "endMs": 787
+  },
+  {
+    "text": "kecewa",
+    "startMs": 786,
+    "endMs": 1374
+  },
+  {
+    "text": "Jawabannya",
+    "startMs": 2194,
+    "endMs": 2868
+  },
+  {
+    "text": "terlalu",
+    "startMs": 2868,
+    "endMs": 3223
+  },
+  {
+    "text": "masuk",
+    "startMs": 3224,
+    "endMs": 3494
+  },
+  {
+    "text": "akal",
+    "startMs": 3493,
+    "endMs": 4008
+  }
+]

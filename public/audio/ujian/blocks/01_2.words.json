@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Dan",
+    "startMs": 100,
+    "endMs": 357
+  },
+  {
+    "text": "kertas",
+    "startMs": 357,
+    "endMs": 639
+  },
+  {
+    "text": "itu",
+    "startMs": 639,
+    "endMs": 1117
+  },
+  {
+    "text": "tidak",
+    "startMs": 1399,
+    "endMs": 1656
+  },
+  {
+    "text": "cuma",
+    "startMs": 1656,
+    "endMs": 1864
+  },
+  {
+    "text": "berisi",
+    "startMs": 1864,
+    "endMs": 2146
+  },
+  {
+    "text": "soal",
+    "startMs": 2146,
+    "endMs": 2661
+  },
+  {
+    "text": "Ada",
+    "startMs": 3481,
+    "endMs": 3763
+  },
+  {
+    "text": "juga",
+    "startMs": 3763,
+    "endMs": 4045
+  },
+  {
+    "text": "kertas",
+    "startMs": 4045,
+    "endMs": 4364
+  },
+  {
+    "text": "kecil",
+    "startMs": 4363,
+    "endMs": 4890
+  },
+  {
+    "text": "Terlipat",
+    "startMs": 5712,
+    "endMs": 6202
+  },
+  {
+    "text": "rapi",
+    "startMs": 6202,
+    "endMs": 6729
+  },
+  {
+    "text": "Di",
+    "startMs": 7550,
+    "endMs": 7771
+  },
+  {
+    "text": "dalam",
+    "startMs": 7771,
+    "endMs": 8028
+  },
+  {
+    "text": "kaus",
+    "startMs": 8028,
+    "endMs": 8298
+  },
+  {
+    "text": "kaki",
+    "startMs": 8298,
+    "endMs": 8813
+  }
+]

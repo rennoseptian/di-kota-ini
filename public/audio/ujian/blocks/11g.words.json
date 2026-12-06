@@ -1,0 +1,77 @@
+[
+  {
+    "text": "Aku",
+    "startMs": 100,
+    "endMs": 419
+  },
+  {
+    "text": "ingin",
+    "startMs": 419,
+    "endMs": 652
+  },
+  {
+    "text": "membantah",
+    "startMs": 651,
+    "endMs": 1337
+  },
+  {
+    "text": "Tapi",
+    "startMs": 2158,
+    "endMs": 2501
+  },
+  {
+    "text": "dia",
+    "startMs": 2501,
+    "endMs": 2685
+  },
+  {
+    "text": "benar",
+    "startMs": 2685,
+    "endMs": 3175
+  },
+  {
+    "text": "Selama",
+    "startMs": 3996,
+    "endMs": 4327
+  },
+  {
+    "text": "ini",
+    "startMs": 4326,
+    "endMs": 4779
+  },
+  {
+    "text": "tidak",
+    "startMs": 5050,
+    "endMs": 5283
+  },
+  {
+    "text": "ada",
+    "startMs": 5282,
+    "endMs": 5454
+  },
+  {
+    "text": "yang",
+    "startMs": 5454,
+    "endMs": 5589
+  },
+  {
+    "text": "bertanya",
+    "startMs": 5589,
+    "endMs": 6177
+  },
+  {
+    "text": "Kami",
+    "startMs": 6998,
+    "endMs": 7329
+  },
+  {
+    "text": "cuma",
+    "startMs": 7329,
+    "endMs": 7574
+  },
+  {
+    "text": "menuduh",
+    "startMs": 7574,
+    "endMs": 8162
+  }
+]

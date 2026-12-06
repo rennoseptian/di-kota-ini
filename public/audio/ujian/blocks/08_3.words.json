@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Aku",
+    "startMs": 100,
+    "endMs": 419
+  },
+  {
+    "text": "menahan",
+    "startMs": 419,
+    "endMs": 762
+  },
+  {
+    "text": "napas",
+    "startMs": 762,
+    "endMs": 1326
+  },
+  {
+    "text": "Lalu",
+    "startMs": 2146,
+    "endMs": 2489
+  },
+  {
+    "text": "membukanya",
+    "startMs": 2489,
+    "endMs": 3237
+  }
+]
