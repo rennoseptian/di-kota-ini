@@ -572,57 +572,57 @@
       "id": "03_1_alarm_intro",
       "file": "audio/ujian/sfx/alarm_loud.wav",
       "volume": 0.42,
-      "startMs": 32987,
-      "startFrame": 990
+      "startMs": 39497,
+      "startFrame": 1185
     },
     {
       "id": "04_2_alarm_loud",
       "file": "audio/ujian/sfx/alarm_loud.wav",
       "volume": 0.52,
-      "startMs": 50518,
-      "startFrame": 1516
+      "startMs": 50568,
+      "startFrame": 1517
     },
     {
       "id": "04_4_alarm_short",
       "file": "audio/ujian/sfx/alarm_short.wav",
       "volume": 0.55,
-      "startMs": 65216,
-      "startFrame": 1956
+      "startMs": 65266,
+      "startFrame": 1958
     },
     {
       "id": "05_1_muffled_alarm",
       "file": "audio/ujian/sfx/muffled_alarm.wav",
       "volume": 0.65,
-      "startMs": 69451,
-      "startFrame": 2084
+      "startMs": 72202,
+      "startFrame": 2166
     },
     {
       "id": "08_3_tap_screen",
       "file": "audio/ujian/sfx/tap.wav",
       "volume": 0.7,
-      "startMs": 159008,
-      "startFrame": 4770
+      "startMs": 160371,
+      "startFrame": 4811
     },
     {
       "id": "09_3_camera_shutter",
       "file": "audio/ujian/sfx/shutter.wav",
       "volume": 0.7,
-      "startMs": 186374,
-      "startFrame": 5591
+      "startMs": 187230,
+      "startFrame": 5617
     },
     {
       "id": "11b_1_basketball_bounce",
       "file": "audio/ujian/sfx/basketball.wav",
       "volume": 0.65,
-      "startMs": 207378,
-      "startFrame": 6221
+      "startMs": 209995,
+      "startFrame": 6300
     },
     {
       "id": "13_2_alarm_outro",
       "file": "audio/ujian/sfx/alarm_short.wav",
       "volume": 0.45,
-      "startMs": 280152,
-      "startFrame": 8405
+      "startMs": 280709,
+      "startFrame": 8421
     }
   ],
   "captions": [

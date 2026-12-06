@@ -26,7 +26,11 @@ export const SubtitleOverlay: React.FC<SubtitleOverlayProps> = ({ captions }) =>
   const { pages } = useMemo(
     () =>
       createTikTokStyleCaptions({
-        captions,
+        // Each word must start with a space, otherwise tokens glue together ("jam.Alarm").
+        captions: captions.map((c) => ({
+          ...c,
+          text: c.text.startsWith(" ") ? c.text : ` ${c.text}`,
+        })),
         combineTokensWithinMilliseconds: 900,
         breakOnSilenceAfterMilliseconds: 420,
       }),

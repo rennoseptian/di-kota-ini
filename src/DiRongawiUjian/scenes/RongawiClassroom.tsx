@@ -213,7 +213,7 @@ export const RongawiClassroom: React.FC<RongawiClassroomProps> = ({
 
       {/* Cheat note + sock prop on front desk when scene shows paper cheating */}
       {showCheatNoteOnDesk && (
-        <group position={[0.12, 0.76, -1.2]}>
+        <group position={[-1.48, 0.76, -1.2]}>
           <mesh rotation={[-Math.PI / 2, 0, 0.22]} material={mats.cheatNote} castShadow>
             <boxGeometry args={[0.24, 0.18, 0.012]} />
           </mesh>

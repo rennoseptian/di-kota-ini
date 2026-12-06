@@ -12,9 +12,9 @@ on:
           - DiRongawiUjian
           - Babak1
       pathtrace_samples:
-        description: "Path-tracing samples per frame (0 = fast WebGL preview, 1-8 = Monte Carlo path tracing)"
+        description: "Path-tracing samples per frame (0 = clean rasterised render, recommended; 1-8 = Monte Carlo path tracing, noisy and ~2x slower)"
         required: true
-        default: "2"
+        default: "0"
       pathtrace_scale:
         description: "Path-tracer internal resolution scale (0.4 - 1.0)"
         required: true
@@ -108,7 +108,7 @@ jobs:
         id: meta
         run: |
           COMP="${{ inputs.composition || 'DiRongawiUjian' }}"
-          SAMPLES="${{ inputs.pathtrace_samples || '2' }}"
+          SAMPLES="${{ inputs.pathtrace_samples || '0' }}"
           SCALE="${{ inputs.pathtrace_scale || '0.55' }}"
           BOUNCES="${{ inputs.bounces || '3' }}"
           TOTAL_FRAMES=$(node -e '

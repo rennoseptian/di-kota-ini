@@ -22,7 +22,7 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{
-          pathtraceSamples: 2,
+          pathtraceSamples: 0,
           pathtraceScale: 0.55,
           bounces: 3,
         }}

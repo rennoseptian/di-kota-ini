@@ -30,7 +30,38 @@ export type CharacterPose =
   | "writing_arm"
   | "peeking";
 
-type BlockyCharacterProps = {
+/**
+ * Continuous procedural motion layered on top of the static pose.
+ * Everything is a pure function of `t` (seconds), so it is deterministic per frame.
+ */
+export type CharacterAnim = {
+  /** Global time in seconds (frame / fps). Drives idle breathing, blinking, walking, talking. */
+  t?: number;
+  /** Per-character phase offset so characters never move in lockstep. */
+  seed?: number;
+  /** Idle breathing + gentle head drift (default true). */
+  idle?: boolean;
+  /** Walk-cycle intensity 0..1 (legs and arms swing; only for standing poses). */
+  walk?: number;
+  walkSpeed?: number;
+  /** Mouth movement intensity 0..1 (speaking). */
+  talk?: number;
+  /** Vertical offset in metres (jumps, flinches). */
+  bob?: number;
+  /** Upper-body pitch in radians (+ = forward). */
+  lean?: number;
+  headRoll?: number;
+  /** Tremble 0..1 (panic, cold, laughter). */
+  shake?: number;
+  /** Hand activity 0..1: tapping a phone, or writing when sitting. */
+  type?: number;
+  /** Extra arm rotation added to the pose (radians). */
+  armL?: [number, number, number];
+  armR?: [number, number, number];
+  blink?: boolean;
+};
+
+export type BlockyCharacterProps = {
   character: CharacterId;
   position?: [number, number, number];
   rotationY?: number;
@@ -39,6 +70,7 @@ type BlockyCharacterProps = {
   headYaw?: number;
   headPitch?: number;
   dribblePhase?: number;
+  anim?: CharacterAnim;
   /** Optional phone/pillow/crossword held in hands */
   showPhone?: boolean;
   phoneMaterial?: THREE.MeshStandardMaterial;
@@ -146,6 +178,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   headYaw = 0,
   headPitch = 0,
   dribblePhase = 0,
+  anim,
   showPhone = false,
   phoneMaterial,
   showPillow = false,
@@ -206,15 +239,63 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
         ? 0.65
         : 1.0;
 
+  // ---- Procedural motion layer ------------------------------------------------
+  const A = anim ?? {};
+  const TAU = Math.PI * 2;
+  const T = A.t ?? 0;
+  const S = A.seed ?? 0;
+  const idle = A.idle ?? true;
+  const walk = A.walk ?? 0;
+  const talk = A.talk ?? 0;
+  const shake = A.shake ?? 0;
+  const typeAmt = A.type ?? 0;
+  const breath = idle ? Math.sin(TAU * 0.28 * T + S * 3.1) : 0;
+  const swing = Math.sin(TAU * (A.walkSpeed ?? 1.8) * T) * 0.62 * walk;
+  const walkBob = Math.abs(swing) * 0.05;
+  const shakeX = shake * 0.012 * Math.sin(T * 61 + S * 5);
+  const shakeZ = shake * 0.008 * Math.cos(T * 53 + S * 3);
+  const dYaw =
+    (idle ? 0.07 * Math.sin(TAU * 0.11 * T + S * 2.3) : 0) + shake * 0.05 * Math.sin(T * 47 + S);
+  const dPitch =
+    (idle ? 0.025 * Math.sin(TAU * 0.17 * T + S) : 0) + talk * 0.03 * Math.sin(TAU * 2.1 * T);
+  const blinkPhase = (T + S * 1.37) % 3.4;
+  const blinkMul = (A.blink ?? true) && blinkPhase < 0.12 ? 0.12 : 1;
+  const eyeY = eyeScaleY * blinkMul;
+  const mouthScale = 1 + talk * (0.3 + 2.4 * Math.abs(Math.sin(TAU * 3.4 * T + S)));
+
+  // Seated students write when `type` > 0: blend their arms onto the desk.
+  const writeBlend = pose === "sitting" ? Math.min(1, typeAmt * 2) : 0;
+  const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+  const wr = Math.sin(TAU * 2.2 * T + S) * typeAmt;
+  const tap = Math.sin(TAU * 5.5 * T + S) * typeAmt;
+
+  const armLFinal: [number, number, number] = [
+    mix(leftArmRot[0], -0.75, writeBlend) - swing * 0.9 + (A.armL?.[0] ?? 0) + (pose === "holding_phone" ? tap * 0.035 : 0),
+    mix(leftArmRot[1], 0.25, writeBlend) + (A.armL?.[1] ?? 0),
+    mix(leftArmRot[2], 0.12, writeBlend) + (A.armL?.[2] ?? 0),
+  ];
+  const armRFinal: [number, number, number] = [
+    mix(rightArmRot[0], -0.9, writeBlend) + swing * 0.9 + (A.armR?.[0] ?? 0) +
+      (pose === "holding_phone" ? -tap * 0.035 : 0) + (writeBlend > 0 || pose === "writing_arm" ? wr * 0.06 : 0),
+    mix(rightArmRot[1], -0.3, writeBlend) + (A.armR?.[1] ?? 0),
+    mix(rightArmRot[2], -0.2, writeBlend) + (A.armR?.[2] ?? 0) +
+      (writeBlend > 0 || pose === "writing_arm" ? Math.sin(TAU * 1.1 * T + S) * typeAmt * 0.1 : 0),
+  ];
+  const legSwing = (i: number) => (i === 0 ? swing : -swing);
+
   return (
-    <group position={position} rotation={[0, rotationY, 0]} scale={scale * cfg.heightScale}>
-      <group position={[0, bodyLift, 0]}>
+    <group
+      position={[position[0] + shakeX, position[1], position[2] + shakeZ]}
+      rotation={[0, rotationY, 0]}
+      scale={scale * cfg.heightScale}
+    >
+      <group position={[0, bodyLift + (A.bob ?? 0) + walkBob, 0]}>
         {/* LEGS */}
         {[-0.14, 0.14].map((xOff, i) => (
           <group
             key={i}
             position={[xOff, 0.56, 0]}
-            rotation={isSitting ? [-Math.PI / 2.05, 0, 0] : [0, 0, 0]}
+            rotation={isSitting ? [-Math.PI / 2.05, 0, 0] : [legSwing(i), 0, 0]}
           >
             {/* Upper trousers / shorts */}
             <mesh position={[0, -0.17, 0]} material={mats.pants} castShadow receiveShadow>
@@ -230,8 +311,11 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
           </group>
         ))}
 
+        {/* UPPER BODY (lean pivot at hips) */}
+        <group position={[0, 0.7, 0]} rotation={[A.lean ?? 0, 0, 0]}>
+        <group position={[0, -0.7, 0]}>
         {/* TORSO */}
-        <group position={[0, 0.85, 0]}>
+        <group position={[0, 0.85 + breath * 0.004, 0]} scale={[1, 1 + breath * 0.012, 1]}>
           <mesh material={mats.shirt} castShadow receiveShadow>
             <boxGeometry args={[0.56, 0.58, 0.3]} />
           </mesh>
@@ -262,7 +346,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
           )}
 
           {/* LEFT ARM */}
-          <group position={[-0.4, 0.22, 0]} rotation={leftArmRot}>
+          <group position={[-0.4, 0.22, 0]} rotation={armLFinal}>
             <mesh position={[0, -0.1, 0]} material={mats.shirt} castShadow receiveShadow>
               <boxGeometry args={[0.21, 0.22, 0.23]} />
             </mesh>
@@ -277,7 +361,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
           </group>
 
           {/* RIGHT ARM */}
-          <group position={[0.4, 0.22, 0]} rotation={rightArmRot}>
+          <group position={[0.4, 0.22, 0]} rotation={armRFinal}>
             <mesh position={[0, -0.1, 0]} material={mats.shirt} castShadow receiveShadow>
               <boxGeometry args={[0.21, 0.22, 0.23]} />
             </mesh>
@@ -327,7 +411,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
         </group>
 
         {/* HEAD */}
-        <group position={[0, 1.38, 0]} rotation={[headPitch, headYaw, 0]}>
+        <group position={[0, 1.38 + breath * 0.006, 0]} rotation={[headPitch + dPitch, headYaw + dYaw, A.headRoll ?? 0]}>
           {/* Neck */}
           <mesh position={[0, -0.2, 0]} material={mats.skin}>
             <boxGeometry args={[0.18, 0.1, 0.18]} />
@@ -343,10 +427,10 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
           {/* FACE FEATURES */}
           <group position={[0, 0, 0.225]}>
             {/* Eyes */}
-            <mesh position={[-0.1, 0.03, 0]} scale={[1, eyeScaleY, 1]} material={mats.eye}>
+            <mesh position={[-0.1, 0.03, 0]} scale={[1, eyeY, 1]} material={mats.eye}>
               <boxGeometry args={[0.048, 0.052, 0.015]} />
             </mesh>
-            <mesh position={[0.1, 0.03, 0]} scale={[1, eyeScaleY, 1]} material={mats.eye}>
+            <mesh position={[0.1, 0.03, 0]} scale={[1, eyeY, 1]} material={mats.eye}>
               <boxGeometry args={[0.048, 0.052, 0.015]} />
             </mesh>
 
@@ -373,6 +457,8 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
             )}
 
             {/* Mouth */}
+            <group position={[0, -0.085, 0]} scale={[1, mouthScale, 1]}>
+            <group position={[0, 0.085, 0]}>
             {expression === "shocked" || expression === "panicked" ? (
               <mesh position={[0, -0.09, 0]} material={mats.eye}>
                 <boxGeometry args={[0.08, 0.065, 0.015]} />
@@ -390,6 +476,9 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
                 <boxGeometry args={[0.1, 0.02, 0.015]} />
               </mesh>
             )}
+
+            </group>
+            </group>
 
             {/* Glasses */}
             {cfg.glasses && (
@@ -471,6 +560,8 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
               </mesh>
             </group>
           )}
+        </group>
+        </group>
         </group>
       </group>
     </group>

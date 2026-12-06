@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useMemo } from "react";
 import { Audio } from "@remotion/media";
 import { ThreeCanvas } from "@remotion/three";
 import {
@@ -14,6 +14,7 @@ import timelineRaw from "./timelineData.generated.json";
 import { SubtitleOverlay } from "./components/SubtitleOverlay";
 import { SkyAndPathTracer } from "./lighting/SkyAndPathTracer";
 import { TimelineBlock, UjianSceneDirector } from "./scenes/UjianSceneDirector";
+import { wordsForBlock } from "./choreography/motion";
 
 export type DiRongawiUjianProps = {
   /** Path-tracing samples per frame (0 = fast WebGL preview; > 0 = Monte Carlo path tracing) */
@@ -81,6 +82,11 @@ export const DiRongawiUjian: React.FC<DiRongawiUjianProps> = ({
     timeline.blocks.find((b) => frame >= b.startFrame && frame < b.slotEndFrame) ??
     timeline.blocks[timeline.blocks.length - 1];
 
+  const words = useMemo(
+    () => wordsForBlock(timeline.captions, activeBlock.startMs, activeBlock.endMs),
+    [activeBlock.startMs, activeBlock.endMs],
+  );
+
   const isFlashback =
     activeBlock.sceneId === "monolog_2_cheat" ||
     activeBlock.sceneId === "monolog_2_paksuki";
@@ -141,7 +147,7 @@ export const DiRongawiUjian: React.FC<DiRongawiUjianProps> = ({
             pathtraceScale={pathtraceScale}
             bounces={bounces}
           />
-          <UjianSceneDirector block={activeBlock} fps={fps} />
+          <UjianSceneDirector block={activeBlock} fps={fps} words={words} />
         </ThreeCanvas>
       </AbsoluteFill>
 

@@ -217,15 +217,17 @@ async function main() {
   const allCaptions = [];
   const sfxEvents = [];
 
+  // Each effect is anchored to the spoken word it belongs to (`anchor`), plus a small offset.
+  // Without a match it falls back to `offsetMs` from the start of the block.
   const sfxMap = {
-    alarm_intro: { file: "audio/ujian/sfx/alarm_loud.wav", volume: 0.42, offsetMs: 1800 },
-    alarm_loud: { file: "audio/ujian/sfx/alarm_loud.wav", volume: 0.52, offsetMs: 0 },
-    alarm_short: { file: "audio/ujian/sfx/alarm_short.wav", volume: 0.55, offsetMs: 0 },
-    muffled_alarm: { file: "audio/ujian/sfx/muffled_alarm.wav", volume: 0.65, offsetMs: 1400 },
-    tap_screen: { file: "audio/ujian/sfx/tap.wav", volume: 0.7, offsetMs: 800 },
-    camera_shutter: { file: "audio/ujian/sfx/shutter.wav", volume: 0.7, offsetMs: 400 },
-    basketball_bounce: { file: "audio/ujian/sfx/basketball.wav", volume: 0.65, offsetMs: 1100 },
-    alarm_outro: { file: "audio/ujian/sfx/alarm_short.wav", volume: 0.45, offsetMs: 900 },
+    alarm_intro: { file: "audio/ujian/sfx/alarm_loud.wav", volume: 0.42, offsetMs: 0, anchor: "alarm" },
+    alarm_loud: { file: "audio/ujian/sfx/alarm_loud.wav", volume: 0.52, offsetMs: 0, anchor: "alarm" },
+    alarm_short: { file: "audio/ujian/sfx/alarm_short.wav", volume: 0.55, offsetMs: 0, anchor: "alarm" },
+    muffled_alarm: { file: "audio/ujian/sfx/muffled_alarm.wav", volume: 0.65, offsetMs: 0, anchor: "meredam" },
+    tap_screen: { file: "audio/ujian/sfx/tap.wav", volume: 0.7, offsetMs: 120, anchor: "membukanya" },
+    camera_shutter: { file: "audio/ujian/sfx/shutter.wav", volume: 0.7, offsetMs: 100, anchor: "foto" },
+    basketball_bounce: { file: "audio/ujian/sfx/basketball.wav", volume: 0.65, offsetMs: 0, anchor: "memantulkan" },
+    alarm_outro: { file: "audio/ujian/sfx/alarm_short.wav", volume: 0.45, offsetMs: 0, anchor: "alarm" },
   };
 
   // Build normalized 44.1kHz stereo WAV parts so concatenation has zero drift
@@ -293,12 +295,17 @@ async function main() {
 
     if (block.sfx && sfxMap[block.sfx]) {
       const sfxSpec = sfxMap[block.sfx];
+      const normWord = (x) => x.toLowerCase().replace(/[^a-z0-9]/g, "");
+      const hit = sfxSpec.anchor
+        ? words.find((w) => normWord(w.text).startsWith(sfxSpec.anchor))
+        : undefined;
+      const sfxStartMs = hit ? hit.startMs + sfxSpec.offsetMs : startMs + sfxSpec.offsetMs;
       sfxEvents.push({
         id: `${block.id}_${block.sfx}`,
         file: sfxSpec.file,
         volume: sfxSpec.volume,
-        startMs: startMs + sfxSpec.offsetMs,
-        startFrame: Math.round(((startMs + sfxSpec.offsetMs) / 1000) * fps),
+        startMs: sfxStartMs,
+        startFrame: Math.round((sfxStartMs / 1000) * fps),
       });
     }
 
