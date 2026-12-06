@@ -225,6 +225,11 @@ jobs:
     needs: [prepare, render-shards]
     runs-on: ubuntu-latest
     steps:
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
       - name: Download all rendered shards
         uses: actions/download-artifact@v4
         with:

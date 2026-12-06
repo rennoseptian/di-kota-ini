@@ -1,0 +1,78 @@
+name: Merge Shards (recover finished render)
+
+# Use this when a render run finished all shards but the Merge step failed.
+# It downloads the shard artifacts of that run (they are kept for 3 days) and merges them,
+# so nothing has to be rendered again.
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID of the finished render (the number in .../actions/runs/<ID>)"
+        required: true
+        type: string
+      composition:
+        description: "Composition id (used for the output file name)"
+        required: true
+        default: "DiRongawiUjian"
+        type: string
+      label:
+        description: "Output name suffix, e.g. _f0-4866 for Part 1 (empty = full video)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  merge:
+    name: Merge shards from run ${{ inputs.run_id }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Download shard artifacts from the earlier run
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Concatenate shards
+        run: |
+          set -e
+          mkdir -p out
+          ls -1 shards
+          : > concat.txt
+          for f in $(ls shards/shard-*.mp4 | sort -V); do
+            echo "file '$PWD/$f'" >> concat.txt
+          done
+          cat concat.txt
+          OUT="out/${{ inputs.composition }}${{ inputs.label }}.mp4"
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c:v copy -c:a aac -b:a 192k -movflags +faststart "$OUT"
+          ls -lh "$OUT"
+          echo "--- stream durations (video vs audio should match within ~0.1s) ---"
+          ffprobe -v error -show_entries stream=codec_type,duration -of csv=p=0 "$OUT" | tee durations.txt
+
+      - name: Upload merged video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.composition }}${{ inputs.label }}-mp4
+          path: out/*.mp4
+          retention-days: 30
+
+      - name: Write job summary
+        run: |
+          {
+            echo "## Merged from run ${{ inputs.run_id }}"
+            echo '```'
+            cat durations.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
