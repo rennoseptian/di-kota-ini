@@ -1,82 +1,82 @@
 [
   {
     "text": "Hari",
-    "startMs": 100,
-    "endMs": 345
+    "startMs": 50,
+    "endMs": 156
   },
   {
-    "text": "ketiga",
-    "startMs": 345,
-    "endMs": 958
+    "text": "ketiga,",
+    "startMs": 156,
+    "endMs": 314
   },
   {
     "text": "aku",
-    "startMs": 1227,
-    "endMs": 1460
+    "startMs": 1141,
+    "endMs": 1255
   },
   {
     "text": "berhenti",
-    "startMs": 1460,
-    "endMs": 1828
+    "startMs": 1255,
+    "endMs": 1558
   },
   {
-    "text": "menghitung",
-    "startMs": 1827,
-    "endMs": 2452
+    "text": "menghitung.",
+    "startMs": 1558,
+    "endMs": 1936
   },
   {
     "text": "Rata-rata",
-    "startMs": 3273,
-    "endMs": 3739
+    "startMs": 2397,
+    "endMs": 3573
   },
   {
     "text": "nilai",
-    "startMs": 3738,
-    "endMs": 3971
+    "startMs": 3573,
+    "endMs": 4308
   },
   {
     "text": "kelas",
-    "startMs": 3971,
-    "endMs": 4192
+    "startMs": 4308,
+    "endMs": 5042
   },
   {
-    "text": "turun",
-    "startMs": 4192,
-    "endMs": 4658
+    "text": "turun,",
+    "startMs": 5042,
+    "endMs": 5777
   },
   {
     "text": "dari",
-    "startMs": 4927,
-    "endMs": 5160
+    "startMs": 6134,
+    "endMs": 6385
   },
   {
     "text": "sembilan",
-    "startMs": 5160,
-    "endMs": 5479
+    "startMs": 6385,
+    "endMs": 6886
   },
   {
-    "text": "puluh",
-    "startMs": 5478,
-    "endMs": 5919
+    "text": "puluh,",
+    "startMs": 6886,
+    "endMs": 7199
   },
   {
     "text": "menjadi",
-    "startMs": 6152,
-    "endMs": 6544
+    "startMs": 7431,
+    "endMs": 7869
   },
   {
     "text": "empat",
-    "startMs": 6545,
-    "endMs": 6778
+    "startMs": 7869,
+    "endMs": 8181
   },
   {
     "text": "puluh",
-    "startMs": 6777,
-    "endMs": 6936
+    "startMs": 8181,
+    "endMs": 8493
   },
   {
-    "text": "satu",
-    "startMs": 6937,
-    "endMs": 7452
+    "text": "satu.",
+    "startMs": 8493,
+    "endMs": 8743
   }
 ]

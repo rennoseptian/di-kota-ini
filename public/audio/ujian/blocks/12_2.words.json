@@ -1,12 +1,12 @@
 [
   {
-    "text": "Namanya",
-    "startMs": 100,
-    "endMs": 860
+    "text": "Namanya,",
+    "startMs": 50,
+    "endMs": 800
   },
   {
-    "text": "belajar",
-    "startMs": 1105,
-    "endMs": 1840
+    "text": "belajar.",
+    "startMs": 1015,
+    "endMs": 1712
   }
 ]

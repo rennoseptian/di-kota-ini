@@ -1,107 +1,107 @@
 [
   {
     "text": "Teori",
-    "startMs": 100,
-    "endMs": 419
+    "startMs": 50,
+    "endMs": 446
   },
   {
-    "text": "Rusdi",
-    "startMs": 418,
-    "endMs": 969
+    "text": "Rusdi,",
+    "startMs": 446,
+    "endMs": 842
   },
   {
     "text": "Ambatu",
-    "startMs": 1239,
-    "endMs": 1643
+    "startMs": 1219,
+    "endMs": 1778
   },
   {
     "text": "dibisiki",
-    "startMs": 1644,
-    "endMs": 2097
+    "startMs": 1778,
+    "endMs": 2524
   },
   {
-    "text": "jin",
-    "startMs": 2097,
-    "endMs": 2538
+    "text": "jin.",
+    "startMs": 2524,
+    "endMs": 2804
   },
   {
     "text": "Teori",
-    "startMs": 3358,
-    "endMs": 3652
+    "startMs": 3341,
+    "endMs": 3696
   },
   {
-    "text": "Fuad",
-    "startMs": 3652,
-    "endMs": 4130
+    "text": "Fuad,",
+    "startMs": 3696,
+    "endMs": 3979
   },
   {
     "text": "Ambatu",
-    "startMs": 4388,
-    "endMs": 4743
+    "startMs": 4372,
+    "endMs": 4782
   },
   {
     "text": "punya",
-    "startMs": 4743,
-    "endMs": 4964
+    "startMs": 4782,
+    "endMs": 5123
   },
   {
     "text": "kembaran",
-    "startMs": 4964,
-    "endMs": 5319
+    "startMs": 5123,
+    "endMs": 5669
   },
   {
     "text": "di",
-    "startMs": 5319,
-    "endMs": 5380
+    "startMs": 5669,
+    "endMs": 5806
   },
   {
     "text": "sekolah",
-    "startMs": 5380,
-    "endMs": 5699
+    "startMs": 5806,
+    "endMs": 6284
   },
   {
-    "text": "lain",
-    "startMs": 5699,
-    "endMs": 6152
+    "text": "lain.",
+    "startMs": 6284,
+    "endMs": 6557
   },
   {
     "text": "Teori",
-    "startMs": 6974,
-    "endMs": 7244
+    "startMs": 7002,
+    "endMs": 7365
   },
   {
     "text": "Pak",
-    "startMs": 7243,
-    "endMs": 7390
+    "startMs": 7365,
+    "endMs": 7584
   },
   {
-    "text": "Suki",
-    "startMs": 7390,
-    "endMs": 7892
+    "text": "Suki,",
+    "startMs": 7584,
+    "endMs": 7874
   },
   {
     "text": "penjaga",
-    "startMs": 8150,
-    "endMs": 8505
+    "startMs": 8137,
+    "endMs": 8600
   },
   {
-    "text": "sekolah",
-    "startMs": 8505,
-    "endMs": 9081
+    "text": "sekolah,",
+    "startMs": 8600,
+    "endMs": 9062
   },
   {
     "text": "Ambatu",
-    "startMs": 9302,
-    "endMs": 9645
+    "startMs": 9329,
+    "endMs": 9887
   },
   {
     "text": "cuma",
-    "startMs": 9645,
-    "endMs": 9853
+    "startMs": 9887,
+    "endMs": 10260
   },
   {
-    "text": "rajin",
-    "startMs": 9853,
-    "endMs": 10392
+    "text": "rajin.",
+    "startMs": 10260,
+    "endMs": 10725
   }
 ]

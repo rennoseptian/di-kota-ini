@@ -1,107 +1,107 @@
 [
   {
     "text": "Guru",
-    "startMs": 100,
-    "endMs": 370
+    "startMs": 50,
+    "endMs": 338
   },
   {
     "text": "berdiri",
-    "startMs": 369,
-    "endMs": 761
+    "startMs": 338,
+    "endMs": 843
   },
   {
     "text": "di",
-    "startMs": 761,
-    "endMs": 847
+    "startMs": 843,
+    "endMs": 987
   },
   {
-    "text": "sampingnya",
-    "startMs": 847,
-    "endMs": 1546
+    "text": "sampingnya,",
+    "startMs": 987,
+    "endMs": 1708
   },
   {
     "text": "tiga",
-    "startMs": 1815,
-    "endMs": 2109
+    "startMs": 2105,
+    "endMs": 2480
   },
   {
     "text": "kali",
-    "startMs": 2109,
-    "endMs": 2293
+    "startMs": 2480,
+    "endMs": 2855
   },
   {
-    "text": "ujian",
-    "startMs": 2293,
-    "endMs": 2893
+    "text": "ujian.",
+    "startMs": 2855,
+    "endMs": 3323
   },
   {
     "text": "Layarnya",
-    "startMs": 3714,
-    "endMs": 4229
+    "startMs": 3748,
+    "endMs": 4358
   },
   {
     "text": "selalu",
-    "startMs": 4229,
-    "endMs": 4572
+    "startMs": 4358,
+    "endMs": 4816
   },
   {
     "text": "di",
-    "startMs": 4572,
-    "endMs": 4658
+    "startMs": 4816,
+    "endMs": 4969
   },
   {
-    "text": "soal",
-    "startMs": 4658,
-    "endMs": 5185
+    "text": "soal.",
+    "startMs": 4969,
+    "endMs": 5274
   },
   {
     "text": "Tidak",
-    "startMs": 6006,
-    "endMs": 6337
+    "startMs": 5632,
+    "endMs": 5969
   },
   {
     "text": "pernah",
-    "startMs": 6336,
-    "endMs": 6618
+    "startMs": 5969,
+    "endMs": 6373
   },
   {
-    "text": "keluar",
-    "startMs": 6618,
-    "endMs": 7182
+    "text": "keluar.",
+    "startMs": 6373,
+    "endMs": 6777
   },
   {
     "text": "Dan",
-    "startMs": 8003,
-    "endMs": 8224
+    "startMs": 7103,
+    "endMs": 7504
   },
   {
-    "text": "itu",
-    "startMs": 8224,
-    "endMs": 8702
+    "text": "itu,",
+    "startMs": 7504,
+    "endMs": 7906
   },
   {
     "text": "justru",
-    "startMs": 8959,
-    "endMs": 9351
+    "startMs": 8184,
+    "endMs": 8637
   },
   {
     "text": "membuat",
-    "startMs": 9351,
-    "endMs": 9633
+    "startMs": 8637,
+    "endMs": 9166
   },
   {
     "text": "kami",
-    "startMs": 9633,
-    "endMs": 9854
+    "startMs": 9166,
+    "endMs": 9467
   },
   {
     "text": "makin",
-    "startMs": 9853,
-    "endMs": 10086
+    "startMs": 9467,
+    "endMs": 9845
   },
   {
-    "text": "curiga",
-    "startMs": 10086,
-    "endMs": 10686
+    "text": "curiga.",
+    "startMs": 9845,
+    "endMs": 10298
   }
 ]

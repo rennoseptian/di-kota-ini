@@ -1,62 +1,62 @@
 [
   {
     "text": "Guru",
-    "startMs": 100,
-    "endMs": 357
+    "startMs": 50,
+    "endMs": 310
   },
   {
-    "text": "bertanya",
-    "startMs": 357,
-    "endMs": 1031
+    "text": "bertanya,",
+    "startMs": 310,
+    "endMs": 831
   },
   {
     "text": "kenapa",
-    "startMs": 1301,
-    "endMs": 1644
+    "startMs": 1261,
+    "endMs": 1935
   },
   {
     "text": "dia",
-    "startMs": 1644,
-    "endMs": 1803
+    "startMs": 1935,
+    "endMs": 2272
   },
   {
     "text": "membuka",
-    "startMs": 1803,
-    "endMs": 2122
+    "startMs": 2272,
+    "endMs": 3059
   },
   {
-    "text": "browser",
-    "startMs": 2122,
-    "endMs": 2747
+    "text": "browser.",
+    "startMs": 3059,
+    "endMs": 3846
   },
   {
     "text": "Rusdi",
-    "startMs": 3567,
-    "endMs": 3959
+    "startMs": 4258,
+    "endMs": 4567
   },
   {
-    "text": "menjawab",
-    "startMs": 3959,
-    "endMs": 4559
+    "text": "menjawab,",
+    "startMs": 4567,
+    "endMs": 5061
   },
   {
-    "text": "Browsernya",
-    "startMs": 4842,
-    "endMs": 5430
+    "text": "\"Browsernya",
+    "startMs": 5471,
+    "endMs": 6023
   },
   {
     "text": "buka",
-    "startMs": 5430,
-    "endMs": 5651
+    "startMs": 6023,
+    "endMs": 6244
   },
   {
-    "text": "sendiri",
-    "startMs": 5650,
-    "endMs": 6226
+    "text": "sendiri,",
+    "startMs": 6244,
+    "endMs": 6631
   },
   {
-    "text": "Pak",
-    "startMs": 6423,
-    "endMs": 6766
+    "text": "Pak.\"",
+    "startMs": 6631,
+    "endMs": 7089
   }
 ]

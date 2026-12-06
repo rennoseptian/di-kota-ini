@@ -1,57 +1,57 @@
 [
   {
     "text": "Dia",
-    "startMs": 100,
-    "endMs": 382
+    "startMs": 50,
+    "endMs": 234
   },
   {
     "text": "duduk",
-    "startMs": 382,
-    "endMs": 688
+    "startMs": 234,
+    "endMs": 541
   },
   {
     "text": "paling",
-    "startMs": 688,
+    "startMs": 541,
     "endMs": 909
   },
   {
-    "text": "belakang",
+    "text": "belakang.",
     "startMs": 909,
-    "endMs": 1497
+    "endMs": 1400
   },
   {
     "text": "Ponselnya",
-    "startMs": 2317,
-    "endMs": 2893
+    "startMs": 1845,
+    "endMs": 2512
   },
   {
     "text": "tidak",
-    "startMs": 2893,
-    "endMs": 3138
+    "startMs": 2512,
+    "endMs": 2882
   },
   {
     "text": "pernah",
-    "startMs": 3138,
-    "endMs": 3383
+    "startMs": 2882,
+    "endMs": 3327
   },
   {
-    "text": "berbunyi",
-    "startMs": 3383,
-    "endMs": 4008
+    "text": "berbunyi.",
+    "startMs": 3327,
+    "endMs": 3920
   },
   {
-    "text": "Konsisten",
-    "startMs": 4829,
-    "endMs": 5760
+    "text": "Konsisten.",
+    "startMs": 4366,
+    "endMs": 5079
   },
   {
     "text": "Terlalu",
-    "startMs": 6582,
-    "endMs": 7048
+    "startMs": 5565,
+    "endMs": 6143
   },
   {
-    "text": "konsisten",
-    "startMs": 7047,
-    "endMs": 7844
+    "text": "konsisten.",
+    "startMs": 6143,
+    "endMs": 6886
   }
 ]

@@ -1,17 +1,17 @@
 [
   {
     "text": "Alarm",
-    "startMs": 100,
-    "endMs": 431
+    "startMs": 50,
+    "endMs": 497
   },
   {
-    "text": "kedua",
-    "startMs": 430,
-    "endMs": 1006
+    "text": "kedua,",
+    "startMs": 497,
+    "endMs": 944
   },
   {
-    "text": "berbunyi",
-    "startMs": 1227,
-    "endMs": 1938
+    "text": "berbunyi.",
+    "startMs": 1199,
+    "endMs": 1755
   }
 ]

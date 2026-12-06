@@ -1,17 +1,17 @@
 [
   {
     "text": "Sudah",
-    "startMs": 100,
-    "endMs": 465
+    "startMs": 0,
+    "endMs": 343
   },
   {
     "text": "puas",
-    "startMs": 465,
-    "endMs": 699
+    "startMs": 343,
+    "endMs": 617
   },
   {
-    "text": "mengintip",
-    "startMs": 699,
-    "endMs": 1389
+    "text": "mengintip?",
+    "startMs": 617,
+    "endMs": 1234
   }
 ]

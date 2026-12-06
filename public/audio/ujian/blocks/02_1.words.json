@@ -1,82 +1,82 @@
 [
   {
-    "text": "Hasilnya",
-    "startMs": 100,
-    "endMs": 860
+    "text": "Hasilnya,",
+    "startMs": 0,
+    "endMs": 732
   },
   {
     "text": "nilai",
-    "startMs": 1129,
-    "endMs": 1386
+    "startMs": 1002,
+    "endMs": 1407
   },
   {
     "text": "satu",
-    "startMs": 1386,
-    "endMs": 1619
+    "startMs": 1407,
+    "endMs": 1730
   },
   {
     "text": "kelas",
-    "startMs": 1619,
-    "endMs": 1864
+    "startMs": 1730,
+    "endMs": 2135
   },
   {
     "text": "bagus",
-    "startMs": 1864,
-    "endMs": 2121
+    "startMs": 2135,
+    "endMs": 2539
   },
   {
-    "text": "semua",
-    "startMs": 2122,
-    "endMs": 2588
+    "text": "semua.",
+    "startMs": 2539,
+    "endMs": 2943
   },
   {
     "text": "Rata-rata",
-    "startMs": 3408,
-    "endMs": 3996
+    "startMs": 3375,
+    "endMs": 3898
   },
   {
     "text": "sembilan",
-    "startMs": 3996,
-    "endMs": 4351
+    "startMs": 3898,
+    "endMs": 4421
   },
   {
-    "text": "puluh",
-    "startMs": 4351,
-    "endMs": 4817
+    "text": "puluh.",
+    "startMs": 4421,
+    "endMs": 4748
   },
   {
-    "text": "Anehnya",
-    "startMs": 5638,
-    "endMs": 6312
+    "text": "Anehnya,",
+    "startMs": 5342,
+    "endMs": 5978
   },
   {
     "text": "tidak",
-    "startMs": 6594,
-    "endMs": 6802
+    "startMs": 6339,
+    "endMs": 6680
   },
   {
     "text": "ada",
-    "startMs": 6802,
-    "endMs": 6986
+    "startMs": 6680,
+    "endMs": 6884
   },
   {
     "text": "yang",
-    "startMs": 6986,
-    "endMs": 7121
+    "startMs": 6884,
+    "endMs": 7157
   },
   {
     "text": "pernah",
-    "startMs": 7121,
-    "endMs": 7366
+    "startMs": 7157,
+    "endMs": 7566
   },
   {
     "text": "terlihat",
-    "startMs": 7366,
-    "endMs": 7721
+    "startMs": 7566,
+    "endMs": 8111
   },
   {
-    "text": "belajar",
-    "startMs": 7721,
-    "endMs": 8321
+    "text": "belajar.",
+    "startMs": 8111,
+    "endMs": 8588
   }
 ]

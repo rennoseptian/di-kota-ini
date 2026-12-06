@@ -1,72 +1,72 @@
 [
   {
     "text": "Sejak",
-    "startMs": 100,
-    "endMs": 443
+    "startMs": 0,
+    "endMs": 560
   },
   {
-    "text": "itu",
-    "startMs": 443,
-    "endMs": 909
+    "text": "itu,",
+    "startMs": 560,
+    "endMs": 897
   },
   {
     "text": "alarm",
-    "startMs": 1202,
-    "endMs": 1459
+    "startMs": 1153,
+    "endMs": 1534
   },
   {
     "text": "ujian",
-    "startMs": 1460,
-    "endMs": 1815
+    "startMs": 1534,
+    "endMs": 1914
   },
   {
     "text": "di",
-    "startMs": 1815,
-    "endMs": 1901
+    "startMs": 1914,
+    "endMs": 2066
   },
   {
     "text": "Rongawi",
-    "startMs": 1901,
-    "endMs": 2269
+    "startMs": 2066,
+    "endMs": 2599
   },
   {
     "text": "jarang",
-    "startMs": 2269,
-    "endMs": 2551
+    "startMs": 2599,
+    "endMs": 3055
   },
   {
-    "text": "berbunyi",
-    "startMs": 2550,
-    "endMs": 3138
+    "text": "berbunyi.",
+    "startMs": 3055,
+    "endMs": 3664
   },
   {
     "text": "Satu",
-    "startMs": 3959,
-    "endMs": 4253
+    "startMs": 4289,
+    "endMs": 4678
   },
   {
     "text": "per",
-    "startMs": 4253,
-    "endMs": 4363
+    "startMs": 4678,
+    "endMs": 4969
   },
   {
-    "text": "satu",
-    "startMs": 4363,
-    "endMs": 4914
+    "text": "satu,",
+    "startMs": 4969,
+    "endMs": 5357
   },
   {
     "text": "kami",
-    "startMs": 5197,
-    "endMs": 5454
+    "startMs": 5635,
+    "endMs": 5912
   },
   {
     "text": "memasang",
-    "startMs": 5454,
-    "endMs": 5834
+    "startMs": 5912,
+    "endMs": 6466
   },
   {
-    "text": "Eksambre",
-    "startMs": 5834,
-    "endMs": 6508
+    "text": "Eksambre.",
+    "startMs": 6466,
+    "endMs": 7019
   }
 ]

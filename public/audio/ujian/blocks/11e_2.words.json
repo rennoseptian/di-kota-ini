@@ -1,32 +1,32 @@
 [
   {
     "text": "Pak",
-    "startMs": 115,
-    "endMs": 271
+    "startMs": 50,
+    "endMs": 276
   },
   {
-    "text": "Suki",
-    "startMs": 271,
-    "endMs": 831
+    "text": "Suki,",
+    "startMs": 276,
+    "endMs": 577
   },
   {
     "text": "menyontek",
-    "startMs": 1131,
-    "endMs": 1587
+    "startMs": 905,
+    "endMs": 1476
   },
   {
     "text": "jawaban",
-    "startMs": 1586,
-    "endMs": 2068
+    "startMs": 1476,
+    "endMs": 1920
   },
   {
     "text": "teka-teki",
-    "startMs": 2068,
-    "endMs": 2446
+    "startMs": 1920,
+    "endMs": 2428
   },
   {
-    "text": "silang",
-    "startMs": 2446,
-    "endMs": 3006
+    "text": "silang.",
+    "startMs": 2428,
+    "endMs": 2809
   }
 ]

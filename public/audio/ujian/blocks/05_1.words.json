@@ -1,82 +1,82 @@
 [
   {
     "text": "Hari",
-    "startMs": 100,
-    "endMs": 345
+    "startMs": 0,
+    "endMs": 341
   },
   {
-    "text": "kedua",
-    "startMs": 345,
-    "endMs": 884
+    "text": "kedua,",
+    "startMs": 341,
+    "endMs": 767
   },
   {
     "text": "tiga",
-    "startMs": 1141,
-    "endMs": 1411
+    "startMs": 1220,
+    "endMs": 1476
   },
   {
     "text": "orang",
-    "startMs": 1411,
-    "endMs": 1644
+    "startMs": 1476,
+    "endMs": 1796
   },
   {
-    "text": "tertangkap",
-    "startMs": 1644,
-    "endMs": 2306
+    "text": "tertangkap.",
+    "startMs": 1796,
+    "endMs": 2436
   },
   {
     "text": "Seseorang",
-    "startMs": 3126,
-    "endMs": 3641
+    "startMs": 3060,
+    "endMs": 3674
   },
   {
     "text": "mencoba",
-    "startMs": 3640,
-    "endMs": 4020
+    "startMs": 3674,
+    "endMs": 4151
   },
   {
     "text": "meredam",
-    "startMs": 4020,
-    "endMs": 4326
+    "startMs": 4151,
+    "endMs": 4629
   },
   {
     "text": "alarmnya",
-    "startMs": 4326,
-    "endMs": 4779
+    "startMs": 4629,
+    "endMs": 5174
   },
   {
     "text": "dengan",
-    "startMs": 4780,
-    "endMs": 5025
+    "startMs": 5174,
+    "endMs": 5584
   },
   {
-    "text": "bantal",
-    "startMs": 5025,
-    "endMs": 5601
+    "text": "bantal.",
+    "startMs": 5584,
+    "endMs": 5993
   },
   {
     "text": "Alarmnya",
-    "startMs": 6423,
-    "endMs": 6950
+    "startMs": 6521,
+    "endMs": 7102
   },
   {
-    "text": "teredam",
-    "startMs": 6950,
-    "endMs": 7600
+    "text": "teredam.",
+    "startMs": 7102,
+    "endMs": 7611
   },
   {
     "text": "Harga",
-    "startMs": 8420,
-    "endMs": 8824
+    "startMs": 8106,
+    "endMs": 8381
   },
   {
     "text": "dirinya",
-    "startMs": 8824,
-    "endMs": 9167
+    "startMs": 8381,
+    "endMs": 8765
   },
   {
-    "text": "tidak",
-    "startMs": 9168,
-    "endMs": 9683
+    "text": "tidak.",
+    "startMs": 8765,
+    "endMs": 9040
   }
 ]

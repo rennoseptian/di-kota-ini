@@ -1,77 +1,77 @@
 [
   {
     "text": "Aku",
-    "startMs": 100,
-    "endMs": 419
+    "startMs": 0,
+    "endMs": 268
   },
   {
-    "text": "menoleh",
-    "startMs": 419,
-    "endMs": 1019
+    "text": "menoleh.",
+    "startMs": 268,
+    "endMs": 894
   },
   {
     "text": "Ambatu",
-    "startMs": 1839,
-    "endMs": 2268
+    "startMs": 1416,
+    "endMs": 1858
   },
   {
     "text": "berdiri",
-    "startMs": 2268,
-    "endMs": 2697
+    "startMs": 1858,
+    "endMs": 2372
   },
   {
     "text": "di",
-    "startMs": 2697,
-    "endMs": 2795
+    "startMs": 2372,
+    "endMs": 2519
   },
   {
-    "text": "belakangku",
-    "startMs": 2795,
-    "endMs": 3518
+    "text": "belakangku.",
+    "startMs": 2519,
+    "endMs": 3254
   },
   {
     "text": "Memantulkan",
-    "startMs": 4339,
-    "endMs": 5001
+    "startMs": 3717,
+    "endMs": 4366
   },
   {
     "text": "bola",
-    "startMs": 5001,
-    "endMs": 5209
+    "startMs": 4366,
+    "endMs": 4601
   },
   {
-    "text": "basket",
-    "startMs": 5209,
-    "endMs": 5809
+    "text": "basket.",
+    "startMs": 4601,
+    "endMs": 4955
   },
   {
     "text": "Entah",
-    "startMs": 6631,
-    "endMs": 6925
+    "startMs": 5470,
+    "endMs": 5782
   },
   {
     "text": "dari",
-    "startMs": 6925,
-    "endMs": 7109
+    "startMs": 5782,
+    "endMs": 6031
   },
   {
     "text": "mana",
-    "startMs": 7109,
-    "endMs": 7342
+    "startMs": 6031,
+    "endMs": 6281
   },
   {
     "text": "datangnya",
-    "startMs": 7341,
-    "endMs": 7745
+    "startMs": 6281,
+    "endMs": 6842
   },
   {
     "text": "bola",
-    "startMs": 7746,
-    "endMs": 7930
+    "startMs": 6842,
+    "endMs": 7091
   },
   {
-    "text": "itu",
-    "startMs": 7930,
-    "endMs": 8396
+    "text": "itu.",
+    "startMs": 7091,
+    "endMs": 7278
   }
 ]

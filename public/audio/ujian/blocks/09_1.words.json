@@ -1,97 +1,97 @@
 [
   {
     "text": "Isinya",
-    "startMs": 100,
-    "endMs": 566
+    "startMs": 0,
+    "endMs": 527
   },
   {
     "text": "soal",
-    "startMs": 565,
-    "endMs": 798
+    "startMs": 527,
+    "endMs": 878
   },
   {
-    "text": "latihan",
-    "startMs": 798,
-    "endMs": 1423
+    "text": "latihan.",
+    "startMs": 878,
+    "endMs": 1492
   },
   {
-    "text": "Catatan",
-    "startMs": 2243,
-    "endMs": 3027
+    "text": "Catatan.",
+    "startMs": 2198,
+    "endMs": 2713
   },
   {
     "text": "Ada",
-    "startMs": 3860,
-    "endMs": 4093
+    "startMs": 3241,
+    "endMs": 3565
   },
   {
     "text": "tutor",
-    "startMs": 4093,
-    "endMs": 4363
+    "startMs": 3565,
+    "endMs": 4105
   },
   {
     "text": "A",
-    "startMs": 4363,
-    "endMs": 4486
+    "startMs": 4105,
+    "endMs": 4321
   },
   {
-    "text": "I",
-    "startMs": 4485,
-    "endMs": 4853
+    "text": "I,",
+    "startMs": 4321,
+    "endMs": 4537
   },
   {
     "text": "yang",
-    "startMs": 5123,
-    "endMs": 5295
+    "startMs": 4697,
+    "endMs": 4946
   },
   {
     "text": "menjelaskan",
-    "startMs": 5294,
-    "endMs": 5784
+    "startMs": 4946,
+    "endMs": 5632
   },
   {
     "text": "jawaban",
-    "startMs": 5784,
-    "endMs": 6164
+    "startMs": 5632,
+    "endMs": 6068
   },
   {
     "text": "yang",
-    "startMs": 6164,
-    "endMs": 6287
+    "startMs": 6068,
+    "endMs": 6317
   },
   {
-    "text": "salah",
-    "startMs": 6287,
-    "endMs": 6802
+    "text": "salah,",
+    "startMs": 6317,
+    "endMs": 6628
   },
   {
     "text": "tanpa",
-    "startMs": 7034,
-    "endMs": 7340
+    "startMs": 6977,
+    "endMs": 7381
   },
   {
     "text": "menghela",
-    "startMs": 7341,
-    "endMs": 7660
+    "startMs": 7381,
+    "endMs": 8028
   },
   {
-    "text": "napas",
-    "startMs": 7659,
-    "endMs": 8223
+    "text": "napas.",
+    "startMs": 8028,
+    "endMs": 8432
   },
   {
     "text": "Tidak",
-    "startMs": 9045,
-    "endMs": 9351
+    "startMs": 8902,
+    "endMs": 9210
   },
   {
     "text": "seperti",
-    "startMs": 9351,
-    "endMs": 9682
+    "startMs": 9210,
+    "endMs": 9641
   },
   {
-    "text": "manusia",
-    "startMs": 9682,
-    "endMs": 10356
+    "text": "manusia.",
+    "startMs": 9641,
+    "endMs": 10072
   }
 ]

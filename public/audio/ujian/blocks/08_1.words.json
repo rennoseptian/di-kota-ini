@@ -1,92 +1,92 @@
 [
   {
     "text": "Saat",
-    "startMs": 100,
-    "endMs": 406
+    "startMs": 0,
+    "endMs": 281
   },
   {
-    "text": "istirahat",
-    "startMs": 406,
-    "endMs": 1117
+    "text": "istirahat,",
+    "startMs": 281,
+    "endMs": 912
   },
   {
     "text": "ponsel",
-    "startMs": 1386,
-    "endMs": 1741
+    "startMs": 1368,
+    "endMs": 1794
   },
   {
     "text": "Ambatu",
-    "startMs": 1742,
-    "endMs": 2073
+    "startMs": 1794,
+    "endMs": 2220
   },
   {
     "text": "tergeletak",
-    "startMs": 2073,
-    "endMs": 2575
+    "startMs": 2220,
+    "endMs": 2930
   },
   {
     "text": "di",
-    "startMs": 2575,
-    "endMs": 2661
+    "startMs": 2930,
+    "endMs": 3072
   },
   {
-    "text": "mejanya",
-    "startMs": 2661,
-    "endMs": 3311
+    "text": "mejanya.",
+    "startMs": 3072,
+    "endMs": 3568
   },
   {
     "text": "Tidak",
-    "startMs": 4131,
-    "endMs": 4511
+    "startMs": 4124,
+    "endMs": 4471
   },
   {
-    "text": "dikunci",
-    "startMs": 4511,
-    "endMs": 5210
+    "text": "dikunci.",
+    "startMs": 4471,
+    "endMs": 4958
   },
   {
     "text": "Tentu",
-    "startMs": 6030,
-    "endMs": 6349
+    "startMs": 5442,
+    "endMs": 5855
   },
   {
-    "text": "saja",
-    "startMs": 6349,
-    "endMs": 6937
+    "text": "saja.",
+    "startMs": 5855,
+    "endMs": 6186
   },
   {
     "text": "Dia",
-    "startMs": 7758,
-    "endMs": 7991
+    "startMs": 6642,
+    "endMs": 6815
   },
   {
     "text": "tidak",
-    "startMs": 7991,
-    "endMs": 8224
+    "startMs": 6815,
+    "endMs": 7102
   },
   {
     "text": "punya",
-    "startMs": 8224,
-    "endMs": 8408
+    "startMs": 7102,
+    "endMs": 7389
   },
   {
     "text": "apa",
-    "startMs": 8407,
-    "endMs": 8591
+    "startMs": 7389,
+    "endMs": 7561
   },
   {
     "text": "pun",
-    "startMs": 8591,
-    "endMs": 8812
+    "startMs": 7561,
+    "endMs": 7734
   },
   {
     "text": "untuk",
-    "startMs": 8812,
-    "endMs": 9033
+    "startMs": 7734,
+    "endMs": 8021
   },
   {
-    "text": "disembunyikan",
-    "startMs": 9032,
-    "endMs": 9878
+    "text": "disembunyikan.",
+    "startMs": 8021,
+    "endMs": 8767
   }
 ]

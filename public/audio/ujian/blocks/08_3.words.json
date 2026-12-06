@@ -1,27 +1,27 @@
 [
   {
     "text": "Aku",
-    "startMs": 100,
-    "endMs": 419
+    "startMs": 50,
+    "endMs": 279
   },
   {
     "text": "menahan",
-    "startMs": 419,
-    "endMs": 762
+    "startMs": 279,
+    "endMs": 814
   },
   {
-    "text": "napas",
-    "startMs": 762,
-    "endMs": 1326
+    "text": "napas.",
+    "startMs": 814,
+    "endMs": 1196
   },
   {
     "text": "Lalu",
-    "startMs": 2146,
-    "endMs": 2489
+    "startMs": 1678,
+    "endMs": 2043
   },
   {
-    "text": "membukanya",
-    "startMs": 2489,
-    "endMs": 3237
+    "text": "membukanya.",
+    "startMs": 2043,
+    "endMs": 2954
   }
 ]

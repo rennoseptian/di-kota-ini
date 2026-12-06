@@ -1,87 +1,87 @@
 [
   {
     "text": "Dan",
-    "startMs": 100,
-    "endMs": 357
+    "startMs": 50,
+    "endMs": 228
   },
   {
     "text": "kertas",
-    "startMs": 357,
-    "endMs": 639
+    "startMs": 228,
+    "endMs": 585
   },
   {
-    "text": "itu",
-    "startMs": 639,
-    "endMs": 1117
+    "text": "itu,",
+    "startMs": 585,
+    "endMs": 763
   },
   {
     "text": "tidak",
-    "startMs": 1399,
-    "endMs": 1656
+    "startMs": 923,
+    "endMs": 1384
   },
   {
     "text": "cuma",
-    "startMs": 1656,
-    "endMs": 1864
+    "startMs": 1384,
+    "endMs": 1752
   },
   {
     "text": "berisi",
-    "startMs": 1864,
-    "endMs": 2146
+    "startMs": 1752,
+    "endMs": 2305
   },
   {
-    "text": "soal",
-    "startMs": 2146,
-    "endMs": 2661
+    "text": "soal.",
+    "startMs": 2305,
+    "endMs": 2673
   },
   {
     "text": "Ada",
-    "startMs": 3481,
-    "endMs": 3763
+    "startMs": 3118,
+    "endMs": 3335
   },
   {
     "text": "juga",
-    "startMs": 3763,
-    "endMs": 4045
+    "startMs": 3335,
+    "endMs": 3624
   },
   {
     "text": "kertas",
-    "startMs": 4045,
-    "endMs": 4364
+    "startMs": 3624,
+    "endMs": 4058
   },
   {
-    "text": "kecil",
-    "startMs": 4363,
-    "endMs": 4890
+    "text": "kecil.",
+    "startMs": 4058,
+    "endMs": 4420
   },
   {
     "text": "Terlipat",
-    "startMs": 5712,
-    "endMs": 6202
+    "startMs": 4793,
+    "endMs": 5402
   },
   {
-    "text": "rapi",
-    "startMs": 6202,
-    "endMs": 6729
+    "text": "rapi.",
+    "startMs": 5402,
+    "endMs": 5707
   },
   {
     "text": "Di",
-    "startMs": 7550,
-    "endMs": 7771
+    "startMs": 6051,
+    "endMs": 6203
   },
   {
     "text": "dalam",
-    "startMs": 7771,
-    "endMs": 8028
+    "startMs": 6203,
+    "endMs": 6581
   },
   {
     "text": "kaus",
-    "startMs": 8028,
-    "endMs": 8298
+    "startMs": 6581,
+    "endMs": 6884
   },
   {
-    "text": "kaki",
-    "startMs": 8298,
-    "endMs": 8813
+    "text": "kaki.",
+    "startMs": 6884,
+    "endMs": 7186
   }
 ]

@@ -1,37 +1,37 @@
 [
   {
     "text": "Aku",
-    "startMs": 100,
-    "endMs": 419
+    "startMs": 50,
+    "endMs": 292
   },
   {
     "text": "sedikit",
-    "startMs": 419,
-    "endMs": 787
+    "startMs": 292,
+    "endMs": 858
   },
   {
-    "text": "kecewa",
-    "startMs": 786,
-    "endMs": 1374
+    "text": "kecewa.",
+    "startMs": 858,
+    "endMs": 1342
   },
   {
     "text": "Jawabannya",
-    "startMs": 2194,
-    "endMs": 2868
+    "startMs": 1729,
+    "endMs": 2507
   },
   {
     "text": "terlalu",
-    "startMs": 2868,
-    "endMs": 3223
+    "startMs": 2507,
+    "endMs": 3051
   },
   {
     "text": "masuk",
-    "startMs": 3224,
-    "endMs": 3494
+    "startMs": 3051,
+    "endMs": 3439
   },
   {
-    "text": "akal",
-    "startMs": 3493,
-    "endMs": 4008
+    "text": "akal.",
+    "startMs": 3439,
+    "endMs": 3750
   }
 ]

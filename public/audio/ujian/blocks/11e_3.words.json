@@ -1,12 +1,12 @@
 [
   {
     "text": "Kecuali",
-    "startMs": 100,
-    "endMs": 582
+    "startMs": 50,
+    "endMs": 684
   },
   {
-    "text": "aku",
-    "startMs": 582,
-    "endMs": 1116
+    "text": "aku.",
+    "startMs": 684,
+    "endMs": 956
   }
 ]

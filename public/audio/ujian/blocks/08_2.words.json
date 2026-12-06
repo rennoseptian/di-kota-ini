@@ -1,47 +1,47 @@
 [
   {
     "text": "Ada",
-    "startMs": 111,
-    "endMs": 344
+    "startMs": 50,
+    "endMs": 299
   },
   {
     "text": "satu",
-    "startMs": 344,
-    "endMs": 565
+    "startMs": 299,
+    "endMs": 631
   },
   {
     "text": "ikon",
-    "startMs": 565,
-    "endMs": 773
+    "startMs": 631,
+    "endMs": 964
   },
   {
-    "text": "aplikasi",
-    "startMs": 773,
-    "endMs": 1508
+    "text": "aplikasi,",
+    "startMs": 964,
+    "endMs": 1628
   },
   {
     "text": "yang",
-    "startMs": 1766,
-    "endMs": 1974
+    "startMs": 2028,
+    "endMs": 2281
   },
   {
     "text": "tidak",
-    "startMs": 1974,
-    "endMs": 2231
+    "startMs": 2281,
+    "endMs": 2599
   },
   {
-    "text": "kukenal",
-    "startMs": 2231,
-    "endMs": 2795
+    "text": "kukenal.",
+    "startMs": 2599,
+    "endMs": 3043
   },
   {
     "text": "Namanya",
-    "startMs": 3616,
-    "endMs": 4131
+    "startMs": 3539,
+    "endMs": 4266
   },
   {
-    "text": "Eksambre",
-    "startMs": 4131,
-    "endMs": 4817
+    "text": "Eksambre.",
+    "startMs": 4266,
+    "endMs": 5096
   }
 ]

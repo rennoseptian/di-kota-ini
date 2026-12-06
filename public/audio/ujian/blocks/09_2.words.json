@@ -1,127 +1,127 @@
 [
   {
     "text": "Ada",
-    "startMs": 100,
-    "endMs": 333
+    "startMs": 50,
+    "endMs": 276
   },
   {
     "text": "soal",
-    "startMs": 332,
-    "endMs": 589
+    "startMs": 276,
+    "endMs": 576
   },
   {
     "text": "yang",
-    "startMs": 590,
-    "endMs": 725
+    "startMs": 576,
+    "endMs": 877
   },
   {
     "text": "diulang",
-    "startMs": 724,
-    "endMs": 981
+    "startMs": 877,
+    "endMs": 1404
   },
   {
-    "text": "otomatis",
-    "startMs": 982,
-    "endMs": 1681
+    "text": "otomatis,",
+    "startMs": 1404,
+    "endMs": 2006
   },
   {
     "text": "kalau",
-    "startMs": 1926,
-    "endMs": 2159
+    "startMs": 2149,
+    "endMs": 2458
   },
   {
     "text": "dia",
-    "startMs": 2158,
-    "endMs": 2317
+    "startMs": 2458,
+    "endMs": 2643
   },
   {
     "text": "sering",
-    "startMs": 2318,
-    "endMs": 2551
+    "startMs": 2643,
+    "endMs": 3014
   },
   {
-    "text": "salah",
-    "startMs": 2550,
-    "endMs": 3065
+    "text": "salah.",
+    "startMs": 3014,
+    "endMs": 3323
   },
   {
     "text": "Ada",
-    "startMs": 3885,
-    "endMs": 4142
+    "startMs": 3815,
+    "endMs": 4057
   },
   {
     "text": "simulasi",
-    "startMs": 4143,
-    "endMs": 4572
+    "startMs": 4057,
+    "endMs": 4702
   },
   {
-    "text": "ujian",
-    "startMs": 4572,
-    "endMs": 5148
+    "text": "ujian,",
+    "startMs": 4702,
+    "endMs": 5105
   },
   {
     "text": "lengkap",
-    "startMs": 5417,
-    "endMs": 5760
+    "startMs": 5300,
+    "endMs": 5753
   },
   {
     "text": "dengan",
-    "startMs": 5760,
-    "endMs": 5968
+    "startMs": 5753,
+    "endMs": 6140
   },
   {
-    "text": "waktunya",
-    "startMs": 5969,
-    "endMs": 6619
+    "text": "waktunya.",
+    "startMs": 6140,
+    "endMs": 6658
   },
   {
     "text": "Jadi",
-    "startMs": 7439,
-    "endMs": 7807
+    "startMs": 7029,
+    "endMs": 7366
   },
   {
     "text": "dia",
-    "startMs": 7807,
-    "endMs": 7966
+    "startMs": 7366,
+    "endMs": 7619
   },
   {
     "text": "sudah",
-    "startMs": 7966,
-    "endMs": 8199
+    "startMs": 7619,
+    "endMs": 8041
   },
   {
     "text": "gugup",
-    "startMs": 8199,
-    "endMs": 8469
+    "startMs": 8041,
+    "endMs": 8462
   },
   {
-    "text": "duluan",
-    "startMs": 8469,
-    "endMs": 9045
+    "text": "duluan,",
+    "startMs": 8462,
+    "endMs": 8968
   },
   {
     "text": "sebelum",
-    "startMs": 9290,
-    "endMs": 9645
+    "startMs": 9133,
+    "endMs": 9603
   },
   {
     "text": "ujian",
-    "startMs": 9645,
-    "endMs": 9976
+    "startMs": 9603,
+    "endMs": 9939
   },
   {
-    "text": "betulan",
-    "startMs": 9976,
-    "endMs": 10564
+    "text": "betulan.",
+    "startMs": 9939,
+    "endMs": 10409
   },
   {
     "text": "Hemat",
-    "startMs": 11386,
-    "endMs": 11803
+    "startMs": 10762,
+    "endMs": 11182
   },
   {
-    "text": "gugup",
-    "startMs": 11802,
-    "endMs": 12402
+    "text": "gugup.",
+    "startMs": 11182,
+    "endMs": 11601
   }
 ]

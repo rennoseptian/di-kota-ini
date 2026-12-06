@@ -1,107 +1,107 @@
 [
   {
     "text": "Ada",
-    "startMs": 100,
-    "endMs": 394
+    "startMs": 50,
+    "endMs": 235
   },
   {
     "text": "yang",
-    "startMs": 394,
-    "endMs": 529
+    "startMs": 235,
+    "endMs": 481
   },
   {
     "text": "menulis",
-    "startMs": 529,
-    "endMs": 872
+    "startMs": 481,
+    "endMs": 912
   },
   {
     "text": "rumus",
-    "startMs": 872,
-    "endMs": 1215
+    "startMs": 912,
+    "endMs": 1219
   },
   {
     "text": "di",
-    "startMs": 1215,
-    "endMs": 1313
+    "startMs": 1219,
+    "endMs": 1342
   },
   {
-    "text": "lengan",
-    "startMs": 1313,
-    "endMs": 1791
+    "text": "lengan.",
+    "startMs": 1342,
+    "endMs": 1712
   },
   {
     "text": "Ada",
-    "startMs": 2611,
-    "endMs": 2954
+    "startMs": 2050,
+    "endMs": 2285
   },
   {
     "text": "yang",
-    "startMs": 2954,
-    "endMs": 3126
+    "startMs": 2285,
+    "endMs": 2599
   },
   {
     "text": "di",
-    "startMs": 3126,
-    "endMs": 3212
+    "startMs": 2599,
+    "endMs": 2756
   },
   {
-    "text": "paha",
-    "startMs": 3212,
-    "endMs": 3714
+    "text": "paha.",
+    "startMs": 2756,
+    "endMs": 3070
   },
   {
     "text": "Ada",
-    "startMs": 4535,
-    "endMs": 4854
+    "startMs": 3412,
+    "endMs": 3612
   },
   {
     "text": "yang",
-    "startMs": 4854,
-    "endMs": 5013
+    "startMs": 3612,
+    "endMs": 3878
   },
   {
     "text": "di",
-    "startMs": 5013,
-    "endMs": 5099
+    "startMs": 3878,
+    "endMs": 4011
   },
   {
     "text": "punggung",
-    "startMs": 5099,
-    "endMs": 5418
+    "startMs": 4011,
+    "endMs": 4543
   },
   {
-    "text": "teman",
-    "startMs": 5417,
-    "endMs": 5895
+    "text": "teman.",
+    "startMs": 4543,
+    "endMs": 4876
   },
   {
     "text": "Yang",
-    "startMs": 6716,
-    "endMs": 6937
+    "startMs": 5246,
+    "endMs": 5543
   },
   {
     "text": "terakhir",
-    "startMs": 6937,
-    "endMs": 7219
+    "startMs": 5543,
+    "endMs": 6136
   },
   {
-    "text": "itu",
-    "startMs": 7219,
-    "endMs": 7697
+    "text": "itu,",
+    "startMs": 6136,
+    "endMs": 6358
   },
   {
     "text": "kerja",
-    "startMs": 7966,
-    "endMs": 8321
+    "startMs": 6542,
+    "endMs": 6926
   },
   {
     "text": "sama",
-    "startMs": 8322,
-    "endMs": 8579
+    "startMs": 6926,
+    "endMs": 7233
   },
   {
-    "text": "tim",
-    "startMs": 8579,
-    "endMs": 8983
+    "text": "tim.",
+    "startMs": 7233,
+    "endMs": 7464
   }
 ]

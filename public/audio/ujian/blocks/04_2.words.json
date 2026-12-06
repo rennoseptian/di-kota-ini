@@ -1,67 +1,67 @@
 [
   {
     "text": "Alarm",
-    "startMs": 100,
-    "endMs": 492
+    "startMs": 50,
+    "endMs": 441
   },
   {
-    "text": "berbunyi",
-    "startMs": 492,
-    "endMs": 1154
+    "text": "berbunyi.",
+    "startMs": 441,
+    "endMs": 1067
   },
   {
     "text": "Satu",
-    "startMs": 1974,
-    "endMs": 2329
+    "startMs": 1558,
+    "endMs": 1848
   },
   {
     "text": "kelas",
-    "startMs": 2329,
-    "endMs": 2599
+    "startMs": 1848,
+    "endMs": 2211
   },
   {
-    "text": "menoleh",
-    "startMs": 2599,
-    "endMs": 3175
+    "text": "menoleh.",
+    "startMs": 2211,
+    "endMs": 2720
   },
   {
     "text": "Guru",
-    "startMs": 3996,
-    "endMs": 4351
+    "startMs": 3130,
+    "endMs": 3444
   },
   {
-    "text": "menoleh",
-    "startMs": 4351,
-    "endMs": 4964
+    "text": "menoleh.",
+    "startMs": 3444,
+    "endMs": 3994
   },
   {
     "text": "Ayam",
-    "startMs": 5785,
-    "endMs": 6116
+    "startMs": 4368,
+    "endMs": 4464
   },
   {
     "text": "di",
-    "startMs": 6116,
-    "endMs": 6190
+    "startMs": 4464,
+    "endMs": 4512
   },
   {
     "text": "halaman",
-    "startMs": 6189,
-    "endMs": 6483
+    "startMs": 4512,
+    "endMs": 4680
   },
   {
-    "text": "sekolah",
-    "startMs": 6483,
-    "endMs": 7071
+    "text": "sekolah,",
+    "startMs": 4680,
+    "endMs": 4848
   },
   {
     "text": "ikut",
-    "startMs": 7292,
-    "endMs": 7574
+    "startMs": 4827,
+    "endMs": 5162
   },
   {
-    "text": "menoleh",
-    "startMs": 7574,
-    "endMs": 8150
+    "text": "menoleh.",
+    "startMs": 5162,
+    "endMs": 5749
   }
 ]

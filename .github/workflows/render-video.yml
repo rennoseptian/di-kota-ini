@@ -24,11 +24,12 @@ on:
         required: true
         default: "3"
       vo_provider:
-        description: "Voiceover provider (auto uses ElevenLabs if ELEVENLABS_API_KEY secret exists)"
+        description: "Voiceover source (committed = use the VO already in the repo; auto/elevenlabs REGENERATE it and overwrite)"
         required: true
-        default: "auto"
+        default: "committed"
         type: choice
         options:
+          - committed
           - auto
           - elevenlabs
           - edge
@@ -36,15 +37,14 @@ on:
         description: "Remotion browser tab concurrency per shard"
         required: true
         default: "2"
-  push:
-    branches:
-      - main
-    paths:
-      - "src/**"
-      - "scripts/**"
-      - "public/audio/**"
-      - "package.json"
-      - ".github/workflows/render-video.yml"
+      start_frame:
+        description: "First frame to render (empty = 0). Part 1 = 0, Part 2 = see README/chat"
+        required: false
+        default: ""
+      end_frame:
+        description: "Last frame to render (empty = end of video)"
+        required: false
+        default: ""
 
 concurrency:
   group: render-${{ github.ref }}
@@ -57,6 +57,9 @@ jobs:
     outputs:
       composition: ${{ steps.meta.outputs.composition }}
       total_frames: ${{ steps.meta.outputs.total_frames }}
+      range_start: ${{ steps.meta.outputs.range_start }}
+      range_frames: ${{ steps.meta.outputs.range_frames }}
+      range_label: ${{ steps.meta.outputs.range_label }}
       props_json: ${{ steps.meta.outputs.props_json }}
       vo_provider_used: ${{ steps.vo.outputs.provider }}
     steps:
@@ -84,7 +87,7 @@ jobs:
           ELEVENLABS_NARATOR_VOICE_ID: ${{ vars.ELEVENLABS_NARATOR_VOICE_ID || secrets.ELEVENLABS_NARATOR_VOICE_ID }}
           ELEVENLABS_AMBATU_VOICE_ID: ${{ vars.ELEVENLABS_AMBATU_VOICE_ID || secrets.ELEVENLABS_AMBATU_VOICE_ID }}
         run: |
-          REQ_PROVIDER="${{ inputs.vo_provider || 'auto' }}"
+          REQ_PROVIDER="${{ inputs.vo_provider || 'committed' }}"
           if [ "$REQ_PROVIDER" = "elevenlabs" ] || { [ "$REQ_PROVIDER" = "auto" ] && [ -n "$ELEVENLABS_API_KEY" ]; }; then
             echo "provider=elevenlabs" >> "$GITHUB_OUTPUT"
             pip install -q numpy
@@ -124,6 +127,17 @@ jobs:
               bounces: Number(process.argv[3]),
             }));
           ' "$SAMPLES" "$SCALE" "$BOUNCES")
+          RANGE_START="${{ inputs.start_frame || '0' }}"
+          RANGE_END="${{ inputs.end_frame || '' }}"
+          if [ -z "$RANGE_END" ]; then RANGE_END=$((TOTAL_FRAMES-1)); fi
+          RANGE_FRAMES=$((RANGE_END-RANGE_START+1))
+          RANGE_LABEL=""
+          if [ "$RANGE_START" != "0" ] || [ "$RANGE_END" != "$((TOTAL_FRAMES-1))" ]; then
+            RANGE_LABEL="_f${RANGE_START}-${RANGE_END}"
+          fi
+          echo "range_start=$RANGE_START" >> "$GITHUB_OUTPUT"
+          echo "range_frames=$RANGE_FRAMES" >> "$GITHUB_OUTPUT"
+          echo "range_label=$RANGE_LABEL" >> "$GITHUB_OUTPUT"
           echo "composition=$COMP" >> "$GITHUB_OUTPUT"
           echo "total_frames=$TOTAL_FRAMES" >> "$GITHUB_OUTPUT"
           echo "props_json=$PROPS_JSON" >> "$GITHUB_OUTPUT"
@@ -141,10 +155,11 @@ jobs:
     name: Render Shard ${{ matrix.shard }}
     needs: prepare
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -172,17 +187,19 @@ jobs:
 
       - name: Render shard MP4
         run: |
-          TOTAL=${{ needs.prepare.outputs.total_frames }}
-          SHARDS=8
+          OFFSET=${{ needs.prepare.outputs.range_start }}
+          TOTAL=${{ needs.prepare.outputs.range_frames }}
+          SHARDS=20
           IDX=${{ matrix.shard }}
           RANGE=$(node -e '
             const total = Number(process.argv[1]);
             const shards = Number(process.argv[2]);
             const idx = Number(process.argv[3]);
+            const offset = Number(process.argv[4]);
             const start = Math.floor((idx * total) / shards);
             const end = Math.floor(((idx + 1) * total) / shards) - 1;
-            if (start <= end) console.log(`${start}-${end}`);
-          ' "$TOTAL" "$SHARDS" "$IDX")
+            if (start <= end) console.log(`${offset + start}-${offset + end}`);
+          ' "$TOTAL" "$SHARDS" "$IDX" "$OFFSET")
           mkdir -p out
           if [ -z "$RANGE" ]; then
             echo "Empty shard range, skipping"
@@ -223,8 +240,9 @@ jobs:
           done
           cat concat.txt
           COMP="${{ needs.prepare.outputs.composition }}"
-          ffmpeg -y -f concat -safe 0 -i concat.txt -c:v copy -c:a aac -b:a 192k -movflags +faststart "out/${COMP}.mp4"
-          ls -lh "out/${COMP}.mp4"
+          LABEL="${{ needs.prepare.outputs.range_label }}"
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c:v copy -c:a aac -b:a 192k -movflags +faststart "out/${COMP}${LABEL}.mp4"
+          ls -lh "out/${COMP}${LABEL}.mp4"
 
       - name: Upload final rendered video
         uses: actions/upload-artifact@v4

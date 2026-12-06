@@ -1,37 +1,37 @@
 [
   {
     "text": "Di",
-    "startMs": 100,
-    "endMs": 272
+    "startMs": 0,
+    "endMs": 193
   },
   {
-    "text": "Rongawi",
-    "startMs": 271,
-    "endMs": 908
+    "text": "Rongawi,",
+    "startMs": 193,
+    "endMs": 870
   },
   {
     "text": "dulu",
-    "startMs": 1166,
-    "endMs": 1411
+    "startMs": 1117,
+    "endMs": 1455
   },
   {
     "text": "ujian",
-    "startMs": 1411,
-    "endMs": 1717
+    "startMs": 1455,
+    "endMs": 1878
   },
   {
     "text": "masih",
-    "startMs": 1717,
-    "endMs": 1962
+    "startMs": 1878,
+    "endMs": 2301
   },
   {
     "text": "pakai",
-    "startMs": 1962,
-    "endMs": 2183
+    "startMs": 2301,
+    "endMs": 2723
   },
   {
-    "text": "kertas",
-    "startMs": 2183,
-    "endMs": 2771
+    "text": "kertas.",
+    "startMs": 2723,
+    "endMs": 3230
   }
 ]

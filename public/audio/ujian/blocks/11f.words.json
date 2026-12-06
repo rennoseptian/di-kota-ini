@@ -1,47 +1,47 @@
 [
   {
     "text": "Aku",
-    "startMs": 100,
-    "endMs": 478
+    "startMs": 0,
+    "endMs": 351
   },
   {
-    "text": "belajar",
-    "startMs": 478,
-    "endMs": 1207
+    "text": "belajar.",
+    "startMs": 351,
+    "endMs": 1171
   },
   {
     "text": "Orang-orang",
-    "startMs": 2082,
-    "endMs": 2616
+    "startMs": 1730,
+    "endMs": 2315
   },
   {
     "text": "di",
-    "startMs": 2616,
-    "endMs": 2694
+    "startMs": 2315,
+    "endMs": 2432
   },
   {
     "text": "kota",
-    "startMs": 2694,
-    "endMs": 2889
+    "startMs": 2432,
+    "endMs": 2666
   },
   {
-    "text": "ini",
-    "startMs": 2890,
-    "endMs": 3372
+    "text": "ini,",
+    "startMs": 2666,
+    "endMs": 2842
   },
   {
     "text": "tidak",
-    "startMs": 3645,
-    "endMs": 3931
+    "startMs": 2842,
+    "endMs": 3330
   },
   {
     "text": "punya",
-    "startMs": 3931,
-    "endMs": 4152
+    "startMs": 3330,
+    "endMs": 3817
   },
   {
-    "text": "bakat",
-    "startMs": 4153,
-    "endMs": 4687
+    "text": "bakat.",
+    "startMs": 3817,
+    "endMs": 4305
   }
 ]

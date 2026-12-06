@@ -1,57 +1,57 @@
 [
   {
     "text": "Kecuali",
-    "startMs": 100,
-    "endMs": 602
+    "startMs": 50,
+    "endMs": 550
   },
   {
-    "text": "Rusdi",
-    "startMs": 602,
-    "endMs": 1178
+    "text": "Rusdi.",
+    "startMs": 550,
+    "endMs": 907
   },
   {
     "text": "Alarm",
-    "startMs": 1998,
-    "endMs": 2329
+    "startMs": 1457,
+    "endMs": 1949
   },
   {
-    "text": "Rusdi",
-    "startMs": 2329,
-    "endMs": 2880
+    "text": "Rusdi,",
+    "startMs": 1949,
+    "endMs": 2441
   },
   {
     "text": "masih",
-    "startMs": 3126,
-    "endMs": 3469
+    "startMs": 2606,
+    "endMs": 2968
   },
   {
-    "text": "berbunyi",
-    "startMs": 3469,
-    "endMs": 4094
+    "text": "berbunyi.",
+    "startMs": 2968,
+    "endMs": 3547
   },
   {
-    "text": "Katanya",
-    "startMs": 4915,
-    "endMs": 5589
+    "text": "Katanya,",
+    "startMs": 4049,
+    "endMs": 5637
   },
   {
     "text": "cuma",
-    "startMs": 5846,
-    "endMs": 6116
+    "startMs": 5804,
+    "endMs": 5917
   },
   {
     "text": "mau",
-    "startMs": 6116,
-    "endMs": 6300
+    "startMs": 5917,
+    "endMs": 6002
   },
   {
     "text": "melihat",
-    "startMs": 6300,
-    "endMs": 6631
+    "startMs": 6002,
+    "endMs": 6200
   },
   {
-    "text": "jam",
-    "startMs": 6630,
-    "endMs": 7071
+    "text": "jam.",
+    "startMs": 6200,
+    "endMs": 6284
   }
 ]

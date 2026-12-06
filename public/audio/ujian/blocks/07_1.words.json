@@ -1,47 +1,47 @@
 [
   {
     "text": "Satu",
-    "startMs": 100,
-    "endMs": 406
+    "startMs": 0,
+    "endMs": 325
   },
   {
     "text": "kelas",
-    "startMs": 406,
-    "endMs": 627
+    "startMs": 325,
+    "endMs": 732
   },
   {
-    "text": "yakin",
-    "startMs": 626,
-    "endMs": 1128
+    "text": "yakin,",
+    "startMs": 732,
+    "endMs": 1138
   },
   {
     "text": "dia",
-    "startMs": 1399,
-    "endMs": 1607
+    "startMs": 1497,
+    "endMs": 1744
   },
   {
     "text": "punya",
-    "startMs": 1607,
-    "endMs": 1828
+    "startMs": 1744,
+    "endMs": 2157
   },
   {
     "text": "aplikasi",
-    "startMs": 1827,
-    "endMs": 2244
+    "startMs": 2157,
+    "endMs": 2817
   },
   {
-    "text": "rahasia",
-    "startMs": 2244,
-    "endMs": 2881
+    "text": "rahasia.",
+    "startMs": 2817,
+    "endMs": 3395
   },
   {
     "text": "Penangkal",
-    "startMs": 3702,
-    "endMs": 4217
+    "startMs": 3860,
+    "endMs": 4628
   },
   {
-    "text": "Eksambro",
-    "startMs": 4217,
-    "endMs": 4916
+    "text": "Eksambro.",
+    "startMs": 4628,
+    "endMs": 5311
   }
 ]

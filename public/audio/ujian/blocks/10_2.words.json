@@ -1,47 +1,47 @@
 [
   {
     "text": "Tidak",
-    "startMs": 100,
-    "endMs": 345
+    "startMs": 50,
+    "endMs": 486
   },
   {
     "text": "ada",
-    "startMs": 345,
-    "endMs": 492
+    "startMs": 486,
+    "endMs": 748
   },
   {
     "text": "apa",
-    "startMs": 492,
-    "endMs": 688
+    "startMs": 748,
+    "endMs": 1009
   },
   {
-    "text": "pun",
-    "startMs": 688,
-    "endMs": 1031
+    "text": "pun,",
+    "startMs": 1009,
+    "endMs": 1271
   },
   {
     "text": "yang",
-    "startMs": 1337,
-    "endMs": 1521
+    "startMs": 1519,
+    "endMs": 1826
   },
   {
     "text": "bisa",
-    "startMs": 1521,
-    "endMs": 1717
+    "startMs": 1826,
+    "endMs": 2133
   },
   {
     "text": "dipakai",
-    "startMs": 1717,
-    "endMs": 2134
+    "startMs": 2133,
+    "endMs": 2670
   },
   {
     "text": "untuk",
-    "startMs": 2134,
-    "endMs": 2367
+    "startMs": 2670,
+    "endMs": 3053
   },
   {
-    "text": "menyontek",
-    "startMs": 2367,
-    "endMs": 2918
+    "text": "menyontek.",
+    "startMs": 3053,
+    "endMs": 3743
   }
 ]

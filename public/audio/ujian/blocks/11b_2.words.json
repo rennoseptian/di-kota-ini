@@ -1,37 +1,37 @@
 [
   {
     "text": "Aku",
-    "startMs": 100,
-    "endMs": 333
+    "startMs": 50,
+    "endMs": 259
   },
   {
-    "text": "bertanya",
-    "startMs": 332,
-    "endMs": 994
+    "text": "bertanya,",
+    "startMs": 259,
+    "endMs": 816
   },
   {
     "text": "kenapa",
-    "startMs": 1264,
-    "endMs": 1595
+    "startMs": 1238,
+    "endMs": 1585
   },
   {
     "text": "dia",
-    "startMs": 1595,
-    "endMs": 1754
+    "startMs": 1585,
+    "endMs": 1758
   },
   {
     "text": "tidak",
-    "startMs": 1754,
-    "endMs": 1987
+    "startMs": 1758,
+    "endMs": 2048
   },
   {
     "text": "pernah",
-    "startMs": 1987,
-    "endMs": 2208
+    "startMs": 2048,
+    "endMs": 2395
   },
   {
-    "text": "bilang",
-    "startMs": 2207,
-    "endMs": 2709
+    "text": "bilang.",
+    "startMs": 2395,
+    "endMs": 2742
   }
 ]

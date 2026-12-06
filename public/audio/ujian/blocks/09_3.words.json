@@ -1,57 +1,57 @@
 [
   {
     "text": "Dan",
-    "startMs": 100,
-    "endMs": 382
+    "startMs": 50,
+    "endMs": 326
   },
   {
     "text": "ada",
-    "startMs": 382,
+    "startMs": 326,
     "endMs": 603
   },
   {
     "text": "tombol",
-    "startMs": 602,
-    "endMs": 908
+    "startMs": 603,
+    "endMs": 1156
   },
   {
-    "text": "foto",
-    "startMs": 909,
-    "endMs": 1436
+    "text": "foto.",
+    "startMs": 1156,
+    "endMs": 1524
   },
   {
     "text": "Satu",
-    "startMs": 2255,
-    "endMs": 2586
+    "startMs": 1901,
+    "endMs": 2226
   },
   {
     "text": "halaman",
-    "startMs": 2586,
-    "endMs": 2905
+    "startMs": 2226,
+    "endMs": 2794
   },
   {
-    "text": "soal",
-    "startMs": 2905,
-    "endMs": 3444
+    "text": "soal,",
+    "startMs": 2794,
+    "endMs": 3119
   },
   {
-    "text": "difoto",
-    "startMs": 3665,
-    "endMs": 4351
+    "text": "difoto,",
+    "startMs": 3300,
+    "endMs": 3972
   },
   {
     "text": "langsung",
-    "startMs": 4608,
-    "endMs": 4988
+    "startMs": 4182,
+    "endMs": 4824
   },
   {
     "text": "jadi",
-    "startMs": 4988,
-    "endMs": 5209
+    "startMs": 4824,
+    "endMs": 5144
   },
   {
-    "text": "latihan",
-    "startMs": 5209,
-    "endMs": 5822
+    "text": "latihan.",
+    "startMs": 5144,
+    "endMs": 5706
   }
 ]

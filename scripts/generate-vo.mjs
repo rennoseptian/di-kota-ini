@@ -12,7 +12,10 @@
  *   `src/DiRongawiUjian/timelineData.generated.json`.
  *
  * Usage:
- *   node scripts/generate-vo.mjs [--force] [--only=11c,11f] [--provider=elevenlabs|edge]
+ *   node scripts/generate-vo.mjs [--force] [--only=11c,11f] [--provider=elevenlabs|edge|prerecorded]
+ *
+ *   --provider=prerecorded  skips TTS: uses the existing blocks/*.mp3 + *.words.json
+ *   (made by scripts/split-paragraph-vo.py from your own per-paragraph VO files) and only stitches.
  */
 
 import { execFileSync } from "node:child_process";
@@ -195,7 +198,7 @@ async function main() {
       if (onlySet && !onlySet.has(block.id)) continue;
       await generateElevenLabsBlock(block, script.voiceSettings[block.speaker]);
     }
-  } else {
+  } else if (provider !== "prerecorded") {
     const py = findPythonWithEdgeTts();
     const pyArgs = [path.join(ROOT, "scripts/generate-vo-edge.py"), "--script", SCRIPT_PATH, "--out", BLOCKS_DIR];
     if (onlyArg) pyArgs.push("--only", onlyArg);

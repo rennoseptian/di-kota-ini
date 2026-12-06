@@ -1,37 +1,37 @@
 [
   {
     "text": "Di",
-    "startMs": 101,
-    "endMs": 296
+    "startMs": 0,
+    "endMs": 180
   },
   {
-    "text": "Rongawi",
-    "startMs": 296,
-    "endMs": 986
+    "text": "Rongawi,",
+    "startMs": 180,
+    "endMs": 810
   },
   {
     "text": "semua",
-    "startMs": 1247,
-    "endMs": 1586
+    "startMs": 1170,
+    "endMs": 1518
   },
   {
     "text": "orang",
-    "startMs": 1585,
-    "endMs": 1793
+    "startMs": 1518,
+    "endMs": 1866
   },
   {
-    "text": "menyontek",
-    "startMs": 1794,
-    "endMs": 2419
+    "text": "menyontek.",
+    "startMs": 1866,
+    "endMs": 2492
   },
   {
     "text": "Kecuali",
-    "startMs": 3292,
-    "endMs": 3774
+    "startMs": 3084,
+    "endMs": 3705
   },
   {
-    "text": "aku",
-    "startMs": 3774,
-    "endMs": 4308
+    "text": "aku.",
+    "startMs": 3705,
+    "endMs": 3971
   }
 ]

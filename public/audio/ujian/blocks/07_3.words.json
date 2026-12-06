@@ -1,27 +1,27 @@
 [
   {
     "text": "Teori",
-    "startMs": 100,
-    "endMs": 382
+    "startMs": 50,
+    "endMs": 357
   },
   {
-    "text": "terakhir",
-    "startMs": 381,
-    "endMs": 969
+    "text": "terakhir,",
+    "startMs": 357,
+    "endMs": 849
   },
   {
     "text": "ditolak",
-    "startMs": 1215,
-    "endMs": 1607
+    "startMs": 1130,
+    "endMs": 1685
   },
   {
     "text": "oleh",
-    "startMs": 1607,
-    "endMs": 1791
+    "startMs": 1685,
+    "endMs": 2002
   },
   {
-    "text": "mayoritas",
-    "startMs": 1791,
-    "endMs": 2563
+    "text": "mayoritas.",
+    "startMs": 2002,
+    "endMs": 2716
   }
 ]

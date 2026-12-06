@@ -1,17 +1,17 @@
 [
   {
     "text": "Ambatu",
-    "startMs": 100,
-    "endMs": 492
+    "startMs": 50,
+    "endMs": 458
   },
   {
-    "text": "menjawab",
-    "startMs": 492,
-    "endMs": 1129
+    "text": "menjawab,",
+    "startMs": 458,
+    "endMs": 1001
   },
   {
-    "text": "pelan",
-    "startMs": 1325,
-    "endMs": 1827
+    "text": "pelan.",
+    "startMs": 1582,
+    "endMs": 1942
   }
 ]

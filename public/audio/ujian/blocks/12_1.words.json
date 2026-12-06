@@ -1,52 +1,52 @@
 [
   {
-    "text": "Ternyata",
-    "startMs": 100,
-    "endMs": 799
+    "text": "Ternyata,",
+    "startMs": 0,
+    "endMs": 770
   },
   {
     "text": "penangkal",
-    "startMs": 1080,
-    "endMs": 1448
+    "startMs": 1099,
+    "endMs": 1780
   },
   {
-    "text": "Eksambro",
-    "startMs": 1448,
-    "endMs": 2122
+    "text": "Eksambro,",
+    "startMs": 1780,
+    "endMs": 2386
   },
   {
     "text": "memang",
-    "startMs": 2342,
-    "endMs": 2685
+    "startMs": 2531,
+    "endMs": 3083
   },
   {
-    "text": "ada",
-    "startMs": 2685,
-    "endMs": 3175
+    "text": "ada.",
+    "startMs": 3083,
+    "endMs": 3359
   },
   {
     "text": "Hanya",
-    "startMs": 3996,
-    "endMs": 4278
+    "startMs": 3837,
+    "endMs": 4323
   },
   {
-    "text": "saja",
-    "startMs": 4277,
-    "endMs": 4853
+    "text": "saja,",
+    "startMs": 4323,
+    "endMs": 4711
   },
   {
     "text": "namanya",
-    "startMs": 5123,
-    "endMs": 5540
+    "startMs": 4855,
+    "endMs": 5289
   },
   {
     "text": "bukan",
-    "startMs": 5540,
-    "endMs": 5761
+    "startMs": 5289,
+    "endMs": 5598
   },
   {
-    "text": "menyontek",
-    "startMs": 5760,
-    "endMs": 6373
+    "text": "menyontek.",
+    "startMs": 5598,
+    "endMs": 6155
   }
 ]

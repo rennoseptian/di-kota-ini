@@ -1,102 +1,102 @@
 [
   {
     "text": "Lalu",
-    "startMs": 100,
-    "endMs": 406
+    "startMs": 0,
+    "endMs": 316
   },
   {
     "text": "sekolah",
-    "startMs": 406,
-    "endMs": 810
+    "startMs": 316,
+    "endMs": 870
   },
   {
     "text": "memasang",
-    "startMs": 811,
-    "endMs": 1215
+    "startMs": 870,
+    "endMs": 1502
   },
   {
-    "text": "Eksambro",
-    "startMs": 1215,
-    "endMs": 1901
+    "text": "Eksambro.",
+    "startMs": 1502,
+    "endMs": 2135
   },
   {
     "text": "Ujian",
-    "startMs": 2721,
-    "endMs": 3113
+    "startMs": 2606,
+    "endMs": 2979
   },
   {
     "text": "dikerjakan",
-    "startMs": 3113,
-    "endMs": 3689
+    "startMs": 2979,
+    "endMs": 3725
   },
   {
     "text": "lewat",
-    "startMs": 3689,
-    "endMs": 3934
+    "startMs": 3725,
+    "endMs": 4098
   },
   {
-    "text": "ponsel",
-    "startMs": 3934,
-    "endMs": 4559
+    "text": "ponsel.",
+    "startMs": 4098,
+    "endMs": 4545
   },
   {
     "text": "Layar",
-    "startMs": 5381,
-    "endMs": 5810
+    "startMs": 4937,
+    "endMs": 5410
   },
   {
-    "text": "dikunci",
-    "startMs": 5810,
-    "endMs": 6533
+    "text": "dikunci.",
+    "startMs": 5410,
+    "endMs": 6073
   },
   {
     "text": "Kalau",
-    "startMs": 7353,
-    "endMs": 7586
+    "startMs": 6489,
+    "endMs": 6827
   },
   {
     "text": "keluar",
-    "startMs": 7586,
-    "endMs": 7868
+    "startMs": 6827,
+    "endMs": 7232
   },
   {
     "text": "dari",
-    "startMs": 7868,
-    "endMs": 8040
+    "startMs": 7232,
+    "endMs": 7503
   },
   {
-    "text": "aplikasi",
-    "startMs": 8040,
-    "endMs": 8775
+    "text": "aplikasi,",
+    "startMs": 7503,
+    "endMs": 8043
   },
   {
     "text": "alarm",
-    "startMs": 9069,
-    "endMs": 9400
+    "startMs": 8310,
+    "endMs": 8976
   },
   {
     "text": "akan",
-    "startMs": 9400,
-    "endMs": 9608
+    "startMs": 8976,
+    "endMs": 9508
   },
   {
-    "text": "berbunyi",
-    "startMs": 9608,
-    "endMs": 10196
+    "text": "berbunyi.",
+    "startMs": 9508,
+    "endMs": 10573
   },
   {
-    "text": "Keras",
-    "startMs": 11018,
-    "endMs": 11717
+    "text": "Keras.",
+    "startMs": 10872,
+    "endMs": 10991
   },
   {
     "text": "Sangat",
-    "startMs": 12538,
-    "endMs": 12979
+    "startMs": 10872,
+    "endMs": 11541
   },
   {
-    "text": "keras",
-    "startMs": 12979,
-    "endMs": 13518
+    "text": "keras.",
+    "startMs": 11541,
+    "endMs": 12098
   }
 ]

@@ -1,77 +1,77 @@
 [
   {
     "text": "Aku",
-    "startMs": 100,
-    "endMs": 419
+    "startMs": 0,
+    "endMs": 242
   },
   {
     "text": "ingin",
-    "startMs": 419,
-    "endMs": 652
+    "startMs": 242,
+    "endMs": 645
   },
   {
-    "text": "membantah",
-    "startMs": 651,
-    "endMs": 1337
+    "text": "membantah.",
+    "startMs": 645,
+    "endMs": 1370
   },
   {
     "text": "Tapi",
-    "startMs": 2158,
-    "endMs": 2501
+    "startMs": 1890,
+    "endMs": 2336
   },
   {
     "text": "dia",
-    "startMs": 2501,
-    "endMs": 2685
+    "startMs": 2336,
+    "endMs": 2671
   },
   {
-    "text": "benar",
-    "startMs": 2685,
-    "endMs": 3175
+    "text": "benar.",
+    "startMs": 2671,
+    "endMs": 3230
   },
   {
     "text": "Selama",
-    "startMs": 3996,
-    "endMs": 4327
+    "startMs": 3798,
+    "endMs": 4385
   },
   {
-    "text": "ini",
-    "startMs": 4326,
-    "endMs": 4779
+    "text": "ini,",
+    "startMs": 4385,
+    "endMs": 4678
   },
   {
     "text": "tidak",
-    "startMs": 5050,
-    "endMs": 5283
+    "startMs": 4842,
+    "endMs": 5136
   },
   {
     "text": "ada",
-    "startMs": 5282,
-    "endMs": 5454
+    "startMs": 5136,
+    "endMs": 5312
   },
   {
     "text": "yang",
-    "startMs": 5454,
-    "endMs": 5589
+    "startMs": 5312,
+    "endMs": 5547
   },
   {
-    "text": "bertanya",
-    "startMs": 5589,
-    "endMs": 6177
+    "text": "bertanya.",
+    "startMs": 5547,
+    "endMs": 6017
   },
   {
     "text": "Kami",
-    "startMs": 6998,
-    "endMs": 7329
+    "startMs": 6505,
+    "endMs": 6825
   },
   {
     "text": "cuma",
-    "startMs": 7329,
-    "endMs": 7574
+    "startMs": 6825,
+    "endMs": 7145
   },
   {
-    "text": "menuduh",
-    "startMs": 7574,
-    "endMs": 8162
+    "text": "menuduh.",
+    "startMs": 7145,
+    "endMs": 7705
   }
 ]
