@@ -476,16 +476,10 @@ export function getWhiteboardMaterial(mode: "normal" | "avg90" | "avg41" | "exam
     ctx.fillStyle = "#1d7a46";
     ctx.font = "bold 40px sans-serif";
     ctx.fillText("RATA-RATA KELAS: 90", 256, 160);
-    ctx.font = "bold 18px sans-serif";
-    ctx.fillStyle = "#555";
-    ctx.fillText("(Lulus 100% — Aneh)", 256, 198);
   } else if (mode === "avg41") {
     ctx.fillStyle = "#c02929";
     ctx.font = "bold 40px sans-serif";
     ctx.fillText("RATA-RATA KELAS: 41", 256, 160);
-    ctx.font = "bold 18px sans-serif";
-    ctx.fillStyle = "#c02929";
-    ctx.fillText("HP TERKUNCI EXAMBRO", 256, 198);
   } else if (mode === "exambro") {
     ctx.fillStyle = "#c02929";
     ctx.font = "bold 28px sans-serif";
@@ -766,4 +760,35 @@ export function getCrosswordMaterial(): THREE.MeshStandardMaterial {
 export function clearTextureCache() {
   textureCache.forEach((t) => t.dispose());
   textureCache.clear();
+}
+
+
+/** Blue-ink handwritten formulas on transparent paper: used for arm / thigh / back cheat notes. */
+export function getFormulaMaterial(): THREE.MeshStandardMaterial {
+  const key = "formula_scribble";
+  if (materialCache.has(key)) return materialCache.get(key)!;
+  const [canvas, ctx] = makeCanvas(256, 256);
+  ctx.clearRect(0, 0, 256, 256);
+  ctx.fillStyle = "#1c3fa8";
+  ctx.font = "italic bold 34px 'Comic Sans MS', 'Segoe Print', cursive";
+  const lines = ["a² + b² = c²", "x = -b ± √D", "6 × 7 = 42", "v = s / t", "F = m · a"];
+  lines.forEach((l, i) => {
+    ctx.save();
+    ctx.translate(14 + (i % 2) * 8, 44 + i * 46);
+    ctx.rotate(((i % 3) - 1) * 0.05);
+    ctx.fillText(l, 0, 0);
+    ctx.restore();
+  });
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  const mat = new THREE.MeshStandardMaterial({
+    map: tex,
+    transparent: true,
+    roughness: 0.8,
+    depthWrite: false,
+    polygonOffset: true,
+    polygonOffsetFactor: -2,
+  });
+  materialCache.set(key, mat);
+  return mat;
 }

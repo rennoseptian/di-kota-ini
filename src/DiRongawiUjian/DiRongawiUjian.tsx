@@ -23,6 +23,8 @@ export type DiRongawiUjianProps = {
   pathtraceScale: number;
   /** Bounce count for path tracing */
   bounces: number;
+  /** Dev only: force the camera (used by scripts/test-stills.mjs). */
+  debugCamera?: { pos: [number, number, number]; target: [number, number, number] };
 };
 
 const timeline = timelineRaw as {
@@ -74,6 +76,7 @@ export const DiRongawiUjian: React.FC<DiRongawiUjianProps> = ({
   pathtraceSamples,
   pathtraceScale,
   bounces,
+  debugCamera,
 }) => {
   const frame = useCurrentFrame();
   const { width, height, fps } = useVideoConfig();
@@ -147,7 +150,7 @@ export const DiRongawiUjian: React.FC<DiRongawiUjianProps> = ({
             pathtraceScale={pathtraceScale}
             bounces={bounces}
           />
-          <UjianSceneDirector block={activeBlock} fps={fps} words={words} />
+          <UjianSceneDirector block={activeBlock} fps={fps} words={words} debugCamera={debugCamera} />
         </ThreeCanvas>
       </AbsoluteFill>
 

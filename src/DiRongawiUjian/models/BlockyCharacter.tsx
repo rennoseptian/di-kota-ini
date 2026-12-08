@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
 import * as THREE from "three";
-import { MATS } from "../materials/proceduralMaterials";
+import { getFormulaMaterial, MATS } from "../materials/proceduralMaterials";
 
 export type CharacterId =
   | "rusdi"
@@ -10,7 +10,10 @@ export type CharacterId =
   | "teacher"
   | "paksuki"
   | "student_a"
-  | "student_b";
+  | "student_b"
+  | "extra_g1"
+  | "extra_b1"
+  | "extra_g2";
 
 export type CharacterExpression =
   | "neutral"
@@ -59,6 +62,8 @@ export type CharacterAnim = {
   armL?: [number, number, number];
   armR?: [number, number, number];
   blink?: boolean;
+  /** Idle gesture amount 0..1 (looking around, scratching head, leaning). Default 1. */
+  gesture?: number;
 };
 
 export type BlockyCharacterProps = {
@@ -78,6 +83,8 @@ export type BlockyCharacterProps = {
   showCrossword?: boolean;
   crosswordMaterial?: THREE.MeshStandardMaterial;
   showArmFormula?: boolean;
+  showThighFormula?: boolean;
+  showBackFormula?: boolean;
   scale?: number;
 };
 
@@ -87,7 +94,26 @@ type CharacterConfig = {
   shirt: string;
   pants: string;
   tie?: string;
-  hairStyle: "spiky" | "parted" | "quiff" | "bun" | "peci";
+  hairStyle:
+    | "spiky"
+    | "parted"
+    | "quiff"
+    | "bun"
+    | "peci"
+    | "long"
+    | "ponytail"
+    | "bob"
+    | "hijab"
+    | "buzz"
+    | "curly";
+  /** Navy school skirt colour (female students). White socks are drawn instead of trousers. */
+  skirt?: string;
+  hijabColor?: string;
+  eyeStyle?: "dot" | "wide" | "narrow" | "round";
+  brow?: "none" | "thin" | "thick";
+  lashes?: boolean;
+  blush?: boolean;
+  nose?: boolean;
   glasses?: boolean;
   batikPattern?: boolean;
   heightScale: number;
@@ -101,6 +127,9 @@ const CHARACTER_CONFIGS: Record<CharacterId, CharacterConfig> = {
     pants: "#1f2a44",
     tie: "#b82525",
     hairStyle: "spiky",
+    eyeStyle: "narrow",
+    brow: "thick",
+    nose: true,
     heightScale: 0.96,
   },
   fuad: {
@@ -109,7 +138,10 @@ const CHARACTER_CONFIGS: Record<CharacterId, CharacterConfig> = {
     shirt: "#ece8df",
     pants: "#1f2a44",
     tie: "#b82525",
-    hairStyle: "parted",
+    hairStyle: "curly",
+    eyeStyle: "round",
+    brow: "thin",
+    glasses: true,
     heightScale: 0.98,
   },
   ambatu: {
@@ -119,6 +151,9 @@ const CHARACTER_CONFIGS: Record<CharacterId, CharacterConfig> = {
     pants: "#1d2538",
     tie: "#8f1d1d",
     hairStyle: "quiff",
+    eyeStyle: "narrow",
+    brow: "thick",
+    nose: true,
     heightScale: 1.05,
   },
   narrator: {
@@ -128,6 +163,9 @@ const CHARACTER_CONFIGS: Record<CharacterId, CharacterConfig> = {
     pants: "#1f2a44",
     tie: "#b82525",
     hairStyle: "parted",
+    eyeStyle: "dot",
+    brow: "thin",
+    nose: true,
     heightScale: 0.97,
   },
   teacher: {
@@ -149,23 +187,76 @@ const CHARACTER_CONFIGS: Record<CharacterId, CharacterConfig> = {
     glasses: true,
     heightScale: 1.05,
   },
+  // Sari: hijab, big eyes
   student_a: {
-    skin: "#c48458",
-    hair: "#24211f",
+    skin: "#d9a67c",
+    hair: "#2b2320",
     shirt: "#ece8df",
     pants: "#1f2a44",
+    skirt: "#1f2a44",
     tie: "#b82525",
-    hairStyle: "parted",
-    heightScale: 0.95,
+    hairStyle: "hijab",
+    hijabColor: "#f3efe4",
+    eyeStyle: "wide",
+    brow: "thin",
+    lashes: true,
+    blush: true,
+    heightScale: 0.92,
   },
+  // Dewi: ponytail, round eyes
   student_b: {
-    skin: "#d69e74",
-    hair: "#2d2520",
+    skin: "#c98f63",
+    hair: "#1d1917",
+    shirt: "#ece8df",
+    pants: "#1f2a44",
+    skirt: "#1f2a44",
+    tie: "#b82525",
+    hairStyle: "ponytail",
+    eyeStyle: "round",
+    brow: "thin",
+    lashes: true,
+    blush: true,
+    heightScale: 0.93,
+  },
+  extra_g1: {
+    skin: "#e0b48a",
+    hair: "#3a2a20",
+    shirt: "#ece8df",
+    pants: "#1f2a44",
+    skirt: "#1f2a44",
+    tie: "#b82525",
+    hairStyle: "bob",
+    eyeStyle: "wide",
+    brow: "none",
+    lashes: true,
+    blush: true,
+    heightScale: 0.92,
+  },
+  extra_b1: {
+    skin: "#a9714a",
+    hair: "#151312",
     shirt: "#ece8df",
     pants: "#1f2a44",
     tie: "#b82525",
-    hairStyle: "spiky",
-    heightScale: 0.96,
+    hairStyle: "buzz",
+    eyeStyle: "dot",
+    brow: "thick",
+    nose: true,
+    heightScale: 1.0,
+  },
+  extra_g2: {
+    skin: "#d2a077",
+    hair: "#241d1a",
+    shirt: "#ece8df",
+    pants: "#1f2a44",
+    skirt: "#1f2a44",
+    tie: "#b82525",
+    hairStyle: "hijab",
+    hijabColor: "#e8f0ee",
+    eyeStyle: "narrow",
+    brow: "thin",
+    lashes: true,
+    heightScale: 0.93,
   },
 };
 
@@ -185,6 +276,8 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   showCrossword = false,
   crosswordMaterial,
   showArmFormula = false,
+  showThighFormula = false,
+  showBackFormula = false,
   scale = 1,
 }) => {
   const cfg = CHARACTER_CONFIGS[character];
@@ -202,6 +295,12 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
       gold: MATS.fabric("#d2ae57", "batik_gold", 0.12),
       peci: MATS.fabric("#1c1b1d", "peci", 0.2),
       glasses: MATS.paintedMetal("#1e1e22", "glasses"),
+      hijab: MATS.fabric(cfg.hijabColor ?? "#f1ece0", `hijab_${character}`, 0.22),
+      skirt: MATS.fabric(cfg.skirt ?? "#1f2a44", `skirt_${character}`, 0.2),
+      sock: MATS.fabric("#efece6", "sock", 0.2),
+      blush: MATS.fabric("#d98782", "blush", 0.5),
+      formula: getFormulaMaterial(),
+      sclera: MATS.fabric("#f4f1ea", "sclera", 0.3),
       pillow: MATS.fabric("#e6dfd3", "pillow", 0.22),
       ink: MATS.hair("#1f3a8a", "ink"),
       basketball: MATS.basketball(),
@@ -209,7 +308,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   }, [cfg, character]);
 
   const isSitting = pose === "sitting" || pose === "holding_phone" || pose === "pillow_cover" || pose === "writing_arm";
-  const bodyLift = isSitting ? -0.22 : 0;
+  const bodyLift = isSitting ? -0.17 : 0;
 
   // Arm rotations based on pose
   let leftArmRot: [number, number, number] = [0.06, 0, 0.08];
@@ -249,37 +348,84 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   const talk = A.talk ?? 0;
   const shake = A.shake ?? 0;
   const typeAmt = A.type ?? 0;
-  const breath = idle ? Math.sin(TAU * 0.28 * T + S * 3.1) : 0;
+  const mix = (a: number, b: number, k: number) => a + (b - a) * k;
+  const sm = (x: number) => {
+    const c = Math.max(0, Math.min(1, x));
+    return c * c * (3 - 2 * c);
+  };
+  // smooth, non-repeating wobble (sum of slow incommensurate sines), -1..1
+  const wob = (f: number, ph: number) =>
+    (Math.sin(TAU * f * T + ph + S) + 0.6 * Math.sin(TAU * f * 1.73 * T + ph * 2.1 + S * 1.3)) / 1.6;
+
+  const breath = idle ? Math.sin(TAU * 0.27 * T + S * 3.1) : 0;
   const swing = Math.sin(TAU * (A.walkSpeed ?? 1.8) * T) * 0.62 * walk;
   const walkBob = Math.abs(swing) * 0.05;
   const shakeX = shake * 0.012 * Math.sin(T * 61 + S * 5);
   const shakeZ = shake * 0.008 * Math.cos(T * 53 + S * 3);
+
+  // Idle gesture scheduler: every few seconds each character does something different.
+  const gAmt = (A.gesture ?? 1) * (idle ? 1 : 0);
+  const slotLen = 4.6 + (Math.floor(S * 10) % 5) * 0.8;
+  const gt = T + S * 2.1;
+  const slot = Math.floor(gt / slotLen);
+  const gp = (gt % slotLen) / slotLen;
+  const hh = Math.sin(slot * 127.1 + S * 311.7) * 43758.5453;
+  const g = Math.floor((hh - Math.floor(hh)) * 7);
+  const gEnv = Math.sin(Math.PI * sm((gp - 0.12) / 0.55));
+  const side = (slot + Math.floor(S * 3)) % 2 === 0 ? 1 : -1;
+  const gLook = g === 1 ? gEnv * 0.6 * side * gAmt : g === 5 ? gEnv * 0.35 * -side * gAmt : 0;
+  const gScratch = g === 2 && pose === "sitting" ? gEnv * gAmt : 0;
+  const gLeanBack = g === 3 ? gEnv * 0.1 * gAmt : 0;
+  const gDown = g === 4 ? gEnv * 0.22 * gAmt : g === 6 ? gEnv * -0.12 * gAmt : 0;
+  const gTilt = g === 5 || g === 1 ? gEnv * 0.1 * side * gAmt : 0;
+
   const dYaw =
-    (idle ? 0.07 * Math.sin(TAU * 0.11 * T + S * 2.3) : 0) + shake * 0.05 * Math.sin(T * 47 + S);
+    (idle ? 0.1 * wob(0.09, 1) : 0) + gLook + shake * 0.05 * Math.sin(T * 47 + S);
   const dPitch =
-    (idle ? 0.025 * Math.sin(TAU * 0.17 * T + S) : 0) + talk * 0.03 * Math.sin(TAU * 2.1 * T);
+    (idle ? 0.03 * wob(0.13, 2) : 0) + gDown + talk * 0.035 * Math.sin(TAU * 2.1 * T);
+  const headRollFinal = (A.headRoll ?? 0) + gTilt + (idle ? 0.025 * wob(0.07, 3) : 0);
+  const leanFinal = (A.lean ?? 0) - gLeanBack + (idle ? 0.012 * breath : 0);
+
+  const shakeAmt = shake;
+  void shakeAmt;
   const blinkPhase = (T + S * 1.37) % 3.4;
   const blinkMul = (A.blink ?? true) && blinkPhase < 0.12 ? 0.12 : 1;
   const eyeY = eyeScaleY * blinkMul;
+  const eyeDims: [number, number, number] =
+    cfg.eyeStyle === "wide"
+      ? [0.05, 0.062, 0.016]
+      : cfg.eyeStyle === "narrow"
+        ? [0.07, 0.03, 0.015]
+        : cfg.eyeStyle === "round"
+          ? [0.056, 0.056, 0.015]
+          : [0.048, 0.052, 0.015];
+  const legMat = cfg.skirt ? mats.sock : mats.pants;
   const mouthScale = 1 + talk * (0.3 + 2.4 * Math.abs(Math.sin(TAU * 3.4 * T + S)));
 
-  // Seated students write when `type` > 0: blend their arms onto the desk.
-  const writeBlend = pose === "sitting" ? Math.min(1, typeAmt * 2) : 0;
-  const mix = (a: number, b: number, k: number) => a + (b - a) * k;
-  const wr = Math.sin(TAU * 2.2 * T + S) * typeAmt;
-  const tap = Math.sin(TAU * 5.5 * T + S) * typeAmt;
+  // Seated students rest their forearms ON the desk (never through it). Shoulders sit ~0.95 m high
+  // and the desk top is 0.76 m, so the arm must point almost horizontally (a ~ 1.3 rad from down).
+  const rest = pose === "sitting" ? 1 : 0;
+  // writing: slow strokes with pauses, not a constant tremble
+  const strokeEnv = sm(Math.sin(TAU * 0.21 * T + S * 2) * 2 + 0.6);
+  const wr = wob(0.55, 4) * typeAmt * strokeEnv;
+  const wr2 = wob(0.8, 5) * typeAmt * strokeEnv;
+  // phone tapping: short bursts of quick thumb taps with pauses between
+  const burst = sm(Math.sin(TAU * 0.5 * T + S * 1.7) * 3 + 0.4);
+  const tap = Math.max(0, Math.sin(TAU * 4.2 * T + S)) * burst * typeAmt;
 
+  const restBreath = rest * 0.02 * breath;
   const armLFinal: [number, number, number] = [
-    mix(leftArmRot[0], -0.75, writeBlend) - swing * 0.9 + (A.armL?.[0] ?? 0) + (pose === "holding_phone" ? tap * 0.035 : 0),
-    mix(leftArmRot[1], 0.25, writeBlend) + (A.armL?.[1] ?? 0),
-    mix(leftArmRot[2], 0.12, writeBlend) + (A.armL?.[2] ?? 0),
+    mix(leftArmRot[0], -1.3, rest) - swing * 0.9 + (A.armL?.[0] ?? 0) +
+      (pose === "holding_phone" ? tap * 0.05 : 0) + restBreath,
+    mix(leftArmRot[1], 0.2, rest) + (A.armL?.[1] ?? 0),
+    mix(leftArmRot[2], 0.1, rest) + (A.armL?.[2] ?? 0),
   ];
   const armRFinal: [number, number, number] = [
-    mix(rightArmRot[0], -0.9, writeBlend) + swing * 0.9 + (A.armR?.[0] ?? 0) +
-      (pose === "holding_phone" ? -tap * 0.035 : 0) + (writeBlend > 0 || pose === "writing_arm" ? wr * 0.06 : 0),
-    mix(rightArmRot[1], -0.3, writeBlend) + (A.armR?.[1] ?? 0),
-    mix(rightArmRot[2], -0.2, writeBlend) + (A.armR?.[2] ?? 0) +
-      (writeBlend > 0 || pose === "writing_arm" ? Math.sin(TAU * 1.1 * T + S) * typeAmt * 0.1 : 0),
+    mix(rightArmRot[0], -1.36, rest) + swing * 0.9 + (A.armR?.[0] ?? 0) +
+      (pose === "holding_phone" ? -tap * 0.05 : 0) +
+      (rest > 0 || pose === "writing_arm" ? wr * 0.05 : 0) - gScratch * 1.45 + restBreath,
+    mix(rightArmRot[1], -0.22, rest) + (A.armR?.[1] ?? 0) + (rest > 0 ? wr2 * 0.1 : 0) - gScratch * 0.2,
+    mix(rightArmRot[2], -0.1, rest) + (A.armR?.[2] ?? 0) + (rest > 0 ? wr2 * 0.07 : 0) - gScratch * 0.3,
   ];
   const legSwing = (i: number) => (i === 0 ? swing : -swing);
 
@@ -290,6 +436,20 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
       scale={scale * cfg.heightScale}
     >
       <group position={[0, bodyLift + (A.bob ?? 0) + walkBob, 0]}>
+        {/* SKIRT (female students) */}
+        {cfg.skirt && (
+          <group>
+            <mesh position={[0, 0.47, 0]} material={mats.skirt} castShadow receiveShadow>
+              <boxGeometry args={[0.54, 0.3, 0.42]} />
+            </mesh>
+            {isSitting && (
+              <mesh position={[0, 0.58, 0.2]} material={mats.skirt} castShadow receiveShadow>
+                <boxGeometry args={[0.52, 0.1, 0.46]} />
+              </mesh>
+            )}
+          </group>
+        )}
+
         {/* LEGS */}
         {[-0.14, 0.14].map((xOff, i) => (
           <group
@@ -298,11 +458,21 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
             rotation={isSitting ? [-Math.PI / 2.05, 0, 0] : [legSwing(i), 0, 0]}
           >
             {/* Upper trousers / shorts */}
-            <mesh position={[0, -0.17, 0]} material={mats.pants} castShadow receiveShadow>
+            {showThighFormula && i === 1 && (
+              <>
+                <mesh position={[0, -0.17, 0.1385]} material={mats.formula}>
+                  <planeGeometry args={[0.2, 0.26]} />
+                </mesh>
+                <mesh position={[0.1005, -0.17, 0]} rotation={[0, Math.PI / 2, 0]} material={mats.formula}>
+                  <planeGeometry args={[0.28, 0.22]} />
+                </mesh>
+              </>
+            )}
+            <mesh position={[0, -0.17, 0]} material={legMat} castShadow receiveShadow>
               <boxGeometry args={[0.25, 0.34, 0.27]} />
             </mesh>
             {/* Lower leg / sock + shoe */}
-            <mesh position={[0, -0.43, 0]} material={mats.pants} castShadow receiveShadow>
+            <mesh position={[0, -0.43, 0]} material={legMat} castShadow receiveShadow>
               <boxGeometry args={[0.23, 0.18, 0.25]} />
             </mesh>
             <mesh position={[0, -0.52, 0.03]} material={mats.shoe} castShadow receiveShadow>
@@ -312,13 +482,19 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
         ))}
 
         {/* UPPER BODY (lean pivot at hips) */}
-        <group position={[0, 0.7, 0]} rotation={[A.lean ?? 0, 0, 0]}>
+        <group position={[0, 0.7, 0]} rotation={[leanFinal, 0, 0]}>
         <group position={[0, -0.7, 0]}>
         {/* TORSO */}
         <group position={[0, 0.85 + breath * 0.004, 0]} scale={[1, 1 + breath * 0.012, 1]}>
           <mesh material={mats.shirt} castShadow receiveShadow>
             <boxGeometry args={[0.56, 0.58, 0.3]} />
           </mesh>
+
+          {showBackFormula && (
+            <mesh position={[0, 0.06, -0.153]} rotation={[0, Math.PI, 0]} material={mats.formula}>
+              <planeGeometry args={[0.5, 0.5]} />
+            </mesh>
+          )}
 
           {/* School red tie & pocket */}
           {mats.tie && (
@@ -354,8 +530,8 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
               <boxGeometry args={[0.19, 0.28, 0.21]} />
             </mesh>
             {showArmFormula && (
-              <mesh position={[0, -0.34, 0.108]} material={mats.ink}>
-                <boxGeometry args={[0.12, 0.16, 0.01]} />
+              <mesh position={[0, -0.34, 0.112]} material={mats.formula}>
+                <planeGeometry args={[0.17, 0.24]} />
               </mesh>
             )}
           </group>
@@ -411,7 +587,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
         </group>
 
         {/* HEAD */}
-        <group position={[0, 1.38 + breath * 0.006, 0]} rotation={[headPitch + dPitch, headYaw + dYaw, A.headRoll ?? 0]}>
+        <group position={[0, 1.38 + breath * 0.006, 0]} rotation={[headPitch + dPitch, headYaw + dYaw, headRollFinal]}>
           {/* Neck */}
           <mesh position={[0, -0.2, 0]} material={mats.skin}>
             <boxGeometry args={[0.18, 0.1, 0.18]} />
@@ -427,12 +603,23 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
           {/* FACE FEATURES */}
           <group position={[0, 0, 0.225]}>
             {/* Eyes */}
-            <mesh position={[-0.1, 0.03, 0]} scale={[1, eyeY, 1]} material={mats.eye}>
-              <boxGeometry args={[0.048, 0.052, 0.015]} />
-            </mesh>
-            <mesh position={[0.1, 0.03, 0]} scale={[1, eyeY, 1]} material={mats.eye}>
-              <boxGeometry args={[0.048, 0.052, 0.015]} />
-            </mesh>
+            {[-1, 1].map((sx) => (
+              <group key={`eye-${sx}`} position={[sx * 0.1, 0.03, 0]}>
+                {cfg.eyeStyle === "wide" && (
+                  <mesh position={[0, 0, -0.004]} scale={[1, eyeY, 1]} material={mats.sclera}>
+                    <boxGeometry args={[0.078, 0.086, 0.012]} />
+                  </mesh>
+                )}
+                <mesh position={[0, 0, 0.002]} scale={[1, eyeY, 1]} material={mats.eye}>
+                  <boxGeometry args={eyeDims} />
+                </mesh>
+                {cfg.lashes && (
+                  <mesh position={[sx * 0.03, 0.045, 0.004]} rotation={[0, 0, -sx * 0.5]} material={mats.eye}>
+                    <boxGeometry args={[0.035, 0.012, 0.012]} />
+                  </mesh>
+                )}
+              </group>
+            ))}
 
             {/* Eyebrows */}
             {(expression === "smug" || expression === "suspicious") && (
@@ -454,6 +641,26 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
                   <boxGeometry args={[0.08, 0.018, 0.01]} />
                 </mesh>
               </>
+            )}
+
+            {cfg.brow &&
+              cfg.brow !== "none" &&
+              !["smug", "suspicious", "panicked", "sad"].includes(expression) &&
+              [-1, 1].map((sx) => (
+                <mesh key={`brow-${sx}`} position={[sx * 0.1, 0.095, 0.004]} material={mats.eye}>
+                  <boxGeometry args={[cfg.brow === "thick" ? 0.085 : 0.07, cfg.brow === "thick" ? 0.026 : 0.012, 0.01]} />
+                </mesh>
+              ))}
+            {cfg.blush &&
+              [-1, 1].map((sx) => (
+                <mesh key={`blush-${sx}`} position={[sx * 0.15, -0.035, 0]} material={mats.blush}>
+                  <boxGeometry args={[0.06, 0.035, 0.01]} />
+                </mesh>
+              ))}
+            {cfg.nose && (
+              <mesh position={[0, -0.03, 0.022]} material={mats.skin} castShadow>
+                <boxGeometry args={[0.04, 0.055, 0.04]} />
+              </mesh>
             )}
 
             {/* Mouth */}
@@ -549,6 +756,125 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
               </mesh>
               <mesh position={[0, -0.04, -0.26]} material={mats.hair} castShadow>
                 <boxGeometry args={[0.22, 0.22, 0.16]} />
+              </mesh>
+            </group>
+          )}
+
+          {cfg.hairStyle === "long" && (
+            <group>
+              <mesh position={[0, 0.19, -0.02]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.49, 0.14, 0.47]} />
+              </mesh>
+              <mesh position={[0, 0.115, 0.215]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.47, 0.07, 0.06]} />
+              </mesh>
+              <mesh position={[0, -0.08, -0.215]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.5, 0.58, 0.1]} />
+              </mesh>
+              {[-1, 1].map((sx) => (
+                <mesh key={sx} position={[sx * 0.255, -0.02, -0.02]} material={mats.hair} castShadow>
+                  <boxGeometry args={[0.07, 0.4, 0.4]} />
+                </mesh>
+              ))}
+            </group>
+          )}
+
+          {cfg.hairStyle === "ponytail" && (
+            <group>
+              <mesh position={[0, 0.19, -0.02]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.49, 0.14, 0.47]} />
+              </mesh>
+              <mesh position={[0, 0.115, 0.215]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.47, 0.07, 0.06]} />
+              </mesh>
+              <mesh position={[0, 0.0, -0.215]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.47, 0.34, 0.08]} />
+              </mesh>
+              <group position={[0, 0.08, -0.29]} rotation={[0.3 + 0.18 * Math.sin(TAU * 0.6 * T + S) + walk * 0.2, 0, 0.1 * Math.sin(TAU * 0.4 * T + S)]}>
+                <mesh position={[0, -0.16, 0]} material={mats.hair} castShadow>
+                  <boxGeometry args={[0.13, 0.36, 0.12]} />
+                </mesh>
+                <mesh position={[0, 0.02, 0]} material={mats.tie ?? mats.hair}>
+                  <boxGeometry args={[0.15, 0.05, 0.14]} />
+                </mesh>
+              </group>
+            </group>
+          )}
+
+          {cfg.hairStyle === "bob" && (
+            <group>
+              <mesh position={[0, 0.19, -0.02]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.49, 0.14, 0.47]} />
+              </mesh>
+              <mesh position={[0, 0.115, 0.215]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.47, 0.07, 0.06]} />
+              </mesh>
+              <mesh position={[0, 0.02, -0.215]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.5, 0.34, 0.1]} />
+              </mesh>
+              {[-1, 1].map((sx) => (
+                <mesh key={sx} position={[sx * 0.255, 0.04, -0.02]} material={mats.hair} castShadow>
+                  <boxGeometry args={[0.07, 0.3, 0.4]} />
+                </mesh>
+              ))}
+            </group>
+          )}
+
+          {cfg.hairStyle === "hijab" && (
+            <group>
+              <mesh position={[0, 0.255, -0.01]} material={mats.hijab} castShadow>
+                <boxGeometry args={[0.53, 0.1, 0.5]} />
+              </mesh>
+              {[-1, 1].map((sx) => (
+                <mesh key={sx} position={[sx * 0.265, 0.0, -0.01]} material={mats.hijab} castShadow>
+                  <boxGeometry args={[0.07, 0.5, 0.5]} />
+                </mesh>
+              ))}
+              <mesh position={[0, -0.02, -0.255]} material={mats.hijab} castShadow>
+                <boxGeometry args={[0.53, 0.55, 0.08]} />
+              </mesh>
+              <mesh position={[0, 0.185, 0.235]} material={mats.hijab} castShadow>
+                <boxGeometry args={[0.47, 0.07, 0.05]} />
+              </mesh>
+              <mesh position={[0, -0.215, 0.235]} material={mats.hijab} castShadow>
+                <boxGeometry args={[0.47, 0.07, 0.05]} />
+              </mesh>
+              <mesh position={[0, -0.33, -0.02]} material={mats.hijab} castShadow>
+                <boxGeometry args={[0.62, 0.22, 0.52]} />
+              </mesh>
+            </group>
+          )}
+
+          {cfg.hairStyle === "buzz" && (
+            <group>
+              <mesh position={[0, 0.225, -0.01]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.475, 0.07, 0.47]} />
+              </mesh>
+              <mesh position={[0, 0.1, -0.235]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.475, 0.2, 0.05]} />
+              </mesh>
+            </group>
+          )}
+
+          {cfg.hairStyle === "curly" && (
+            <group>
+              <mesh position={[0, 0.22, -0.02]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.5, 0.1, 0.48]} />
+              </mesh>
+              {[
+                [-0.17, 0.3, 0.1],
+                [0.0, 0.33, 0.16],
+                [0.17, 0.3, 0.1],
+                [-0.18, 0.3, -0.12],
+                [0.0, 0.34, -0.1],
+                [0.18, 0.3, -0.12],
+              ].map(([x, y, z], i) => (
+                <mesh key={i} position={[x, y, z]} rotation={[0, i * 0.4, 0]} material={mats.hair} castShadow>
+                  <boxGeometry args={[0.15, 0.13, 0.15]} />
+                </mesh>
+              ))}
+              <mesh position={[0, 0.06, -0.235]} material={mats.hair} castShadow>
+                <boxGeometry args={[0.49, 0.3, 0.05]} />
               </mesh>
             </group>
           )}

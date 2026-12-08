@@ -30,6 +30,7 @@ import {
 } from "../choreography/motion";
 import { DESK_POSITIONS, RongawiClassroom } from "./RongawiClassroom";
 import { RongawiStreet } from "./RongawiStreet";
+import { Corridor, SchoolYard, StreetLife } from "./SceneryLife";
 
 export type TimelineBlock = {
   id: string;
@@ -50,6 +51,7 @@ type UjianSceneDirectorProps = {
   fps: number;
   /** Words of this block, timed in seconds from the block start (from the caption data). */
   words: Word[];
+  debugCamera?: { pos: V3; target: V3 };
 };
 
 /** Hero smartphone prop for close-ups on desk */
@@ -100,7 +102,7 @@ const WRITING_SCENES = new Set([
   "monolog_2_paksuki",
 ]);
 
-export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, fps, words }) => {
+export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, fps, words, debugCamera }) => {
   const frame = useCurrentFrame();
   const dur = Math.max(1, block.slotEndFrame - block.startFrame);
   const t = clamp01((frame - block.startFrame) / dur);
@@ -216,6 +218,14 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
     const rusdiP = seatPos(SEAT.rusdi);
     const ambatuP = seatPos(SEAT.ambatu);
 
+    // word cues for the 'cheating' montage and other word-anchored beats
+    const cLengan = cue("lengan", 0.1);
+    const cPaha = cue("paha", 0.4);
+    const cPung = cue("punggung", 0.7);
+    const cKerja = cue("kerja", 0.9);
+    const cKaus = cue("kaus", 0.85);
+    const cAnehnya = cue("anehnya", 0.55);
+
     // alarm reactions (all word-anchored)
     const cAlarm =
       sid === "exambro_lock" ? cue("alarm", 0.5) : sid === "pillow_alarm" ? cue("meredam", 0.5) : cue("alarm", 0.02);
@@ -283,7 +293,6 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
       const cJam = cue("jam", 0.9);
       const cMenjawab = cue("menjawab", 0.5);
       const cKecil = cue("kecil", 0.45);
-      const cLengan = cue("lengan", 0.2);
       let rusdiYaw = 0;
       let rusdiPitch = 0;
       let rusdiTalk = 0;
@@ -298,8 +307,9 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
         rusdiType = 0.6 * (1 - pulse(sec, cKecil, 0.2, 2.5));
       }
       if (sid === "classroom_body_cheat") {
-        rusdiArmR = [-0.35 * pulse(sec, cLengan, 0.4, 1.8), 0, 0];
-        rusdiYaw = yawTo(rusdiP, Math.PI, seatPos(SEAT.fuad)) * window01(sec, cue("punggung", 0.7), speechSec, 0.3);
+        // lifts the forearm to show the formula written on it, then turns his back to Sari
+        rusdiArmR = [-0.95 * window01(sec, cLengan - 0.1, cPaha - 0.25, 0.2), -0.1, 0];
+        rusdiType = 0.3;
       }
       if (sid === "exambro_lock") rusdiType = 0.9;
       if (sid === "rusdi_browser") {
@@ -342,11 +352,12 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
                 ? "suspicious"
                 : "neutral",
           showArmFormula: sid === "classroom_body_cheat" || sid === "monolog_2_cheat",
+          showBackFormula: sid === "classroom_body_cheat",
           showPhone: sid.startsWith("rusdi_"),
           phoneMaterial:
             sid === "rusdi_browser" ? phoneBrowser : sid === "rusdi_alarm_chicken" || sid === "rusdi_alarm2" ? phoneAlarm : phoneExambro,
         },
-        { bob: rusdiBob, shake: rusdiShake, talk: rusdiTalk, type: rusdiType, armL: rusdiArmL, armR: rusdiArmR, lean: sid === "rusdi_browser" ? 0.12 * ramp(sec, cBrowser, cBrowser + 0.4) : 0 },
+        { bob: rusdiBob, shake: rusdiShake, talk: rusdiTalk, type: rusdiType, armL: rusdiArmL, armR: rusdiArmR, lean: sid === "rusdi_browser" ? 0.12 * ramp(sec, cBrowser, cBrowser + 0.4) : sid === "classroom_paper_cheat" ? 0.32 * pulse(sec, cKaus - 0.1, 0.35, 1.8) : sid === "classroom_body_cheat" ? 0.34 * ramp(sec, cPung - 0.2, cPung + 0.3) : 0 },
       );
 
       // Narrator
@@ -394,10 +405,11 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
       let fuadLean = 0;
       let fuadTalk = 0;
       let fuadArmR: [number, number, number] | undefined;
-      if (sid === "classroom_body_cheat") {
-        const cP = cue("punggung", 0.7);
-        fuadLean = 0.18 * ramp(sec, cP, cP + 0.5);
-        fuadYaw = yawTo(seatPos(2), Math.PI, rusdiP) * ramp(sec, cP, cP + 0.5);
+      let fuadPitch = 0;
+      if (sid === "classroom_grades_90") {
+        // "tidak ada yang pernah terlihat belajar": Fuad dozes off on the desk
+        fuadLean = 0.35 * ramp(sec, cAnehnya, cAnehnya + 0.9);
+        fuadPitch = 0.55 * ramp(sec, cAnehnya, cAnehnya + 0.9);
       }
       if (sid === "rusdi_alarm_chicken") fuadYaw = toRusdi(SEAT.fuad, classTurn(2));
       if (sid === "rusdi_alarm2") fuadYaw = toRusdi(SEAT.fuad, ramp(sec, cAlarm + 0.1, cAlarm + 0.5));
@@ -414,12 +426,18 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
         {
           character: "fuad",
           position: seatPos(SEAT.fuad),
-          rotationY: Math.PI,
+          rotationY:
+            Math.PI +
+            (sid === "classroom_body_cheat"
+              ? (Math.PI / 2) * ramp(sec, cPaha - 0.3, cPaha + 0.2) * (1 - ramp(sec, cPung - 0.1, cPung + 0.3))
+              : 0),
           headYaw: fuadYaw,
-          pose: sid === "classroom_body_cheat" ? "peeking" : "sitting",
+          headPitch: fuadPitch,
+          showThighFormula: sid === "classroom_body_cheat",
+          pose: "sitting",
           expression: sid === "theories_trio" ? "shocked" : "neutral",
         },
-        { lean: fuadLean, talk: fuadTalk, armR: fuadArmR, type: writing && sid !== "classroom_body_cheat" ? 0.7 : 0 },
+        { lean: fuadLean, talk: fuadTalk, armR: fuadArmR, type: writing && sid !== "classroom_grades_90" ? 0.7 : sid === "classroom_grades_90" ? 0.5 * (1 - ramp(sec, cAnehnya, cAnehnya + 0.4)) : 0 },
       );
 
       // Middle-row classmates
@@ -430,14 +448,16 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
           character: "student_a",
           position: seatPos(SEAT.student_a),
           rotationY: Math.PI,
+          headPitch: sid === "classroom_body_cheat" ? 0.3 * ramp(sec, cPung, cPung + 0.5) : 0,
           headYaw:
             (sid === "rusdi_alarm_chicken" ? toRusdi(SEAT.student_a, classTurn(3)) : 0) +
             (sid === "rusdi_alarm2" ? toRusdi(SEAT.student_a, ramp(sec, cAlarm + 0.1, cAlarm + 0.5)) : 0) +
             reject * 0.5 * Math.sin(sec * 9),
           pose: "sitting",
-          expression: sid === "theories_rejected" ? "suspicious" : "neutral",
+          expression:
+            sid === "theories_rejected" ? "suspicious" : sid === "classroom_body_cheat" && sec > cKerja ? "smiling" : "neutral",
         },
-        { type: writing ? 0.7 : 0 },
+        { type: writing ? 0.7 : 0, lean: sid === "classroom_body_cheat" ? 0.3 * ramp(sec, cPung, cPung + 0.5) : 0 },
       );
       const pillowPress = sid === "pillow_alarm" ? ramp(sec, cAlarm, cAlarm + 0.3) : 0;
       add(
@@ -457,6 +477,31 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
         },
         { shake: pillowPress * 0.9, bob: sid === "pillow_alarm" ? jolt(sec, cAlarm, 0.05) : 0, type: writing ? 0.7 : 0 },
       );
+
+      // Extra classmates fill the empty seats so the room feels full (they also react to the alarm)
+      const extras = [
+        { id: "extra_g1" as const, seat: 4, order: 5 },
+        { id: "extra_b1" as const, seat: 6, order: 6 },
+        { id: "extra_g2" as const, seat: 8, order: 7 },
+      ];
+      for (const ex of extras) {
+        add(
+          ex.id,
+          {
+            character: ex.id,
+            position: seatPos(ex.seat),
+            rotationY: Math.PI,
+            headYaw:
+              (sid === "rusdi_alarm_chicken" ? toRusdi(ex.seat, classTurn(ex.order)) : 0) +
+              (sid === "rusdi_alarm2" ? toRusdi(ex.seat, ramp(sec, cAlarm + 0.15, cAlarm + 0.55)) : 0) +
+              (sid === "theories_intro" || sid === "theories_trio" ? toAmbatu(ex.seat, 0.7) * ramp(sec, 0.8 + ex.order * 0.2, 1.4 + ex.order * 0.2) : 0) +
+              (sid === "theories_rejected" ? reject * 0.5 * Math.sin(sec * 8 + ex.order) : 0),
+            pose: "sitting",
+            expression: sid === "grades_drop_41" ? "sad" : "neutral",
+          },
+          { type: writing ? 0.6 : 0.35 },
+        );
+      }
 
       // Ambatu (back row)
       const ambatuSmug = sid === "ambatu_95" ? ramp(sec, cue("sembilan", 0.5), cue("sembilan", 0.5) + 0.6) : 0;
@@ -566,14 +611,18 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
         const dribbling = sid === "ambatu_basketball" || sid === "ambatu_ask" || sid === "ambatu_slow";
         const breathing = sid.startsWith("monolog_breath");
         // steps toward the camera when he catches the narrator
-        const stepZ = sid === "ambatu_caught" ? lerp(2.1, 1.4, smooth(sec / 1.2)) : 1.4;
+        const entering = sid === "ambatu_caught";
+        const walkU = smooth(sec / 1.5);
+        const ambPos: V3 = entering ? [lerp(3.7, 0, walkU), 0, lerp(2.2, 1.4, walkU)] : [0, 0, 1.4];
+        const travel = Math.atan2(0 - 3.7, 1.4 - 2.2) + Math.PI * 2;
+        const ambRot = entering ? lerp(travel, Math.PI, ramp(sec, 1.0, 1.75)) : Math.PI;
         const dribblePhase = ((frame - block.startFrame) / fps) * Math.PI * 2.2;
         add(
           "ambatu_break",
           {
             character: "ambatu",
-            position: [0, 0, stepZ],
-            rotationY: Math.PI,
+            position: ambPos,
+            rotationY: ambRot,
             pose: dribbling || breathing || sid === "monolog_1" || sid === "monolog_2_except" || sid === "monolog_3_end" ? "dribbling" : "standing",
             expression: "smug",
             dribblePhase,
@@ -582,7 +631,7 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
           },
           {
             talk: speakerIsAmbatu ? 1 : 0,
-            walk: sid === "ambatu_caught" ? 0.7 * (1 - ramp(sec, 0.9, 1.3)) : 0,
+            walk: entering ? 0.9 * (1 - ramp(sec, 1.3, 1.7)) : 0,
             walkSpeed: 1.4,
             lean: breathing ? 0.22 : 0,
             bob: breathing ? 0.012 * Math.abs(Math.sin(sec * 9)) : 0,
@@ -743,8 +792,78 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
     camTarget = NARR_FACE;
   }
 
+  type Shot = { at: number; pos: [V3, V3]; target: [V3, V3] };
+  const S = (at: number, p0: V3, p1: V3, t0: V3, t1: V3 = t0): Shot => ({ at, pos: [p0, p1], target: [t0, t1] });
+  /** Cut between shots at the given seconds; each shot drifts slowly so frames never freeze. */
+  const play = (shots: Shot[]) => {
+    let k = 0;
+    for (let j = 0; j < shots.length; j++) if (sec >= shots[j].at) k = j;
+    const cur = shots[k];
+    const end = shots[k + 1]?.at ?? speechSec + 0.7;
+    const u = smooth((sec - cur.at) / Math.max(0.5, end - cur.at));
+    camPos = lerp3(cur.pos[0], cur.pos[1], u);
+    camTarget = lerp3(cur.target[0], cur.target[1], u);
+  };
+  const cTidak = cue("tidak", 0.3);
+  const cKecilS = cue("kecil", 0.55);
+  const cKausS = cue("kaus", 0.85);
+  const cPahaS = cue("paha", 0.4);
+  const cPungS = cue("punggung", 0.7);
+  const cKerjaS = cue("kerja", 0.9);
+  const cAnehS = cue("anehnya", 0.55);
+  if (sid === "classroom_paper_cheat") {
+    play([
+      S(0, [0.2, 2.0, -3.7], [0.0, 1.9, -3.3], [0, 1.0, 0.5]),
+      S(cTidak - 0.1, [-0.9, 1.45, -2.3], [-1.2, 1.3, -1.95], [-1.55, 0.95, -0.85]),
+      S(cKecilS - 0.1, [-1.0, 1.05, -1.7], [-1.2, 1.0, -1.55], [-1.48, 0.8, -1.2]),
+      S(cKausS - 0.15, [-1.0, 0.78, -2.0], [-1.15, 0.7, -1.8], [-1.6, 0.55, -0.7]),
+    ]);
+  } else if (sid === "classroom_body_cheat") {
+    play([
+      S(0, [-1.05, 1.3, -1.95], [-1.15, 1.25, -1.65], [-1.6, 1.0, -0.7]),
+      S(cPahaS - 0.25, [0.4, 1.5, -1.25], [0.6, 1.4, -1.1], [1.55, 0.55, -0.7]),
+      S(cPungS - 0.25, [-1.0, 1.85, 0.2], [-1.15, 1.75, 0.35], [-1.6, 0.95, -0.7]),
+      S(cKerjaS - 0.2, [-2.6, 1.4, 0.2], [-2.55, 1.38, 0.3], [-1.6, 1.1, 0.4]),
+    ]);
+  } else if (sid === "classroom_grades_90") {
+    play([
+      S(0, [1.1, 1.9, 3.6], [0.9, 1.75, 2.7], [0, 1.5, -3.8]),
+      S(cAnehS - 0.2, [0.9, 1.4, -2.2], [1.1, 1.35, -2.0], [1.6, 1.0, -0.7]),
+    ]);
+  } else if (sid === "exambro_lock") {
+    play([
+      S(0, [0.9, 1.9, 3.4], [0.7, 1.8, 2.6], [0, 1.5, -3.8]),
+      S(cue("ujian", 0.3) - 0.1, [0.5, 1.4, -2.1], [0.25, 1.3, -1.8], NARR_FACE),
+      S(cue("kalau", 0.6) - 0.1, [2.6, 2.2, -3.3], [2.2, 2.1, -3.0], [-0.2, 0.9, 0.2]),
+      S(cue("keras", 0.85) - 0.15, [0.35, 1.3, -1.7], [0.3, 1.28, -1.5], NARR_FACE),
+    ]);
+  } else if (sid === "rusdi_browser") {
+    play([
+      S(0, [-0.9, 1.35, -2.0], [-1.3, 1.25, -1.85], RUSDI_FACE),
+      S(cue("jam", 0.85) - 0.3, [0, 1.95, -1.4], [0, 2.1, -1.9], [0, 2.4, -4.2]),
+    ]);
+  } else if (sid === "rusdi_excuse") {
+    play([
+      S(0, [0.8, 1.55, -1.4], [0.6, 1.5, -1.3], [-1.6, 1.15, -1.35]),
+      S(cue("menjawab", 0.5) - 0.1, [-0.9, 1.35, -1.9], [-1.2, 1.3, -1.6], RUSDI_FACE),
+    ]);
+  } else if (sid === "pillow_alarm") {
+    play([
+      S(0, [2.2, 2.0, -3.2], [1.9, 1.9, -2.9], [1.2, 1.0, 0.3]),
+      S(cue("seseorang", 0.3) - 0.1, [0.9, 1.5, -0.25], [1.2, 1.35, -0.1], [1.6, 1.05, 0.92]),
+      S(cue("harga", 0.8) - 0.2, [0.2, 1.5, 1.9], [0.5, 1.45, 1.7], [1.6, 1.0, 0.92]),
+    ]);
+  } else if (sid === "ambatu_caught") {
+    play([S(0, [-1.0, 1.5, -0.1], [-0.9, 1.5, 0.0], [2.6, 1.2, 2.2], [0.2, 1.3, 1.4])]);
+  }
+
+  if (debugCamera) {
+    camPos = debugCamera.pos;
+    camTarget = debugCamera.target;
+  }
+
   // Keep the camera OUT of every body: horizontal push-out around each character (indoor only).
-  if (!isStreet) {
+  if (!isStreet && !debugCamera) {
     const cy = camPos[1];
     let cx = camPos[0];
     let cz = camPos[2];
@@ -784,6 +903,7 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
       {isStreet ? (
         <group>
           <RongawiStreet />
+          <StreetLife t={tSec} />
           <Chicken position={[4.6, 0, -7.8]} rotationY={-0.6} headYaw={chickenTurn} scale={1.35} />
           {cast}
           {extraStreet}
@@ -796,6 +916,8 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
             showCheatNoteOnDesk={sid === "classroom_paper_cheat"}
             clockMinute={14 + Math.floor(t * 10)}
           />
+          <SchoolYard t={tSec} />
+          <Corridor t={tSec} />
           {cast}
           {closeupPhoneMode && <DeskPhone position={[0, 0.77, 2.0]} mode={closeupPhoneMode} scale={1.15} />}
           {flashLight > 0 && <pointLight position={[0, 1.2, 1.9]} color="#ffffff" intensity={flashLight * 14} distance={4} />}

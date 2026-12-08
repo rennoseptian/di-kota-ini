@@ -220,14 +220,14 @@ async function main() {
   // Each effect is anchored to the spoken word it belongs to (`anchor`), plus a small offset.
   // Without a match it falls back to `offsetMs` from the start of the block.
   const sfxMap = {
-    alarm_intro: { file: "audio/ujian/sfx/alarm_loud.wav", volume: 0.42, offsetMs: 0, anchor: "alarm" },
-    alarm_loud: { file: "audio/ujian/sfx/alarm_loud.wav", volume: 0.52, offsetMs: 0, anchor: "alarm" },
-    alarm_short: { file: "audio/ujian/sfx/alarm_short.wav", volume: 0.55, offsetMs: 0, anchor: "alarm" },
-    muffled_alarm: { file: "audio/ujian/sfx/muffled_alarm.wav", volume: 0.65, offsetMs: 0, anchor: "meredam" },
+    alarm_intro: { file: "audio/ujian/sfx/custom/alarm_loud.wav", volume: 0.5, offsetMs: 0, anchor: "alarm" },
+    alarm_loud: { file: "audio/ujian/sfx/custom/alarm_loud.wav", volume: 0.7, offsetMs: 0, anchor: "alarm" },
+    alarm_short: { file: "audio/ujian/sfx/custom/alarm_short.wav", volume: 0.7, offsetMs: 0, anchor: "alarm" },
+    muffled_alarm: { file: "audio/ujian/sfx/custom/alarm_muffled.wav", volume: 0.8, offsetMs: 0, anchor: "meredam" },
     tap_screen: { file: "audio/ujian/sfx/tap.wav", volume: 0.7, offsetMs: 120, anchor: "membukanya" },
     camera_shutter: { file: "audio/ujian/sfx/shutter.wav", volume: 0.7, offsetMs: 100, anchor: "foto" },
     basketball_bounce: { file: "audio/ujian/sfx/basketball.wav", volume: 0.65, offsetMs: 0, anchor: "memantulkan" },
-    alarm_outro: { file: "audio/ujian/sfx/alarm_short.wav", volume: 0.45, offsetMs: 0, anchor: "alarm" },
+    alarm_outro: { file: "audio/ujian/sfx/custom/alarm_short.wav", volume: 0.6, offsetMs: 0, anchor: "alarm" },
   };
 
   // Build normalized 44.1kHz stereo WAV parts so concatenation has zero drift
@@ -255,7 +255,7 @@ async function main() {
     const block = script.blocks[i];
     const srcAudio =
       block.speaker === "SFX_BREATH"
-        ? path.join(SFX_DIR, "breath.wav")
+        ? path.join(SFX_DIR, "custom/huss.wav")
         : path.join(BLOCKS_DIR, `${block.id}.mp3`);
 
     const normWav = path.join(tmpDir, `${String(i + 1).padStart(3, "0")}_${block.id}.wav`);
