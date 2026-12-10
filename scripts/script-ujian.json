@@ -9,7 +9,7 @@
       "description": "Pria, tenang, datar (deadpan)",
       "speed": 0.97,
       "stability": 0.75,
-      "similarity_boost": 0.70,
+      "similarity_boost": 0.7,
       "style": 0.02,
       "use_speaker_boost": false,
       "edgeVoice": "id-ID-ArdiNeural",
@@ -20,8 +20,8 @@
       "model_id": "eleven_multilingual_v2",
       "description": "Beda dari narator, sedikit lebih muda dan sombong",
       "speed": 0.93,
-      "stability": 0.80,
-      "similarity_boost": 0.70,
+      "stability": 0.8,
+      "similarity_boost": 0.7,
       "style": 0.0,
       "use_speaker_boost": false,
       "edgeVoice": "id-ID-ArdiNeural",
@@ -44,8 +44,26 @@
       "blockLabel": "1 - Pembuka",
       "speaker": "NARATOR",
       "sceneId": "classroom_paper_cheat",
-      "ttsText": "Dan kertas itu, tidak cuma berisi soal. Ada juga kertas kecil. Terlipat rapi. Di dalam kaus kaki.",
-      "subtitleText": "Dan kertas itu, tidak cuma berisi soal. Ada juga kertas kecil. Terlipat rapi. Di dalam kaus kaki.",
+      "ttsText": "Dan kertas itu, tidak cuma berisi soal. Ada juga kertas kecil. Terlipat rapi.",
+      "subtitleText": "Dan kertas itu, tidak cuma berisi soal. Ada juga kertas kecil. Terlipat rapi.",
+      "pauseAfterSec": 0.25
+    },
+    {
+      "id": "01_2b",
+      "blockLabel": "1b - Melipat",
+      "speaker": "SFX_BREATH",
+      "sceneId": "paper_fold",
+      "ttsText": "Huss. Huss. Huss.",
+      "subtitleText": "",
+      "pauseAfterSec": 0.25
+    },
+    {
+      "id": "01_2c",
+      "blockLabel": "1 - Pembuka",
+      "speaker": "NARATOR",
+      "sceneId": "sock_paper",
+      "ttsText": "Di dalam kaus kaki.",
+      "subtitleText": "Di dalam kaus kaki.",
       "pauseAfterSec": 0.9
     },
     {

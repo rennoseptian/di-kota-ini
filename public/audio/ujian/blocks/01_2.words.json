@@ -37,51 +37,31 @@
   {
     "text": "Ada",
     "startMs": 3118,
-    "endMs": 3335
+    "endMs": 3268
   },
   {
     "text": "juga",
-    "startMs": 3335,
-    "endMs": 3624
+    "startMs": 3268,
+    "endMs": 3467
   },
   {
     "text": "kertas",
-    "startMs": 3624,
-    "endMs": 4058
+    "startMs": 3467,
+    "endMs": 3767
   },
   {
     "text": "kecil.",
-    "startMs": 4058,
-    "endMs": 4420
+    "startMs": 3767,
+    "endMs": 4016
   },
   {
     "text": "Terlipat",
-    "startMs": 4793,
-    "endMs": 5402
+    "startMs": 4158,
+    "endMs": 4979
   },
   {
     "text": "rapi.",
-    "startMs": 5402,
-    "endMs": 5707
-  },
-  {
-    "text": "Di",
-    "startMs": 6051,
-    "endMs": 6203
-  },
-  {
-    "text": "dalam",
-    "startMs": 6203,
-    "endMs": 6581
-  },
-  {
-    "text": "kaus",
-    "startMs": 6581,
-    "endMs": 6884
-  },
-  {
-    "text": "kaki.",
-    "startMs": 6884,
-    "endMs": 7186
+    "startMs": 4979,
+    "endMs": 5390
   }
 ]

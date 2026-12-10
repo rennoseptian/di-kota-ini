@@ -168,6 +168,40 @@ export const RongawiClassroom: React.FC<RongawiClassroomProps> = ({
         </mesh>
       ))}
 
+      {/* Window frames: each opening gets a "+" (mullion + transom) and a clear glass pane */}
+      {[-2.4, 0, 2.4].map((cz, i) => (
+        <group key={`window-${i}`} position={[-3.5, 1.725, cz]}>
+          <mesh material={mats.frame} castShadow>
+            <boxGeometry args={[0.12, 1.45, 0.07]} />
+          </mesh>
+          <mesh material={mats.frame} castShadow>
+            <boxGeometry args={[0.12, 0.07, 1.75]} />
+          </mesh>
+          {[-0.725, 0.725].map((dy) => (
+            <mesh key={dy} position={[0, dy, 0]} material={mats.frame} castShadow>
+              <boxGeometry args={[0.14, 0.07, 1.75]} />
+            </mesh>
+          ))}
+          {[-0.875, 0.875].map((dz) => (
+            <mesh key={dz} position={[0, 0, dz]} material={mats.frame} castShadow>
+              <boxGeometry args={[0.14, 1.45, 0.07]} />
+            </mesh>
+          ))}
+          <mesh rotation={[0, Math.PI / 2, 0]}>
+            <planeGeometry args={[1.75, 1.45]} />
+            <meshPhysicalMaterial
+              color="#d4eaff"
+              transparent
+              opacity={0.1}
+              roughness={0.04}
+              metalness={0}
+              depthWrite={false}
+              side={2}
+            />
+          </mesh>
+        </group>
+      ))}
+
       {/* Whiteboard + tray */}
       <mesh position={[0.2, 1.85, -4.06]} material={whiteboardMat} receiveShadow>
         <boxGeometry args={[4.4, 1.55, 0.05]} />

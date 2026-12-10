@@ -85,6 +85,8 @@ export type BlockyCharacterProps = {
   showArmFormula?: boolean;
   showThighFormula?: boolean;
   showBackFormula?: boolean;
+  /** Folded cheat note: 0 = hidden, 0..1 = travelling from the desk down into the sock, 1 = tucked in. */
+  sockPaper?: number;
   scale?: number;
 };
 
@@ -278,6 +280,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   showArmFormula = false,
   showThighFormula = false,
   showBackFormula = false,
+  sockPaper = 0,
   scale = 1,
 }) => {
   const cfg = CHARACTER_CONFIGS[character];
@@ -300,6 +303,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
       sock: MATS.fabric("#efece6", "sock", 0.2),
       blush: MATS.fabric("#d98782", "blush", 0.5),
       formula: getFormulaMaterial(),
+      paper: MATS.fabric("#f7f7f2", "paper_fold", 0.6),
       sclera: MATS.fabric("#f4f1ea", "sclera", 0.3),
       pillow: MATS.fabric("#e6dfd3", "pillow", 0.22),
       ink: MATS.hair("#1f3a8a", "ink"),
@@ -314,8 +318,8 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
   let leftArmRot: [number, number, number] = [0.06, 0, 0.08];
   let rightArmRot: [number, number, number] = [0.06, 0, -0.08];
   if (pose === "holding_phone") {
-    leftArmRot = [-0.95, 0.28, 0.2];
-    rightArmRot = [-0.95, -0.28, -0.2];
+    leftArmRot = [-1.6, 0.25, 0.18];
+    rightArmRot = [-1.6, -0.25, -0.18];
   } else if (pose === "pillow_cover") {
     leftArmRot = [-1.15, 0.35, 0.15];
     rightArmRot = [-1.15, -0.35, -0.15];
@@ -457,7 +461,6 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
             position={[xOff, 0.56, 0]}
             rotation={isSitting ? [-Math.PI / 2.05, 0, 0] : [legSwing(i), 0, 0]}
           >
-            {/* Upper trousers / shorts */}
             {showThighFormula && i === 1 && (
               <>
                 <mesh position={[0, -0.17, 0.1385]} material={mats.formula}>
@@ -468,18 +471,50 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
                 </mesh>
               </>
             )}
+            {/* Thigh */}
             <mesh position={[0, -0.17, 0]} material={legMat} castShadow receiveShadow>
               <boxGeometry args={[0.25, 0.34, 0.27]} />
             </mesh>
-            {/* Lower leg / sock + shoe */}
-            <mesh position={[0, -0.43, 0]} material={legMat} castShadow receiveShadow>
-              <boxGeometry args={[0.23, 0.18, 0.25]} />
-            </mesh>
-            <mesh position={[0, -0.52, 0.03]} material={mats.shoe} castShadow receiveShadow>
-              <boxGeometry args={[0.24, 0.08, 0.31]} />
-            </mesh>
+            {/* Knee: the shin hangs straight down when seated and bends back while walking */}
+            <group
+              position={[0, -0.34, 0]}
+              rotation={isSitting ? [Math.PI / 2.05, 0, 0] : [Math.max(0, legSwing(i)) * 0.8, 0, 0]}
+            >
+              <mesh position={[0, -0.045, 0]} material={legMat} castShadow receiveShadow>
+                <boxGeometry args={[0.23, 0.09, 0.25]} />
+              </mesh>
+              <mesh position={[0, -0.135, 0]} material={mats.sock} castShadow receiveShadow>
+                <boxGeometry args={[0.235, 0.09, 0.255]} />
+              </mesh>
+              <mesh position={[0, -0.18, 0.03]} material={mats.shoe} castShadow receiveShadow>
+                <boxGeometry args={[0.24, 0.08, 0.31]} />
+              </mesh>
+            </group>
           </group>
         ))}
+
+        {/* Folded cheat note: slides from the desk down into the sock */}
+        {sockPaper > 0 &&
+          (() => {
+            const k = Math.min(1, sockPaper);
+            const lerpN = (a: number, b: number, u: number) => a + (b - a) * u;
+            const p0 = [0.1, 0.95, 0.55];
+            const p1 = [-0.06, 0.7, 0.56];
+            const p2 = [-0.14, 0.43, 0.485];
+            const u = k < 0.5 ? sm(k * 2) : sm((k - 0.5) * 2);
+            const from = k < 0.5 ? p0 : p1;
+            const to = k < 0.5 ? p1 : p2;
+            return (
+              <mesh
+                position={[lerpN(from[0], to[0], u), lerpN(from[1], to[1], u), lerpN(from[2], to[2], u)]}
+                rotation={[-0.5 * k, 0, 0.1 * (1 - k)]}
+                material={mats.paper}
+                castShadow
+              >
+                <boxGeometry args={[0.08, 0.1, 0.03]} />
+              </mesh>
+            );
+          })()}
 
         {/* UPPER BODY (lean pivot at hips) */}
         <group position={[0, 0.7, 0]} rotation={[leanFinal, 0, 0]}>
@@ -548,7 +583,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
 
           {/* HELD PROPS */}
           {showPhone && phoneMaterial && (
-            <group position={[0, -0.05, 0.42]} rotation={[-0.65, 0, 0]}>
+            <group position={[0, 0.27, 0.46]} rotation={[-0.35, 0, 0]}>
               <mesh material={mats.shoe} castShadow>
                 <boxGeometry args={[0.13, 0.24, 0.02]} />
               </mesh>
@@ -750,7 +785,7 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
           )}
 
           {cfg.hairStyle === "bun" && (
-            <group position={[0, 0.16, -0.03]}>
+            <group position={[0, 0.19, -0.03]}>
               <mesh material={mats.hair} castShadow>
                 <boxGeometry args={[0.48, 0.15, 0.46]} />
               </mesh>
@@ -880,9 +915,9 @@ export const BlockyCharacter: React.FC<BlockyCharacterProps> = ({
           )}
 
           {cfg.hairStyle === "peci" && (
-            <group position={[0, 0.21, 0]}>
+            <group position={[0, 0.22, 0]}>
               <mesh material={mats.peci} castShadow>
-                <boxGeometry args={[0.44, 0.18, 0.44]} />
+                <boxGeometry args={[0.49, 0.18, 0.48]} />
               </mesh>
             </group>
           )}

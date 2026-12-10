@@ -31,6 +31,7 @@ import {
 import { DESK_POSITIONS, RongawiClassroom } from "./RongawiClassroom";
 import { RongawiStreet } from "./RongawiStreet";
 import { Corridor, SchoolYard, StreetLife } from "./SceneryLife";
+import { FoldingPaper } from "./FoldingPaper";
 
 export type TimelineBlock = {
   id: string;
@@ -101,6 +102,8 @@ const WRITING_SCENES = new Set([
   "monolog_2_cheat",
   "monolog_2_paksuki",
 ]);
+
+const FOLD_TIMES: [number, number, number] = [0.2, 0.6, 1.16];
 
 export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, fps, words, debugCamera }) => {
   const frame = useCurrentFrame();
@@ -223,7 +226,6 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
     const cPaha = cue("paha", 0.4);
     const cPung = cue("punggung", 0.7);
     const cKerja = cue("kerja", 0.9);
-    const cKaus = cue("kaus", 0.85);
     const cAnehnya = cue("anehnya", 0.55);
 
     // alarm reactions (all word-anchored)
@@ -301,6 +303,8 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
       let rusdiArmR: [number, number, number] | undefined;
       let rusdiArmL: [number, number, number] | undefined;
       let rusdiType = writing ? 0.8 : 0;
+      const foldPress = sid === "paper_fold" ? FOLD_TIMES.reduce((m, f) => Math.max(m, pulse(sec, f, 0.08, 0.28)), 0) : 0;
+      const sockProgress = sid === "sock_paper" ? ramp(sec, 0.05, Math.max(0.6, speechSec - 0.25)) : 0;
       if (sid === "classroom_paper_cheat") {
         rusdiYaw = -0.5 * Math.sin(sec * 1.4) * (1 - ramp(sec, cKecil, cKecil + 0.4));
         rusdiArmR = [-0.5 * pulse(sec, cKecil, 0.4, 2.5), 0, 0];
@@ -310,6 +314,12 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
         // lifts the forearm to show the formula written on it, then turns his back to Sari
         rusdiArmR = [-0.95 * window01(sec, cLengan - 0.1, cPaha - 0.25, 0.2), -0.1, 0];
         rusdiType = 0.3;
+      }
+      if (sid === "paper_fold") {
+        rusdiArmR = [-0.1 * foldPress, 0, 0];
+        rusdiArmL = [-0.06 * foldPress, 0, 0];
+        rusdiPitch = 0.28;
+        rusdiType = 0;
       }
       if (sid === "exambro_lock") rusdiType = 0.9;
       if (sid === "rusdi_browser") {
@@ -353,11 +363,12 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
                 : "neutral",
           showArmFormula: sid === "classroom_body_cheat" || sid === "monolog_2_cheat",
           showBackFormula: sid === "classroom_body_cheat",
+          sockPaper: sid === "sock_paper" ? Math.max(0.001, sockProgress) : 0,
           showPhone: sid.startsWith("rusdi_"),
           phoneMaterial:
             sid === "rusdi_browser" ? phoneBrowser : sid === "rusdi_alarm_chicken" || sid === "rusdi_alarm2" ? phoneAlarm : phoneExambro,
         },
-        { bob: rusdiBob, shake: rusdiShake, talk: rusdiTalk, type: rusdiType, armL: rusdiArmL, armR: rusdiArmR, lean: sid === "rusdi_browser" ? 0.12 * ramp(sec, cBrowser, cBrowser + 0.4) : sid === "classroom_paper_cheat" ? 0.32 * pulse(sec, cKaus - 0.1, 0.35, 1.8) : sid === "classroom_body_cheat" ? 0.34 * ramp(sec, cPung - 0.2, cPung + 0.3) : 0 },
+        { bob: rusdiBob, shake: rusdiShake, talk: rusdiTalk, type: rusdiType, armL: rusdiArmL, armR: rusdiArmR, lean: sid === "rusdi_browser" ? 0.12 * ramp(sec, cBrowser, cBrowser + 0.4) : sid === "sock_paper" ? 0.42 * ramp(sec, 0.0, 0.5) : sid === "classroom_body_cheat" ? 0.34 * ramp(sec, cPung - 0.2, cPung + 0.3) : 0 },
       );
 
       // Narrator
@@ -806,7 +817,6 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
   };
   const cTidak = cue("tidak", 0.3);
   const cKecilS = cue("kecil", 0.55);
-  const cKausS = cue("kaus", 0.85);
   const cPahaS = cue("paha", 0.4);
   const cPungS = cue("punggung", 0.7);
   const cKerjaS = cue("kerja", 0.9);
@@ -816,8 +826,13 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
       S(0, [0.2, 2.0, -3.7], [0.0, 1.9, -3.3], [0, 1.0, 0.5]),
       S(cTidak - 0.1, [-0.9, 1.45, -2.3], [-1.2, 1.3, -1.95], [-1.55, 0.95, -0.85]),
       S(cKecilS - 0.1, [-1.0, 1.05, -1.7], [-1.2, 1.0, -1.55], [-1.48, 0.8, -1.2]),
-      S(cKausS - 0.15, [-1.0, 0.78, -2.0], [-1.15, 0.7, -1.8], [-1.6, 0.55, -0.7]),
     ]);
+  } else if (sid === "paper_fold") {
+    camPos = lerp3([-1.0, 1.4, -1.75], [-1.25, 1.22, -1.5], te);
+    camTarget = [-1.48, 0.8, -1.16];
+  } else if (sid === "sock_paper") {
+    camPos = lerp3([-1.55, 0.6, -2.0], [-1.55, 0.5, -1.72], te);
+    camTarget = [-1.48, 0.42, -0.8];
   } else if (sid === "classroom_body_cheat") {
     play([
       S(0, [-1.05, 1.3, -1.95], [-1.15, 1.25, -1.65], [-1.6, 1.0, -0.7]),
@@ -919,6 +934,9 @@ export const UjianSceneDirector: React.FC<UjianSceneDirectorProps> = ({ block, f
           <SchoolYard t={tSec} />
           <Corridor t={tSec} />
           {cast}
+          {sid === "paper_fold" && (
+            <FoldingPaper sec={sec} folds={FOLD_TIMES} position={[-1.48, 0.78, -1.15]} />
+          )}
           {closeupPhoneMode && <DeskPhone position={[0, 0.77, 2.0]} mode={closeupPhoneMode} scale={1.15} />}
           {flashLight > 0 && <pointLight position={[0, 1.2, 1.9]} color="#ffffff" intensity={flashLight * 14} distance={4} />}
         </group>

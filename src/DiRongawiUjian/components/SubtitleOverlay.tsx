@@ -37,9 +37,13 @@ export const SubtitleOverlay: React.FC<SubtitleOverlayProps> = ({ captions }) =>
     [captions],
   );
 
-  const activePage = pages.find(
-    (p) => nowMs >= p.startMs && nowMs <= p.startMs + p.durationMs,
-  );
+  // A page ends shortly after its last word is spoken, not when the next word starts, so subtitles
+  // never linger over silent scenes (e.g. the paper-folding insert).
+  const activePage = pages.find((p) => {
+    const lastTokenEnd = p.tokens.length ? p.tokens[p.tokens.length - 1].toMs : p.startMs + p.durationMs;
+    const end = Math.min(p.startMs + p.durationMs, lastTokenEnd + 380);
+    return nowMs >= p.startMs && nowMs <= end;
+  });
 
   if (!activePage) return null;
 
